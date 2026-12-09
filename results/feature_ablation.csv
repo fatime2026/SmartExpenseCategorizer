@@ -1,0 +1,15 @@
+Experiment,Algorithm,Accuracy (%),Balanced Accuracy (%),Macro F1 (%)
+All Features,Naive Bayes,72.13,66.2,69.49
+All Features,Logistic Regression,76.27,71.53,76.07
+Without Amount,Naive Bayes,69.87,64.37,68.05
+Without Amount,Logistic Regression,73.26,69.15,73.6
+Without Description,Naive Bayes,30.51,15.2,10.18
+Without Description,Logistic Regression,35.03,22.2,19.48
+Without Language,Naive Bayes,74.01,68.37,71.06
+Without Language,Logistic Regression,76.08,71.22,75.79
+Only Description,Naive Bayes,71.85,66.69,69.92
+Only Description,Logistic Regression,73.07,68.83,73.35
+Only Amount,Naive Bayes,21.66,8.33,2.97
+Only Amount,Logistic Regression,34.65,21.76,18.81
+Only Language,Naive Bayes,21.66,8.33,2.97
+Only Language,Logistic Regression,4.9,8.33,0.78

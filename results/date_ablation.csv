@@ -1,0 +1,7 @@
+Experiment,Algorithm,Accuracy (%),Balanced Accuracy (%),Macro F1 (%)
+With Date,Naive Bayes,64.5,57.45,62.78
+With Date,Logistic Regression,74.76,70.15,74.1
+Without Date,Naive Bayes,72.13,66.2,69.49
+Without Date,Logistic Regression,76.27,71.53,76.07
+Only Date,Naive Bayes,20.53,8.29,4.04
+Only Date,Logistic Regression,6.78,8.08,6.85
