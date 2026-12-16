@@ -1,0 +1,1125 @@
+Date,Description,Amount_MKD,Category,Language,Product_ID,Family_ID,Predicted_Category
+2026-06-14,скопска вода,392,Food & Beverages,Macedonian,F0009,F0009,Bills & Utilities
+2026-05-02,СКОПСКА ВОДА,377,Food & Beverages,Macedonian,F0009,F0009,Bills & Utilities
+2026-06-04,SKOPSKA VODA,643,Food & Beverages,Macedonian,F0009,F0009,Bills & Utilities
+2026-03-15,СКОПСКА ВОДА 1 КОМ,295,Food & Beverages,Macedonian,F0009,F0009,Bills & Utilities
+2026-09-24,пелистерка вода,69,Food & Beverages,Macedonian,F0010,F0010,Bills & Utilities
+2026-04-24,ПЕЛИСТЕРКА ВОДА,495,Food & Beverages,Macedonian,F0010,F0010,Bills & Utilities
+2026-07-31,PELISTERKA VODA,574,Food & Beverages,Macedonian,F0010,F0010,Bills & Utilities
+2026-06-03,ПЕЛИСТЕРКА ВОДА 1 КОМ,152,Food & Beverages,Macedonian,F0010,F0010,Bills & Utilities
+2026-03-31,јана вода,395,Food & Beverages,Macedonian,F0012,F0012,Bills & Utilities
+2026-11-17,ЈАНА ВОДА,616,Food & Beverages,Macedonian,F0012,F0012,Bills & Utilities
+2026-08-07,JANA VODA,221,Food & Beverages,Macedonian,F0012,F0012,Bills & Utilities
+2026-10-12,ЈАНА ВОДА 1 КОМ,96,Food & Beverages,Macedonian,F0012,F0012,Bills & Utilities
+2026-09-08,маслиново масло,511,Food & Beverages,Macedonian,F0042,F0042,Transportation
+2026-04-05,МАСЛИНОВО МАСЛО,587,Food & Beverages,Macedonian,F0042,F0042,Transportation
+2026-10-05,MASLINOVO MASLO,194,Food & Beverages,Macedonian,F0042,F0042,Transportation
+2026-11-25,МАСЛИНОВО МАСЛО 1 КОМ,296,Food & Beverages,Macedonian,F0042,F0042,Transportation
+2026-06-10,водомер услуга,3064,Bills & Utilities,Macedonian,F0101,F0101,Other Expenses
+2026-04-01,ВОДОМЕР УСЛУГА,2700,Bills & Utilities,Macedonian,F0101,F0101,Other Expenses
+2026-07-23,VODOMER USLUGA,2064,Bills & Utilities,Macedonian,F0101,F0101,Other Expenses
+2026-06-13,ВОДОМЕР УСЛУГА 1 КОМ,2026,Bills & Utilities,Macedonian,F0101,F0101,Other Expenses
+2026-05-30,електрична мрежарина,393,Bills & Utilities,Macedonian,F0102,F0102,Food & Beverages
+2026-11-21,ЕЛЕКТРИЧНА МРЕЖАРИНА,1782,Bills & Utilities,Macedonian,F0102,F0102,Food & Beverages
+2026-10-22,ЕЛЕКТРИЧНА МРЕЖАРИНА 1 КОМ,2889,Bills & Utilities,Macedonian,F0102,F0102,Food & Beverages
+2026-08-13,вода,2769,Bills & Utilities,Macedonian,F0107,F0107,Food & Beverages
+2026-05-30,ВОДА,3774,Bills & Utilities,Macedonian,F0107,F0107,Food & Beverages
+2026-02-05,VODA,4389,Bills & Utilities,Macedonian,F0107,F0107,Food & Beverages
+2026-07-29,ВОДА 1 КОМ,1147,Bills & Utilities,Macedonian,F0107,F0107,Food & Beverages
+2026-09-03,комуналии,2771,Bills & Utilities,Macedonian,F0111,F0111,Food & Beverages
+2026-10-26,КОМУНАЛИИ,1220,Bills & Utilities,Macedonian,F0111,F0111,Food & Beverages
+2026-07-25,KOMUNALII,2660,Bills & Utilities,Macedonian,F0111,F0111,Food & Beverages
+2026-10-01,КОМУНАЛИИ 1 КОМ,4354,Bills & Utilities,Macedonian,F0111,F0111,Food & Beverages
+2026-09-17,смет за отпад,2733,Bills & Utilities,Macedonian,F0112,F0112,Household & Cleaning
+2026-08-03,СМЕТ ЗА ОТПАД,3545,Bills & Utilities,Macedonian,F0112,F0112,Household & Cleaning
+2026-10-06,SMET ZA OTPAD,2872,Bills & Utilities,Macedonian,F0112,F0112,Household & Cleaning
+2026-01-19,СМЕТ ЗА ОТПАД 1 КОМ,3496,Bills & Utilities,Macedonian,F0112,F0112,Household & Cleaning
+2026-02-13,гас,3305,Bills & Utilities,Macedonian,F0114,F0114,Food & Beverages
+2026-02-25,ГАС,1625,Bills & Utilities,Macedonian,F0114,F0114,Food & Beverages
+2026-05-08,GAS,2665,Bills & Utilities,Macedonian,F0114,F0114,Food & Beverages
+2026-07-01,ГАС 1 КОМ,3526,Bills & Utilities,Macedonian,F0114,F0114,Food & Beverages
+2026-10-16,водоснабдување,3721,Bills & Utilities,Macedonian,F0116,F0116,Food & Beverages
+2026-11-27,ВОДОСНАБДУВАЊЕ,2839,Bills & Utilities,Macedonian,F0116,F0116,Food & Beverages
+2026-11-28,VODOSNABDUVANJE,4009,Bills & Utilities,Macedonian,F0116,F0116,Food & Beverages
+2026-07-24,ВОДОСНАБДУВАЊЕ 1 КОМ,3819,Bills & Utilities,Macedonian,F0116,F0116,Food & Beverages
+2026-09-23,радиодифузија,2945,Bills & Utilities,Macedonian,F0119,F0119,Food & Beverages
+2026-10-13,РАДИОДИФУЗИЈА,965,Bills & Utilities,Macedonian,F0119,F0119,Food & Beverages
+2026-10-25,RADIODIFUZIJA,2124,Bills & Utilities,Macedonian,F0119,F0119,Food & Beverages
+2026-10-22,РАДИОДИФУЗИЈА 1 КОМ,2742,Bills & Utilities,Macedonian,F0119,F0119,Food & Beverages
+2026-04-24,одржување лифт,2040,Bills & Utilities,Macedonian,F0120,F0120,Other Expenses
+2026-08-17,ОДРЖУВАЊЕ ЛИФТ,1831,Bills & Utilities,Macedonian,F0120,F0120,Other Expenses
+2026-07-11,ODRZHUVANJE LIFT,1407,Bills & Utilities,Macedonian,F0120,F0120,Other Expenses
+2026-07-20,ОДРЖУВАЊЕ ЛИФТ 1 КОМ,400,Bills & Utilities,Macedonian,F0120,F0120,Other Expenses
+2026-08-26,заедничко осветлување,578,Bills & Utilities,Macedonian,F0121,F0121,Food & Beverages
+2026-10-29,ЗАЕДНИЧКО ОСВЕТЛУВАЊЕ,2205,Bills & Utilities,Macedonian,F0121,F0121,Food & Beverages
+2026-09-14,ZAEDNICHKO OSVETLUVANJE,4092,Bills & Utilities,Macedonian,F0121,F0121,Food & Beverages
+2026-03-19,ЗАЕДНИЧКО ОСВЕТЛУВАЊЕ 1 КОМ,796,Bills & Utilities,Macedonian,F0121,F0121,Food & Beverages
+2026-06-26,топлинска енергија,3930,Bills & Utilities,Macedonian,F0122,F0122,Food & Beverages
+2026-01-13,ТОПЛИНСКА ЕНЕРГИЈА,3595,Bills & Utilities,Macedonian,F0122,F0122,Food & Beverages
+2026-09-05,TOPLINSKA ENERGIJA,1792,Bills & Utilities,Macedonian,F0122,F0122,Food & Beverages
+2026-02-23,ТОПЛИНСКА ЕНЕРГИЈА 1 КОМ,3345,Bills & Utilities,Macedonian,F0122,F0122,Food & Beverages
+2026-10-23,котон блуза,4016,Clothing & Accessories,Macedonian,F0137,F0137,Food & Beverages
+2026-02-22,КОТОН БЛУЗА,3606,Clothing & Accessories,Macedonian,F0137,F0137,Food & Beverages
+2026-10-02,KOTON BLUZA,710,Clothing & Accessories,Macedonian,F0137,F0137,Food & Beverages
+2026-04-06,КОТОН БЛУЗА 1 КОМ,1894,Clothing & Accessories,Macedonian,F0137,F0137,Food & Beverages
+2026-02-13,ракавици,1552,Clothing & Accessories,Macedonian,F0144,F0144,Health & Pharmacy
+2026-03-10,РАКАВИЦИ,4028,Clothing & Accessories,Macedonian,F0144,F0144,Health & Pharmacy
+2026-06-10,RAKAVICI,1245,Clothing & Accessories,Macedonian,F0144,F0144,Health & Pharmacy
+2026-03-02,РАКАВИЦИ 1 КОМ,4575,Clothing & Accessories,Macedonian,F0144,F0144,Health & Pharmacy
+2026-05-03,чорапи,420,Clothing & Accessories,Macedonian,F0145,F0145,Health & Pharmacy
+2026-06-06,ЧОРАПИ,3427,Clothing & Accessories,Macedonian,F0145,F0145,Health & Pharmacy
+2026-03-01,CHORAPI,4823,Clothing & Accessories,Macedonian,F0145,F0145,Health & Pharmacy
+2026-04-04,ЧОРАПИ 1 КОМ,422,Clothing & Accessories,Macedonian,F0145,F0145,Health & Pharmacy
+2026-07-11,пижами,887,Clothing & Accessories,Macedonian,F0146,F0146,Food & Beverages
+2026-03-14,ПИЖАМИ,3711,Clothing & Accessories,Macedonian,F0146,F0146,Food & Beverages
+2026-09-19,PIZHAMI,1311,Clothing & Accessories,Macedonian,F0146,F0146,Food & Beverages
+2026-07-18,ПИЖАМИ 1 КОМ,3982,Clothing & Accessories,Macedonian,F0146,F0146,Food & Beverages
+2026-08-03,долна облека,1688,Clothing & Accessories,Macedonian,F0147,F0147,Food & Beverages
+2026-11-02,ДОЛНА ОБЛЕКА,611,Clothing & Accessories,Macedonian,F0147,F0147,Food & Beverages
+2026-03-12,DOLNA OBLEKA,2331,Clothing & Accessories,Macedonian,F0147,F0147,Food & Beverages
+2026-10-22,ДОЛНА ОБЛЕКА 1 КОМ,3305,Clothing & Accessories,Macedonian,F0147,F0147,Food & Beverages
+2026-10-12,вратоврска,2266,Clothing & Accessories,Macedonian,F0150,F0150,Food & Beverages
+2026-03-27,ВРАТОВРСКА,870,Clothing & Accessories,Macedonian,F0150,F0150,Food & Beverages
+2026-09-08,VRATOVRSKA,4052,Clothing & Accessories,Macedonian,F0150,F0150,Food & Beverages
+2026-05-28,ВРАТОВРСКА 1 КОМ,358,Clothing & Accessories,Macedonian,F0150,F0150,Food & Beverages
+2026-03-13,паричник,4618,Clothing & Accessories,Macedonian,F0151,F0151,Food & Beverages
+2026-04-06,ПАРИЧНИК,626,Clothing & Accessories,Macedonian,F0151,F0151,Food & Beverages
+2026-06-11,PARICHNIK,3066,Clothing & Accessories,Macedonian,F0151,F0151,Food & Beverages
+2026-08-19,ПАРИЧНИК 1 КОМ,2036,Clothing & Accessories,Macedonian,F0151,F0151,Food & Beverages
+2026-09-06,очила за сонце,1833,Clothing & Accessories,Macedonian,F0153,F0153,Household & Cleaning
+2026-03-11,ОЧИЛА ЗА СОНЦЕ,366,Clothing & Accessories,Macedonian,F0153,F0153,Household & Cleaning
+2026-04-10,OCHILA ZA SONCE,1448,Clothing & Accessories,Macedonian,F0153,F0153,Household & Cleaning
+2026-07-16,ОЧИЛА ЗА СОНЦЕ 1 КОМ,2154,Clothing & Accessories,Macedonian,F0153,F0153,Household & Cleaning
+2026-10-15,сандали,1234,Clothing & Accessories,Macedonian,F0154,F0154,Food & Beverages
+2026-09-16,САНДАЛИ,4079,Clothing & Accessories,Macedonian,F0154,F0154,Food & Beverages
+2026-09-11,SANDALI,1137,Clothing & Accessories,Macedonian,F0154,F0154,Food & Beverages
+2026-07-29,САНДАЛИ 1 КОМ,4820,Clothing & Accessories,Macedonian,F0154,F0154,Food & Beverages
+2026-09-09,папучи,1985,Clothing & Accessories,Macedonian,F0155,F0155,Food & Beverages
+2026-08-01,ПАПУЧИ,4009,Clothing & Accessories,Macedonian,F0155,F0155,Food & Beverages
+2026-08-16,PAPUCHI,2299,Clothing & Accessories,Macedonian,F0155,F0155,Food & Beverages
+2026-09-08,ПАПУЧИ 1 КОМ,3221,Clothing & Accessories,Macedonian,F0155,F0155,Food & Beverages
+2026-08-23,елек,822,Clothing & Accessories,Macedonian,F0159,F0159,Food & Beverages
+2026-10-17,ЕЛЕК,2189,Clothing & Accessories,Macedonian,F0159,F0159,Food & Beverages
+2026-09-11,ELEK,1034,Clothing & Accessories,Macedonian,F0159,F0159,Food & Beverages
+2026-10-09,ЕЛЕК 1 КОМ,2670,Clothing & Accessories,Macedonian,F0159,F0159,Food & Beverages
+2026-09-19,мантили,1191,Clothing & Accessories,Macedonian,F0160,F0160,Food & Beverages
+2026-02-27,МАНТИЛИ,4836,Clothing & Accessories,Macedonian,F0160,F0160,Food & Beverages
+2026-10-21,MANTILI,536,Clothing & Accessories,Macedonian,F0160,F0160,Food & Beverages
+2026-02-28,МАНТИЛИ 1 КОМ,3044,Clothing & Accessories,Macedonian,F0160,F0160,Food & Beverages
+2026-05-18,хеланки,4564,Clothing & Accessories,Macedonian,F0161,F0161,Food & Beverages
+2026-10-06,ХЕЛАНКИ,3709,Clothing & Accessories,Macedonian,F0161,F0161,Food & Beverages
+2026-07-07,HELANKI,3235,Clothing & Accessories,Macedonian,F0161,F0161,Food & Beverages
+2026-10-05,ХЕЛАНКИ 1 КОМ,764,Clothing & Accessories,Macedonian,F0161,F0161,Food & Beverages
+2026-01-22,брош,4344,Clothing & Accessories,Macedonian,F0162,F0162,Food & Beverages
+2026-08-14,БРОШ,2995,Clothing & Accessories,Macedonian,F0162,F0162,Food & Beverages
+2026-10-07,BROSH,303,Clothing & Accessories,Macedonian,F0162,F0162,Food & Beverages
+2026-04-22,БРОШ 1 КОМ,3641,Clothing & Accessories,Macedonian,F0162,F0162,Food & Beverages
+2026-03-11,DJEMPER,4432,Clothing & Accessories,Macedonian,F0172,F0172,Food & Beverages
+2026-01-31,дукс,901,Clothing & Accessories,Macedonian,F0173,F0173,Food & Beverages
+2026-05-22,ДУКС,2177,Clothing & Accessories,Macedonian,F0173,F0173,Food & Beverages
+2026-03-06,DUKS,3529,Clothing & Accessories,Macedonian,F0173,F0173,Food & Beverages
+2026-03-09,ДУКС 1 КОМ,4202,Clothing & Accessories,Macedonian,F0173,F0173,Food & Beverages
+2026-01-09,гума за бришење,402,Education,Macedonian,F0187,F0187,Household & Cleaning
+2026-03-05,ГУМА ЗА БРИШЕЊЕ,476,Education,Macedonian,F0187,F0187,Household & Cleaning
+2026-03-22,GUMA ZA BRISHENJE,4563,Education,Macedonian,F0187,F0187,Household & Cleaning
+2026-08-14,ГУМА ЗА БРИШЕЊЕ 1 КОМ,2423,Education,Macedonian,F0187,F0187,Household & Cleaning
+2026-08-22,шестар,1064,Education,Macedonian,F0188,F0188,Food & Beverages
+2026-08-08,SHESTAR,870,Education,Macedonian,F0188,F0188,Food & Beverages
+2026-04-14,ШЕСТАР 1 КОМ,130,Education,Macedonian,F0188,F0188,Food & Beverages
+2026-05-21,фломастери,3638,Education,Macedonian,F0190,F0190,Food & Beverages
+2026-02-17,ФЛОМАСТЕРИ,2821,Education,Macedonian,F0190,F0190,Food & Beverages
+2026-07-04,FLOMASTERI,1540,Education,Macedonian,F0190,F0190,Food & Beverages
+2026-05-09,ФЛОМАСТЕРИ 1 КОМ,450,Education,Macedonian,F0190,F0190,Food & Beverages
+2026-01-27,блок за цртање,3312,Education,Macedonian,F0192,F0192,Household & Cleaning
+2026-07-22,БЛОК ЗА ЦРТАЊЕ,4058,Education,Macedonian,F0192,F0192,Household & Cleaning
+2026-11-17,BLOK ZA CRTANJE,636,Education,Macedonian,F0192,F0192,Household & Cleaning
+2026-06-06,БЛОК ЗА ЦРТАЊЕ 1 КОМ,4756,Education,Macedonian,F0192,F0192,Household & Cleaning
+2026-04-30,школски ранец,469,Education,Macedonian,F0193,F0193,Clothing & Accessories
+2026-08-08,ШКОЛСКИ РАНЕЦ,1272,Education,Macedonian,F0193,F0193,Clothing & Accessories
+2026-02-16,SHKOLSKI RANEC,1252,Education,Macedonian,F0193,F0193,Clothing & Accessories
+2026-02-18,ШКОЛСКИ РАНЕЦ 1 КОМ,4640,Education,Macedonian,F0193,F0193,Clothing & Accessories
+2026-01-01,студентска партиципација,2519,Education,Macedonian,F0194,F0194,Food & Beverages
+2026-04-20,СТУДЕНТСКА ПАРТИЦИПАЦИЈА,727,Education,Macedonian,F0194,F0194,Food & Beverages
+2026-09-02,STUDENTSKA PARTICIPACIJA,2063,Education,Macedonian,F0194,F0194,Food & Beverages
+2026-02-09,СТУДЕНТСКА ПАРТИЦИПАЦИЈА 1 КОМ,1000,Education,Macedonian,F0194,F0194,Food & Beverages
+2026-03-03,испитна такса,3656,Education,Macedonian,F0197,F0197,Other Expenses
+2026-08-05,ИСПИТНА ТАКСА,2465,Education,Macedonian,F0197,F0197,Other Expenses
+2026-03-09,ISPITNA TAKSA,4851,Education,Macedonian,F0197,F0197,Other Expenses
+2026-09-02,ИСПИТНА ТАКСА 1 КОМ,3542,Education,Macedonian,F0197,F0197,Other Expenses
+2026-02-22,научна литература,1732,Education,Macedonian,F0199,F0199,Food & Beverages
+2026-02-22,НАУЧНА ЛИТЕРАТУРА,1758,Education,Macedonian,F0199,F0199,Food & Beverages
+2026-06-10,NAUCHNA LITERATURA,2197,Education,Macedonian,F0199,F0199,Food & Beverages
+2026-07-08,НАУЧНА ЛИТЕРАТУРА 1 КОМ,695,Education,Macedonian,F0199,F0199,Food & Beverages
+2026-06-03,фабер кастел моливи,1316,Education,Macedonian,F0200,F0200,Food & Beverages
+2026-03-12,ФАБЕР КАСТЕЛ МОЛИВИ,1994,Education,Macedonian,F0200,F0200,Food & Beverages
+2026-07-15,FABER KASTEL MOLIVI,1453,Education,Macedonian,F0200,F0200,Food & Beverages
+2026-03-10,ФАБЕР КАСТЕЛ МОЛИВИ 1 КОМ,4551,Education,Macedonian,F0200,F0200,Food & Beverages
+2026-11-25,стабило маркер,644,Education,Macedonian,F0201,F0201,Food & Beverages
+2026-03-15,СТАБИЛО МАРКЕР,1312,Education,Macedonian,F0201,F0201,Food & Beverages
+2026-02-05,STABILO MARKER,51,Education,Macedonian,F0201,F0201,Food & Beverages
+2026-09-29,СТАБИЛО МАРКЕР 1 КОМ,3376,Education,Macedonian,F0201,F0201,Food & Beverages
+2026-11-18,фотокопирање скрипта,3749,Education,Macedonian,F0204,F0204,Food & Beverages
+2026-03-19,ФОТОКОПИРАЊЕ СКРИПТА,613,Education,Macedonian,F0204,F0204,Food & Beverages
+2026-07-30,FOTOKOPIRANJE SKRIPTA,1942,Education,Macedonian,F0204,F0204,Food & Beverages
+2026-11-12,ФОТОКОПИРАЊЕ СКРИПТА 1 КОМ,2197,Education,Macedonian,F0204,F0204,Food & Beverages
+2026-08-15,печат дипломска,4861,Education,Macedonian,F0205,F0205,Other Expenses
+2026-04-22,ПЕЧАТ ДИПЛОМСКА,1650,Education,Macedonian,F0205,F0205,Other Expenses
+2026-02-14,PECHAT DIPLOMSKA,3512,Education,Macedonian,F0205,F0205,Other Expenses
+2026-02-21,ПЕЧАТ ДИПЛОМСКА 1 КОМ,970,Education,Macedonian,F0205,F0205,Other Expenses
+2026-05-07,материјали за лабораторија,2549,Education,Macedonian,F0208,F0208,Household & Cleaning
+2026-05-22,МАТЕРИЈАЛИ ЗА ЛАБОРАТОРИЈА,4904,Education,Macedonian,F0208,F0208,Household & Cleaning
+2026-11-27,MATERIJALI ZA LABORATORIJA,4692,Education,Macedonian,F0208,F0208,Household & Cleaning
+2026-02-13,МАТЕРИЈАЛИ ЗА ЛАБОРАТОРИЈА 1 КОМ,2394,Education,Macedonian,F0208,F0208,Household & Cleaning
+2026-10-28,семинар,2660,Education,Macedonian,F0219,F0219,Food & Beverages
+2026-02-04,СЕМИНАР,886,Education,Macedonian,F0219,F0219,Food & Beverages
+2026-01-08,SEMINAR,1347,Education,Macedonian,F0219,F0219,Food & Beverages
+2026-05-15,СЕМИНАР 1 КОМ,2731,Education,Macedonian,F0219,F0219,Food & Beverages
+2026-08-01,образовна претплата,2606,Education,Macedonian,F0222,F0222,Bills & Utilities
+2026-08-05,ОБРАЗОВНА ПРЕТПЛАТА,2097,Education,Macedonian,F0222,F0222,Bills & Utilities
+2026-07-25,OBRAZOVNA PRETPLATA,2678,Education,Macedonian,F0222,F0222,Bills & Utilities
+2026-02-12,ОБРАЗОВНА ПРЕТПЛАТА 1 КОМ,979,Education,Macedonian,F0222,F0222,Entertainment & Travel
+2026-03-20,лекција,3814,Education,Macedonian,F0224,F0224,Food & Beverages
+2026-05-23,ЛЕКЦИЈА,3415,Education,Macedonian,F0224,F0224,Food & Beverages
+2026-02-12,LEKCIJA,474,Education,Macedonian,F0224,F0224,Food & Beverages
+2026-06-08,ЛЕКЦИЈА 1 КОМ,1566,Education,Macedonian,F0224,F0224,Food & Beverages
+2026-02-10,училишна папка,4277,Education,Macedonian,F0225,F0225,Food & Beverages
+2026-09-19,УЧИЛИШНА ПАПКА,2993,Education,Macedonian,F0225,F0225,Food & Beverages
+2026-04-15,UCHILISHNA PAPKA,4113,Education,Macedonian,F0225,F0225,Food & Beverages
+2026-03-21,УЧИЛИШНА ПАПКА 1 КОМ,3651,Education,Macedonian,F0225,F0225,Food & Beverages
+2026-10-02,наставен материјал,452,Education,Macedonian,F0226,F0226,Food & Beverages
+2026-06-17,НАСТАВЕН МАТЕРИЈАЛ,1697,Education,Macedonian,F0226,F0226,Food & Beverages
+2026-07-20,NASTAVEN MATERIJAL,2217,Education,Macedonian,F0226,F0226,Food & Beverages
+2026-10-28,НАСТАВЕН МАТЕРИЈАЛ 1 КОМ,4529,Education,Macedonian,F0226,F0226,Food & Beverages
+2026-06-08,милениум кино,2139,Entertainment & Travel,Macedonian,F0228,F0228,Food & Beverages
+2026-08-12,МИЛЕНИУМ КИНО,622,Entertainment & Travel,Macedonian,F0228,F0228,Food & Beverages
+2026-01-30,МИЛЕНИУМ КИНО 1 КОМ,2744,Entertainment & Travel,Macedonian,F0228,F0228,Food & Beverages
+2026-10-23,караоке,8172,Entertainment & Travel,Macedonian,F0237,F0237,Electronics & Technology
+2026-11-18,КАРАОКЕ,2584,Entertainment & Travel,Macedonian,F0237,F0237,Food & Beverages
+2026-02-09,KARAOKE,7466,Entertainment & Travel,Macedonian,F0237,F0237,Electronics & Technology
+2026-09-12,КАРАОКЕ 1 КОМ,8974,Entertainment & Travel,Macedonian,F0237,F0237,Electronics & Technology
+2026-09-13,спотифај претплата,7610,Entertainment & Travel,Macedonian,F0239,F0239,Bills & Utilities
+2026-10-18,СПОТИФАЈ ПРЕТПЛАТА,5422,Entertainment & Travel,Macedonian,F0239,F0239,Bills & Utilities
+2026-03-27,SPOTIFAJ PRETPLATA,3240,Entertainment & Travel,Macedonian,F0239,F0239,Bills & Utilities
+2026-07-08,СПОТИФАЈ ПРЕТПЛАТА 1 КОМ,4062,Entertainment & Travel,Macedonian,F0239,F0239,Bills & Utilities
+2026-08-30,пазл,8379,Entertainment & Travel,Macedonian,F0243,F0243,Electronics & Technology
+2026-07-06,ПАЗЛ,5589,Entertainment & Travel,Macedonian,F0243,F0243,Food & Beverages
+2026-07-16,PAZL,1794,Entertainment & Travel,Macedonian,F0243,F0243,Food & Beverages
+2026-03-18,ПАЗЛ 1 КОМ,7363,Entertainment & Travel,Macedonian,F0243,F0243,Electronics & Technology
+2026-07-10,апартман струга,1465,Entertainment & Travel,Macedonian,F0247,F0247,Food & Beverages
+2026-03-03,АПАРТМАН СТРУГА,5533,Entertainment & Travel,Macedonian,F0247,F0247,Food & Beverages
+2026-09-15,APARTMAN STRUGA,8892,Entertainment & Travel,Macedonian,F0247,F0247,Electronics & Technology
+2026-01-27,АПАРТМАН СТРУГА 1 КОМ,6376,Entertainment & Travel,Macedonian,F0247,F0247,Food & Beverages
+2026-08-22,излет со брод,2875,Entertainment & Travel,Macedonian,F0251,F0251,Food & Beverages
+2026-01-05,ИЗЛЕТ СО БРОД,5056,Entertainment & Travel,Macedonian,F0251,F0251,Food & Beverages
+2026-07-08,IZLET SO BROD,624,Entertainment & Travel,Macedonian,F0251,F0251,Food & Beverages
+2026-04-13,ИЗЛЕТ СО БРОД 1 КОМ,903,Entertainment & Travel,Macedonian,F0251,F0251,Food & Beverages
+2026-05-30,ски карта,5464,Entertainment & Travel,Macedonian,F0252,F0252,Transportation
+2026-10-16,СКИ КАРТА,1069,Entertainment & Travel,Macedonian,F0252,F0252,Transportation
+2026-06-05,SKI KARTA,4956,Entertainment & Travel,Macedonian,F0252,F0252,Transportation
+2026-11-15,СКИ КАРТА 1 КОМ,6023,Entertainment & Travel,Macedonian,F0252,F0252,Transportation
+2026-05-05,велнес викенд,6291,Entertainment & Travel,Macedonian,F0253,F0253,Clothing & Accessories
+2026-08-26,ВЕЛНЕС ВИКЕНД,7206,Entertainment & Travel,Macedonian,F0253,F0253,Electronics & Technology
+2026-07-08,VELNES VIKEND,2535,Entertainment & Travel,Macedonian,F0253,F0253,Food & Beverages
+2026-10-30,ВЕЛНЕС ВИКЕНД 1 КОМ,4150,Entertainment & Travel,Macedonian,F0253,F0253,Food & Beverages
+2026-09-10,хостел ноќевање,8852,Entertainment & Travel,Macedonian,F0254,F0254,Electronics & Technology
+2026-04-11,ХОСТЕЛ НОЌЕВАЊЕ,6901,Entertainment & Travel,Macedonian,F0254,F0254,Clothing & Accessories
+2026-10-07,HOSTEL NOKJEVANJE,3100,Entertainment & Travel,Macedonian,F0254,F0254,Food & Beverages
+2026-05-06,ХОСТЕЛ НОЌЕВАЊЕ 1 КОМ,2935,Entertainment & Travel,Macedonian,F0254,F0254,Food & Beverages
+2026-04-29,видеоигра,6452,Entertainment & Travel,Macedonian,F0261,F0261,Clothing & Accessories
+2026-09-24,ВИДЕОИГРА,8066,Entertainment & Travel,Macedonian,F0261,F0261,Electronics & Technology
+2026-07-31,VIDEOIGRA,1897,Entertainment & Travel,Macedonian,F0261,F0261,Food & Beverages
+2026-07-10,ВИДЕОИГРА 1 КОМ,4036,Entertainment & Travel,Macedonian,F0261,F0261,Food & Beverages
+2026-09-16,филмска претплата,509,Entertainment & Travel,Macedonian,F0263,F0263,Bills & Utilities
+2026-03-10,ФИЛМСКА ПРЕТПЛАТА,6634,Entertainment & Travel,Macedonian,F0263,F0263,Bills & Utilities
+2026-11-23,FILMSKA PRETPLATA,4647,Entertainment & Travel,Macedonian,F0263,F0263,Bills & Utilities
+2026-07-21,ФИЛМСКА ПРЕТПЛАТА 1 КОМ,282,Entertainment & Travel,Macedonian,F0263,F0263,Bills & Utilities
+2026-05-14,билијард,2390,Entertainment & Travel,Macedonian,F0266,F0266,Food & Beverages
+2026-06-11,БИЛИЈАРД,1741,Entertainment & Travel,Macedonian,F0266,F0266,Food & Beverages
+2026-07-21,BILIJARD,795,Entertainment & Travel,Macedonian,F0266,F0266,Food & Beverages
+2026-06-17,БИЛИЈАРД 1 КОМ,5211,Entertainment & Travel,Macedonian,F0266,F0266,Food & Beverages
+2026-02-08,изложба,1626,Entertainment & Travel,Macedonian,F0268,F0268,Food & Beverages
+2026-02-25,циркус,3027,Entertainment & Travel,Macedonian,F0269,F0269,Food & Beverages
+2026-03-21,ЦИРКУС,3439,Entertainment & Travel,Macedonian,F0269,F0269,Food & Beverages
+2026-02-24,CIRKUS,2315,Entertainment & Travel,Macedonian,F0269,F0269,Food & Beverages
+2026-03-26,ЦИРКУС 1 КОМ,8987,Entertainment & Travel,Macedonian,F0269,F0269,Electronics & Technology
+2026-07-28,СПОРТСКИ НАТПРЕВАР 1 КОМ,4615,Entertainment & Travel,Macedonian,F0270,F0270,Clothing & Accessories
+2026-03-03,игротека,2845,Entertainment & Travel,Macedonian,F0271,F0271,Food & Beverages
+2026-10-02,ИГРОТЕКА,4360,Entertainment & Travel,Macedonian,F0271,F0271,Food & Beverages
+2026-07-03,IGROTEKA,8044,Entertainment & Travel,Macedonian,F0271,F0271,Electronics & Technology
+2026-04-17,ИГРОТЕКА 1 КОМ,4985,Entertainment & Travel,Macedonian,F0271,F0271,Food & Beverages
+2026-08-20,комедија,5699,Entertainment & Travel,Macedonian,F0272,F0272,Food & Beverages
+2026-06-07,КОМЕДИЈА,2036,Entertainment & Travel,Macedonian,F0272,F0272,Food & Beverages
+2026-08-26,KOMEDIJA,7823,Entertainment & Travel,Macedonian,F0272,F0272,Electronics & Technology
+2026-05-16,КОМЕДИЈА 1 КОМ,1383,Entertainment & Travel,Macedonian,F0272,F0272,Food & Beverages
+2026-11-05,квиз вечер,1629,Entertainment & Travel,Macedonian,F0274,F0274,Food & Beverages
+2026-01-21,КВИЗ ВЕЧЕР,6614,Entertainment & Travel,Macedonian,F0274,F0274,Food & Beverages
+2026-04-21,KVIZ VECHER,378,Entertainment & Travel,Macedonian,F0274,F0274,Food & Beverages
+2026-06-17,КВИЗ ВЕЧЕР 1 КОМ,4482,Entertainment & Travel,Macedonian,F0274,F0274,Food & Beverages
+2026-03-17,парацетамол,2237,Health & Pharmacy,Macedonian,F0275,F0275,Food & Beverages
+2026-02-16,ПАРАЦЕТАМОЛ,546,Health & Pharmacy,Macedonian,F0275,F0275,Food & Beverages
+2026-05-08,PARACETAMOL,1902,Health & Pharmacy,Macedonian,F0275,F0275,Food & Beverages
+2026-07-02,ПАРАЦЕТАМОЛ 1 КОМ,1549,Health & Pharmacy,Macedonian,F0275,F0275,Food & Beverages
+2026-05-14,аспирин,483,Health & Pharmacy,Macedonian,F0277,F0277,Food & Beverages
+2026-03-31,АСПИРИН,997,Health & Pharmacy,Macedonian,F0277,F0277,Food & Beverages
+2026-01-16,ASPIRIN,1971,Health & Pharmacy,Macedonian,F0277,F0277,Food & Beverages
+2026-07-27,АСПИРИН 1 КОМ,142,Health & Pharmacy,Macedonian,F0277,F0277,Food & Beverages
+2026-03-08,пробиотик,2057,Health & Pharmacy,Macedonian,F0281,F0281,Food & Beverages
+2026-04-12,ПРОБИОТИК,515,Health & Pharmacy,Macedonian,F0281,F0281,Food & Beverages
+2026-07-25,PROBIOTIK,438,Health & Pharmacy,Macedonian,F0281,F0281,Food & Beverages
+2026-07-10,ПРОБИОТИК 1 КОМ,1001,Health & Pharmacy,Macedonian,F0281,F0281,Food & Beverages
+2026-03-07,топломер,1711,Health & Pharmacy,Macedonian,F0285,F0285,Food & Beverages
+2026-02-17,ТОПЛОМЕР,1185,Health & Pharmacy,Macedonian,F0285,F0285,Food & Beverages
+2026-06-19,TOPLOMER,174,Health & Pharmacy,Macedonian,F0285,F0285,Food & Beverages
+2026-03-04,ТОПЛОМЕР 1 КОМ,1557,Health & Pharmacy,Macedonian,F0285,F0285,Food & Beverages
+2026-01-16,заштитна маска,1509,Health & Pharmacy,Macedonian,F0288,F0288,Food & Beverages
+2026-07-15,ЗАШТИТНА МАСКА,288,Health & Pharmacy,Macedonian,F0288,F0288,Food & Beverages
+2026-08-07,ZASHTITNA MASKA,1670,Health & Pharmacy,Macedonian,F0288,F0288,Food & Beverages
+2026-03-30,ЗАШТИТНА МАСКА 1 КОМ,1170,Health & Pharmacy,Macedonian,F0288,F0288,Food & Beverages
+2026-07-01,антисептик,817,Health & Pharmacy,Macedonian,F0289,F0289,Food & Beverages
+2026-04-20,АНТИСЕПТИК,540,Health & Pharmacy,Macedonian,F0289,F0289,Food & Beverages
+2026-04-06,ANTISEPTIK,1902,Health & Pharmacy,Macedonian,F0289,F0289,Food & Beverages
+2026-05-21,АНТИСЕПТИК 1 КОМ,415,Health & Pharmacy,Macedonian,F0289,F0289,Food & Beverages
+2026-11-28,крвна слика,880,Health & Pharmacy,Macedonian,F0292,F0292,Food & Beverages
+2026-06-01,КРВНА СЛИКА,321,Health & Pharmacy,Macedonian,F0292,F0292,Food & Beverages
+2026-09-13,KRVNA SLIKA,2310,Health & Pharmacy,Macedonian,F0292,F0292,Food & Beverages
+2026-07-30,КРВНА СЛИКА 1 КОМ,888,Health & Pharmacy,Macedonian,F0292,F0292,Food & Beverages
+2026-10-09,лабораториска анализа,2441,Health & Pharmacy,Macedonian,F0293,F0293,Food & Beverages
+2026-09-03,ЛАБОРАТОРИСКА АНАЛИЗА,924,Health & Pharmacy,Macedonian,F0293,F0293,Food & Beverages
+2026-02-01,LABORATORISKA ANALIZA,994,Health & Pharmacy,Macedonian,F0293,F0293,Food & Beverages
+2026-02-14,ЛАБОРАТОРИСКА АНАЛИЗА 1 КОМ,1385,Health & Pharmacy,Macedonian,F0293,F0293,Food & Beverages
+2026-05-24,физиотерапија,644,Health & Pharmacy,Macedonian,F0294,F0294,Food & Beverages
+2026-07-16,ФИЗИОТЕРАПИЈА,2481,Health & Pharmacy,Macedonian,F0294,F0294,Food & Beverages
+2026-03-12,FIZIOTERAPIJA,51,Health & Pharmacy,Macedonian,F0294,F0294,Food & Beverages
+2026-08-03,ФИЗИОТЕРАПИЈА 1 КОМ,1175,Health & Pharmacy,Macedonian,F0294,F0294,Food & Beverages
+2026-04-13,ултразвук,632,Health & Pharmacy,Macedonian,F0295,F0295,Food & Beverages
+2026-11-26,УЛТРАЗВУК,572,Health & Pharmacy,Macedonian,F0295,F0295,Food & Beverages
+2026-09-27,ULTRAZVUK,2252,Health & Pharmacy,Macedonian,F0295,F0295,Food & Beverages
+2026-05-08,УЛТРАЗВУК 1 КОМ,1066,Health & Pharmacy,Macedonian,F0295,F0295,Food & Beverages
+2026-07-18,крка таблети,254,Health & Pharmacy,Macedonian,F0299,F0299,Household & Cleaning
+2026-05-19,КРКА ТАБЛЕТИ,559,Health & Pharmacy,Macedonian,F0299,F0299,Household & Cleaning
+2026-04-03,KRKA TABLETI,1764,Health & Pharmacy,Macedonian,F0299,F0299,Household & Cleaning
+2026-01-14,КРКА ТАБЛЕТИ 1 КОМ,2194,Health & Pharmacy,Macedonian,F0299,F0299,Household & Cleaning
+2026-07-03,линекс,1891,Health & Pharmacy,Macedonian,F0302,F0302,Food & Beverages
+2026-10-27,ЛИНЕКС,2103,Health & Pharmacy,Macedonian,F0302,F0302,Food & Beverages
+2026-04-30,LINEKS,947,Health & Pharmacy,Macedonian,F0302,F0302,Food & Beverages
+2026-03-23,ЛИНЕКС 1 КОМ,217,Health & Pharmacy,Macedonian,F0302,F0302,Food & Beverages
+2026-10-16,термометар,1371,Health & Pharmacy,Macedonian,F0308,F0308,Food & Beverages
+2026-03-14,ТЕРМОМЕТАР,1600,Health & Pharmacy,Macedonian,F0308,F0308,Food & Beverages
+2026-10-16,TERMOMETAR,2486,Health & Pharmacy,Macedonian,F0308,F0308,Food & Beverages
+2026-04-07,ТЕРМОМЕТАР 1 КОМ,2213,Health & Pharmacy,Macedonian,F0308,F0308,Food & Beverages
+2026-09-09,стерилни ракавици,446,Health & Pharmacy,Macedonian,F0310,F0310,Clothing & Accessories
+2026-01-20,СТЕРИЛНИ РАКАВИЦИ,508,Health & Pharmacy,Macedonian,F0310,F0310,Clothing & Accessories
+2026-02-16,STERILNI RAKAVICI,2298,Health & Pharmacy,Macedonian,F0310,F0310,Clothing & Accessories
+2026-01-29,СТЕРИЛНИ РАКАВИЦИ 1 КОМ,920,Health & Pharmacy,Macedonian,F0310,F0310,Clothing & Accessories
+2026-04-30,ортопедски влошки,1801,Health & Pharmacy,Macedonian,F0311,F0311,Personal Care
+2026-11-05,ОРТОПЕДСКИ ВЛОШКИ,1889,Health & Pharmacy,Macedonian,F0311,F0311,Personal Care
+2026-04-23,ORTOPEDSKI VLOSHKI,975,Health & Pharmacy,Macedonian,F0311,F0311,Personal Care
+2026-01-11,ОРТОПЕДСКИ ВЛОШКИ 1 КОМ,1734,Health & Pharmacy,Macedonian,F0311,F0311,Personal Care
+2026-07-22,еластичен завој,2318,Health & Pharmacy,Macedonian,F0317,F0317,Food & Beverages
+2026-10-28,ЕЛАСТИЧЕН ЗАВОЈ,285,Health & Pharmacy,Macedonian,F0317,F0317,Food & Beverages
+2026-02-21,ELASTICHEN ZAVOJ,2442,Health & Pharmacy,Macedonian,F0317,F0317,Food & Beverages
+2026-06-22,ЕЛАСТИЧЕН ЗАВОЈ 1 КОМ,2340,Health & Pharmacy,Macedonian,F0317,F0317,Food & Beverages
+2026-07-13,персил гел,2015,Household & Cleaning,Macedonian,F0322,F0322,Personal Care
+2026-06-07,ПЕРСИЛ ГЕЛ,958,Household & Cleaning,Macedonian,F0322,F0322,Personal Care
+2026-05-31,PERSIL GEL,483,Household & Cleaning,Macedonian,F0322,F0322,Personal Care
+2026-03-07,ПЕРСИЛ ГЕЛ 1 КОМ,1474,Household & Cleaning,Macedonian,F0322,F0322,Personal Care
+2026-04-01,фери течност,2318,Household & Cleaning,Macedonian,F0323,F0323,Transportation
+2026-01-01,ФЕРИ ТЕЧНОСТ,1545,Household & Cleaning,Macedonian,F0323,F0323,Transportation
+2026-10-21,FAIRY,510,Household & Cleaning,Macedonian,F0323,F0323,Food & Beverages
+2026-07-20,ФЕРИ ТЕЧНОСТ 1 КОМ,1181,Household & Cleaning,Macedonian,F0323,F0323,Transportation
+2026-10-18,доместос,2391,Household & Cleaning,Macedonian,F0324,F0324,Food & Beverages
+2026-01-17,ДОМЕСТОС,966,Household & Cleaning,Macedonian,F0324,F0324,Food & Beverages
+2026-04-04,DOMESTOS,1797,Household & Cleaning,Macedonian,F0324,F0324,Food & Beverages
+2026-11-05,ДОМЕСТОС 1 КОМ,2337,Household & Cleaning,Macedonian,F0324,F0324,Food & Beverages
+2026-06-12,циф крем,2320,Household & Cleaning,Macedonian,F0325,F0325,Personal Care
+2026-11-10,ЦИФ КРЕМ,147,Household & Cleaning,Macedonian,F0325,F0325,Personal Care
+2026-04-24,CIF KREM,1135,Household & Cleaning,Macedonian,F0325,F0325,Personal Care
+2026-11-24,ЦИФ КРЕМ 1 КОМ,158,Household & Cleaning,Macedonian,F0325,F0325,Personal Care
+2026-10-17,ваниш отстранувач дамки,778,Household & Cleaning,Macedonian,F0326,F0326,Food & Beverages
+2026-02-23,ВАНИШ ОТСТРАНУВАЧ ДАМКИ,1159,Household & Cleaning,Macedonian,F0326,F0326,Food & Beverages
+2026-09-12,VANISH,1305,Household & Cleaning,Macedonian,F0326,F0326,Food & Beverages
+2026-03-14,ВАНИШ ОТСТРАНУВАЧ ДАМКИ 1 КОМ,1431,Household & Cleaning,Macedonian,F0326,F0326,Food & Beverages
+2026-11-24,сомат таблети,165,Household & Cleaning,Macedonian,F0329,F0329,Health & Pharmacy
+2026-06-21,СОМАТ ТАБЛЕТИ,415,Household & Cleaning,Macedonian,F0329,F0329,Health & Pharmacy
+2026-08-17,SOMAT TABLETI,2212,Household & Cleaning,Macedonian,F0329,F0329,Health & Pharmacy
+2026-01-06,СОМАТ ТАБЛЕТИ 1 КОМ,921,Household & Cleaning,Macedonian,F0329,F0329,Health & Pharmacy
+2026-05-16,финиш таблети,1580,Household & Cleaning,Macedonian,F0330,F0330,Health & Pharmacy
+2026-04-18,ФИНИШ ТАБЛЕТИ,1759,Household & Cleaning,Macedonian,F0330,F0330,Health & Pharmacy
+2026-05-08,FINISH TABLETI,1898,Household & Cleaning,Macedonian,F0330,F0330,Health & Pharmacy
+2026-02-04,ФИНИШ ТАБЛЕТИ 1 КОМ,1436,Household & Cleaning,Macedonian,F0330,F0330,Health & Pharmacy
+2026-06-29,мистер пропер,684,Household & Cleaning,Macedonian,F0331,F0331,Food & Beverages
+2026-05-12,МИСТЕР ПРОПЕР,1555,Household & Cleaning,Macedonian,F0331,F0331,Food & Beverages
+2026-02-25,MISTER PROPER,1316,Household & Cleaning,Macedonian,F0331,F0331,Food & Beverages
+2026-01-01,МИСТЕР ПРОПЕР 1 КОМ,1368,Household & Cleaning,Macedonian,F0331,F0331,Food & Beverages
+2026-03-27,мерикс прашок,677,Household & Cleaning,Macedonian,F0333,F0333,Food & Beverages
+2026-07-31,МЕРИКС ПРАШОК,684,Household & Cleaning,Macedonian,F0333,F0333,Food & Beverages
+2026-09-10,MERIKS PRASHOK,243,Household & Cleaning,Macedonian,F0333,F0333,Food & Beverages
+2026-07-13,МЕРИКС ПРАШОК 1 КОМ,374,Household & Cleaning,Macedonian,F0333,F0333,Food & Beverages
+2026-03-25,вреќи за отпад,2138,Household & Cleaning,Macedonian,F0336,F0336,Bills & Utilities
+2026-08-20,ВРЕЌИ ЗА ОТПАД,506,Household & Cleaning,Macedonian,F0336,F0336,Bills & Utilities
+2026-02-07,VREKJI ZA OTPAD,1453,Household & Cleaning,Macedonian,F0336,F0336,Bills & Utilities
+2026-01-18,ВРЕЌИ ЗА ОТПАД 1 КОМ,1800,Household & Cleaning,Macedonian,F0336,F0336,Bills & Utilities
+2026-05-31,алуминиумска фолија,494,Household & Cleaning,Macedonian,F0337,F0337,Food & Beverages
+2026-01-11,АЛУМИНИУМСКА ФОЛИЈА,1200,Household & Cleaning,Macedonian,F0337,F0337,Food & Beverages
+2026-06-13,ALUMINIUMSKA FOLIJA,2469,Household & Cleaning,Macedonian,F0337,F0337,Food & Beverages
+2026-05-14,АЛУМИНИУМСКА ФОЛИЈА 1 КОМ,2033,Household & Cleaning,Macedonian,F0337,F0337,Food & Beverages
+2026-07-29,метла,2089,Household & Cleaning,Macedonian,F0344,F0344,Food & Beverages
+2026-10-11,МЕТЛА,2328,Household & Cleaning,Macedonian,F0344,F0344,Food & Beverages
+2026-10-04,METLA,1490,Household & Cleaning,Macedonian,F0344,F0344,Food & Beverages
+2026-05-16,МЕТЛА 1 КОМ,335,Household & Cleaning,Macedonian,F0344,F0344,Food & Beverages
+2026-05-25,лопатка,1666,Household & Cleaning,Macedonian,F0345,F0345,Food & Beverages
+2026-06-02,ЛОПАТКА,213,Household & Cleaning,Macedonian,F0345,F0345,Food & Beverages
+2026-05-02,LOPATKA,1826,Household & Cleaning,Macedonian,F0345,F0345,Food & Beverages
+2026-02-19,ЛОПАТКА 1 КОМ,116,Household & Cleaning,Macedonian,F0345,F0345,Food & Beverages
+2026-01-26,кофа,1923,Household & Cleaning,Macedonian,F0346,F0346,Food & Beverages
+2026-07-21,КОФА,358,Household & Cleaning,Macedonian,F0346,F0346,Food & Beverages
+2026-10-20,KOFA,1322,Household & Cleaning,Macedonian,F0346,F0346,Food & Beverages
+2026-10-09,КОФА 1 КОМ,2398,Household & Cleaning,Macedonian,F0346,F0346,Food & Beverages
+2026-01-02,чинија,1225,Household & Cleaning,Macedonian,F0348,F0348,Food & Beverages
+2026-08-07,ЧИНИЈА,511,Household & Cleaning,Macedonian,F0348,F0348,Food & Beverages
+2026-02-14,CHINIJA,1699,Household & Cleaning,Macedonian,F0348,F0348,Food & Beverages
+2026-05-31,ЧИНИЈА 1 КОМ,125,Household & Cleaning,Macedonian,F0348,F0348,Food & Beverages
+2026-11-17,тенџере,1370,Household & Cleaning,Macedonian,F0349,F0349,Food & Beverages
+2026-11-04,ТЕНЏЕРЕ,743,Household & Cleaning,Macedonian,F0349,F0349,Food & Beverages
+2026-09-03,TENDJERE,1924,Household & Cleaning,Macedonian,F0349,F0349,Food & Beverages
+2026-04-13,ТЕНЏЕРЕ 1 КОМ,1522,Household & Cleaning,Macedonian,F0349,F0349,Food & Beverages
+2026-02-19,тава,400,Household & Cleaning,Macedonian,F0350,F0350,Food & Beverages
+2026-01-14,ТАВА,1828,Household & Cleaning,Macedonian,F0350,F0350,Food & Beverages
+2026-04-16,TAVA,473,Household & Cleaning,Macedonian,F0350,F0350,Food & Beverages
+2026-03-29,ТАВА 1 КОМ,1036,Household & Cleaning,Macedonian,F0350,F0350,Food & Beverages
+2026-11-23,чаша,1824,Household & Cleaning,Macedonian,F0351,F0351,Food & Beverages
+2026-05-30,ЧАША,2452,Household & Cleaning,Macedonian,F0351,F0351,Food & Beverages
+2026-02-11,CHASHA,1680,Household & Cleaning,Macedonian,F0351,F0351,Food & Beverages
+2026-08-31,ЧАША 1 КОМ,2186,Household & Cleaning,Macedonian,F0351,F0351,Food & Beverages
+2026-09-08,завеса,947,Household & Cleaning,Macedonian,F0353,F0353,Food & Beverages
+2026-05-16,ЗАВЕСА,1404,Household & Cleaning,Macedonian,F0353,F0353,Food & Beverages
+2026-02-16,ZAVESA,728,Household & Cleaning,Macedonian,F0353,F0353,Food & Beverages
+2026-11-25,ЗАВЕСА 1 КОМ,352,Household & Cleaning,Macedonian,F0353,F0353,Food & Beverages
+2026-08-17,ПЕРНИЦА 1 КОМ,644,Household & Cleaning,Macedonian,F0355,F0355,Food & Beverages
+2026-05-15,маса,848,Household & Cleaning,Macedonian,F0357,F0357,Food & Beverages
+2026-04-26,МАСА,750,Household & Cleaning,Macedonian,F0357,F0357,Food & Beverages
+2026-05-18,MASA,666,Household & Cleaning,Macedonian,F0357,F0357,Food & Beverages
+2026-10-16,МАСА 1 КОМ,348,Household & Cleaning,Macedonian,F0357,F0357,Food & Beverages
+2026-06-26,полица,2413,Household & Cleaning,Macedonian,F0359,F0359,Food & Beverages
+2026-10-05,ПОЛИЦА,1878,Household & Cleaning,Macedonian,F0359,F0359,Food & Beverages
+2026-07-31,POLICA,2352,Household & Cleaning,Macedonian,F0359,F0359,Food & Beverages
+2026-10-29,ПОЛИЦА 1 КОМ,1363,Household & Cleaning,Macedonian,F0359,F0359,Food & Beverages
+2026-04-27,плакар,1334,Household & Cleaning,Macedonian,F0360,F0360,Food & Beverages
+2026-10-11,ПЛАКАР,658,Household & Cleaning,Macedonian,F0360,F0360,Food & Beverages
+2026-02-01,PLAKAR,1841,Household & Cleaning,Macedonian,F0360,F0360,Food & Beverages
+2026-07-18,ПЛАКАР 1 КОМ,319,Household & Cleaning,Macedonian,F0360,F0360,Food & Beverages
+2026-10-20,сунѓер,194,Household & Cleaning,Macedonian,F0364,F0364,Personal Care
+2026-09-22,СУНЃЕР,273,Household & Cleaning,Macedonian,F0364,F0364,Personal Care
+2026-10-20,SUNGJER,1550,Household & Cleaning,Macedonian,F0364,F0364,Personal Care
+2026-11-14,СУНЃЕР 1 КОМ,1215,Household & Cleaning,Macedonian,F0364,F0364,Food & Beverages
+2026-04-09,DJOGER,2417,Household & Cleaning,Macedonian,F0366,F0366,Food & Beverages
+2026-04-14,хартиени бришачи,1356,Household & Cleaning,Macedonian,F0368,F0368,Food & Beverages
+2026-11-18,ХАРТИЕНИ БРИШАЧИ,1988,Household & Cleaning,Macedonian,F0368,F0368,Food & Beverages
+2026-03-17,HARTIENI BRISHACHI,2093,Household & Cleaning,Macedonian,F0368,F0368,Food & Beverages
+2026-11-01,ХАРТИЕНИ БРИШАЧИ 1 КОМ,657,Household & Cleaning,Macedonian,F0368,F0368,Food & Beverages
+2026-05-22,станарина,4725,Housing & Rent,Macedonian,F0379,F0379,Food & Beverages
+2026-07-26,СТАНАРИНА,19998,Housing & Rent,Macedonian,F0379,F0379,Electronics & Technology
+2026-03-15,STANARINA,3276,Housing & Rent,Macedonian,F0379,F0379,Food & Beverages
+2026-11-13,СТАНАРИНА 1 КОМ,10644,Housing & Rent,Macedonian,F0379,F0379,Electronics & Technology
+2026-01-20,DOMARSKA USLUGA,21585,Housing & Rent,Macedonian,F0380,F0380,Electronics & Technology
+2026-02-20,водоинсталатер,11697,Housing & Rent,Macedonian,F0384,F0384,Electronics & Technology
+2026-04-27,ВОДОИНСТАЛАТЕР,16434,Housing & Rent,Macedonian,F0384,F0384,Electronics & Technology
+2026-08-15,сервис лифт,1736,Housing & Rent,Macedonian,F0387,F0387,Transportation
+2026-03-23,одржување влез,6425,Housing & Rent,Macedonian,F0389,F0389,Entertainment & Travel
+2026-02-03,ОДРЖУВАЊЕ ВЛЕЗ,20971,Housing & Rent,Macedonian,F0389,F0389,Electronics & Technology
+2026-06-09,ODRZHUVANJE VLEZ,5924,Housing & Rent,Macedonian,F0389,F0389,Entertainment & Travel
+2026-09-17,ОДРЖУВАЊЕ ВЛЕЗ 1 КОМ,14841,Housing & Rent,Macedonian,F0389,F0389,Entertainment & Travel
+2026-01-26,монтажа радијатор,15868,Housing & Rent,Macedonian,F0393,F0393,Electronics & Technology
+2026-07-04,МОНТАЖА РАДИЈАТОР,6857,Housing & Rent,Macedonian,F0393,F0393,Electronics & Technology
+2026-04-12,MONTAZHA RADIJATOR,12553,Housing & Rent,Macedonian,F0393,F0393,Electronics & Technology
+2026-05-21,МОНТАЖА РАДИЈАТОР 1 КОМ,19191,Housing & Rent,Macedonian,F0393,F0393,Electronics & Technology
+2026-01-14,осигурување дом,20646,Housing & Rent,Macedonian,F0417,F0417,Electronics & Technology
+2026-09-12,ОСИГУРУВАЊЕ ДОМ,12061,Housing & Rent,Macedonian,F0417,F0417,Other Expenses
+2026-06-01,OSIGURUVANJE DOM,8382,Housing & Rent,Macedonian,F0417,F0417,Other Expenses
+2026-05-13,ОСИГУРУВАЊЕ ДОМ 1 КОМ,19199,Housing & Rent,Macedonian,F0417,F0417,Electronics & Technology
+2026-10-26,испраќање пакет,400,Other Expenses,Macedonian,F0419,F0419,Bills & Utilities
+2026-10-20,ИСПРАЌАЊЕ ПАКЕТ,2194,Other Expenses,Macedonian,F0419,F0419,Bills & Utilities
+2026-04-08,ISPRAKJANJE PAKET,1527,Other Expenses,Macedonian,F0419,F0419,Bills & Utilities
+2026-06-25,ИСПРАЌАЊЕ ПАКЕТ 1 КОМ,327,Other Expenses,Macedonian,F0419,F0419,Bills & Utilities
+2026-10-13,лична карта такса,1975,Other Expenses,Macedonian,F0422,F0422,Entertainment & Travel
+2026-04-03,ЛИЧНА КАРТА ТАКСА,228,Other Expenses,Macedonian,F0422,F0422,Entertainment & Travel
+2026-05-31,LICHNA KARTA TAKSA,2653,Other Expenses,Macedonian,F0422,F0422,Entertainment & Travel
+2026-02-19,ЛИЧНА КАРТА ТАКСА 1 КОМ,1634,Other Expenses,Macedonian,F0422,F0422,Entertainment & Travel
+2026-04-03,ветеринарен преглед,3290,Other Expenses,Macedonian,F0434,F0434,Health & Pharmacy
+2026-02-11,ВЕТЕРИНАРЕН ПРЕГЛЕД,867,Other Expenses,Macedonian,F0434,F0434,Health & Pharmacy
+2026-09-07,VETERINAREN PREGLED,221,Other Expenses,Macedonian,F0434,F0434,Health & Pharmacy
+2026-06-20,ВЕТЕРИНАРЕН ПРЕГЛЕД 1 КОМ,1342,Other Expenses,Macedonian,F0434,F0434,Health & Pharmacy
+2026-04-18,сервис чадор,3135,Other Expenses,Macedonian,F0437,F0437,Housing & Rent
+2026-03-28,СЕРВИС ЧАДОР,2699,Other Expenses,Macedonian,F0437,F0437,Housing & Rent
+2026-10-23,SERVIS CHADOR,832,Other Expenses,Macedonian,F0437,F0437,Housing & Rent
+2026-03-23,СЕРВИС ЧАДОР 1 КОМ,1221,Other Expenses,Macedonian,F0437,F0437,Housing & Rent
+2026-01-08,печат фотографија,2082,Other Expenses,Macedonian,F0442,F0442,Education
+2026-06-14,ПЕЧАТ ФОТОГРАФИЈА,2884,Other Expenses,Macedonian,F0442,F0442,Education
+2026-09-29,PECHAT FOTOGRAFIJA,2087,Other Expenses,Macedonian,F0442,F0442,Education
+2026-04-08,ПЕЧАТ ФОТОГРАФИЈА 1 КОМ,1554,Other Expenses,Macedonian,F0442,F0442,Education
+2026-01-10,пакување подарок,3315,Other Expenses,Macedonian,F0443,F0443,Food & Beverages
+2026-01-03,ПАКУВАЊЕ ПОДАРОК,2176,Other Expenses,Macedonian,F0443,F0443,Food & Beverages
+2026-11-17,PAKUVANJE PODAROK,1142,Other Expenses,Macedonian,F0443,F0443,Food & Beverages
+2026-05-08,ПАКУВАЊЕ ПОДАРОК 1 КОМ,3331,Other Expenses,Macedonian,F0443,F0443,Food & Beverages
+2026-02-22,банкарско одржување,1813,Other Expenses,Macedonian,F0445,F0445,Bills & Utilities
+2026-07-16,БАНКАРСКО ОДРЖУВАЊЕ,2517,Other Expenses,Macedonian,F0445,F0445,Bills & Utilities
+2026-09-15,BANKARSKO ODRZHUVANJE,3418,Other Expenses,Macedonian,F0445,F0445,Bills & Utilities
+2026-10-29,БАНКАРСКО ОДРЖУВАЊЕ 1 КОМ,789,Other Expenses,Macedonian,F0445,F0445,Bills & Utilities
+2026-07-12,изработка печат,2151,Other Expenses,Macedonian,F0454,F0454,Education
+2026-11-24,ИЗРАБОТКА ПЕЧАТ,3331,Other Expenses,Macedonian,F0454,F0454,Education
+2026-05-11,IZRABOTKA PECHAT,3121,Other Expenses,Macedonian,F0454,F0454,Education
+2026-10-01,ИЗРАБОТКА ПЕЧАТ 1 КОМ,2832,Other Expenses,Macedonian,F0454,F0454,Education
+2026-04-16,сервис на часовник,2373,Other Expenses,Macedonian,F0459,F0459,Transportation
+2026-11-19,СЕРВИС НА ЧАСОВНИК,182,Other Expenses,Macedonian,F0459,F0459,Transportation
+2026-01-05,SERVIS NA CHASOVNIK,2528,Other Expenses,Macedonian,F0459,F0459,Transportation
+2026-06-04,СЕРВИС НА ЧАСОВНИК 1 КОМ,678,Other Expenses,Macedonian,F0459,F0459,Transportation
+2026-11-15,колгејт паста,949,Personal Care,Macedonian,F0461,F0461,Food & Beverages
+2026-11-07,КОЛГЕЈТ ПАСТА,197,Personal Care,Macedonian,F0461,F0461,Food & Beverages
+2026-03-12,COLGATE,1215,Personal Care,Macedonian,F0461,F0461,Food & Beverages
+2026-08-03,КОЛГЕЈТ ПАСТА 1 КОМ,321,Personal Care,Macedonian,F0461,F0461,Food & Beverages
+2026-11-13,BEKUTAN,855,Personal Care,Macedonian,F0462,F0462,Food & Beverages
+2026-03-27,памперс пелени,296,Personal Care,Macedonian,F0481,F0481,Food & Beverages
+2026-02-27,ПАМПЕРС ПЕЛЕНИ,689,Personal Care,Macedonian,F0481,F0481,Food & Beverages
+2026-03-09,PAMPERS PELENI,1355,Personal Care,Macedonian,F0481,F0481,Food & Beverages
+2026-01-31,ПАМПЕРС ПЕЛЕНИ 1 КОМ,191,Personal Care,Macedonian,F0481,F0481,Food & Beverages
+2026-09-05,тоалетна хартија,745,Personal Care,Macedonian,F0483,F0483,Education
+2026-10-19,ТОАЛЕТНА ХАРТИЈА,302,Personal Care,Macedonian,F0483,F0483,Education
+2026-08-13,TOALETNA HARTIJA,1169,Personal Care,Macedonian,F0483,F0483,Education
+2026-04-03,ТОАЛЕТНА ХАРТИЈА 1 КОМ,1350,Personal Care,Macedonian,F0483,F0483,Education
+2026-02-27,ацетон,353,Personal Care,Macedonian,F0486,F0486,Food & Beverages
+2026-07-30,АЦЕТОН,662,Personal Care,Macedonian,F0486,F0486,Food & Beverages
+2026-08-14,ACETON,377,Personal Care,Macedonian,F0486,F0486,Food & Beverages
+2026-01-24,АЦЕТОН 1 КОМ,371,Personal Care,Macedonian,F0486,F0486,Food & Beverages
+2026-02-02,парфем,700,Personal Care,Macedonian,F0487,F0487,Food & Beverages
+2026-05-14,ПАРФЕМ,1492,Personal Care,Macedonian,F0487,F0487,Food & Beverages
+2026-06-10,PARFEM,501,Personal Care,Macedonian,F0487,F0487,Food & Beverages
+2026-01-07,ПАРФЕМ 1 КОМ,748,Personal Care,Macedonian,F0487,F0487,Food & Beverages
+2026-03-18,ПЕНА ЗА БРИЧЕЊЕ 1 КОМ,1352,Personal Care,Macedonian,F0491,F0491,Household & Cleaning
+2026-10-13,чешел,385,Personal Care,Macedonian,F0492,F0492,Food & Beverages
+2026-11-10,ЧЕШЕЛ,1252,Personal Care,Macedonian,F0492,F0492,Food & Beverages
+2026-01-28,CHESHEL,1229,Personal Care,Macedonian,F0492,F0492,Food & Beverages
+2026-01-06,ЧЕШЕЛ 1 КОМ,355,Personal Care,Macedonian,F0492,F0492,Food & Beverages
+2026-09-11,фризерска услуга,731,Personal Care,Macedonian,F0494,F0494,Other Expenses
+2026-03-26,ФРИЗЕРСКА УСЛУГА,1194,Personal Care,Macedonian,F0494,F0494,Other Expenses
+2026-02-08,FRIZERSKA USLUGA,124,Personal Care,Macedonian,F0494,F0494,Other Expenses
+2026-09-09,ФРИЗЕРСКА УСЛУГА 1 КОМ,98,Personal Care,Macedonian,F0494,F0494,Other Expenses
+2026-01-26,педикир,582,Personal Care,Macedonian,F0496,F0496,Food & Beverages
+2026-09-17,ПЕДИКИР,1373,Personal Care,Macedonian,F0496,F0496,Food & Beverages
+2026-04-25,PEDIKIR,471,Personal Care,Macedonian,F0496,F0496,Food & Beverages
+2026-10-09,ПЕДИКИР 1 КОМ,1211,Personal Care,Macedonian,F0496,F0496,Food & Beverages
+2026-11-04,лосион за тело,290,Personal Care,Macedonian,F0507,F0507,Household & Cleaning
+2026-08-31,ЛОСИОН ЗА ТЕЛО,587,Personal Care,Macedonian,F0507,F0507,Household & Cleaning
+2026-07-06,LOSION ZA TELO,960,Personal Care,Macedonian,F0507,F0507,Household & Cleaning
+2026-08-20,ЛОСИОН ЗА ТЕЛО 1 КОМ,547,Personal Care,Macedonian,F0507,F0507,Household & Cleaning
+2026-04-11,макпетрол дизел,124,Transportation,Macedonian,F0513,F0513,Food & Beverages
+2026-04-07,МАКПЕТРОЛ ДИЗЕЛ,398,Transportation,Macedonian,F0513,F0513,Food & Beverages
+2026-03-03,MAKPETROL DIZEL,1640,Transportation,Macedonian,F0513,F0513,Food & Beverages
+2026-07-21,МАКПЕТРОЛ ДИЗЕЛ 1 КОМ,2100,Transportation,Macedonian,F0513,F0513,Food & Beverages
+2026-02-25,окта гориво,1475,Transportation,Macedonian,F0515,F0515,Food & Beverages
+2026-08-01,ОКТА ГОРИВО,229,Transportation,Macedonian,F0515,F0515,Food & Beverages
+2026-01-24,OKTA GORIVO,237,Transportation,Macedonian,F0515,F0515,Food & Beverages
+2026-11-21,ОКТА ГОРИВО 1 КОМ,1182,Transportation,Macedonian,F0515,F0515,Food & Beverages
+2026-10-29,јсп билет,2057,Transportation,Macedonian,F0516,F0516,Entertainment & Travel
+2026-03-05,ЈСП БИЛЕТ,2477,Transportation,Macedonian,F0516,F0516,Entertainment & Travel
+2026-08-19,JSP BILET,3482,Transportation,Macedonian,F0516,F0516,Entertainment & Travel
+2026-08-23,ЈСП БИЛЕТ 1 КОМ,2709,Transportation,Macedonian,F0516,F0516,Entertainment & Travel
+2026-10-29,скопје бус картичка,2784,Transportation,Macedonian,F0517,F0517,Other Expenses
+2026-09-16,СКОПЈЕ БУС КАРТИЧКА,1957,Transportation,Macedonian,F0517,F0517,Other Expenses
+2026-03-10,SKOPJE BUS KARTICHKA,1200,Transportation,Macedonian,F0517,F0517,Other Expenses
+2026-09-13,СКОПЈЕ БУС КАРТИЧКА 1 КОМ,2228,Transportation,Macedonian,F0517,F0517,Other Expenses
+2026-08-10,железнички билет,578,Transportation,Macedonian,F0519,F0519,Entertainment & Travel
+2026-10-27,ЖЕЛЕЗНИЧКИ БИЛЕТ,1113,Transportation,Macedonian,F0519,F0519,Entertainment & Travel
+2026-09-05,ZHELEZNICHKI BILET,3009,Transportation,Macedonian,F0519,F0519,Entertainment & Travel
+2026-09-18,ЖЕЛЕЗНИЧКИ БИЛЕТ 1 КОМ,1528,Transportation,Macedonian,F0519,F0519,Entertainment & Travel
+2026-03-12,моторно масло,2582,Transportation,Macedonian,F0525,F0525,Food & Beverages
+2026-07-31,МОТОРНО МАСЛО,2816,Transportation,Macedonian,F0525,F0525,Food & Beverages
+2026-11-05,MOTORNO MASLO,2532,Transportation,Macedonian,F0525,F0525,Food & Beverages
+2026-09-20,МОТОРНО МАСЛО 1 КОМ,516,Transportation,Macedonian,F0525,F0525,Food & Beverages
+2026-11-29,технички преглед,2115,Transportation,Macedonian,F0529,F0529,Health & Pharmacy
+2026-04-02,ТЕХНИЧКИ ПРЕГЛЕД,1674,Transportation,Macedonian,F0529,F0529,Health & Pharmacy
+2026-09-15,TEHNICHKI PREGLED,2078,Transportation,Macedonian,F0529,F0529,Health & Pharmacy
+2026-10-05,ТЕХНИЧКИ ПРЕГЛЕД 1 КОМ,194,Transportation,Macedonian,F0529,F0529,Health & Pharmacy
+2026-11-23,регистрација возило,215,Transportation,Macedonian,F0530,F0530,Food & Beverages
+2026-06-15,РЕГИСТРАЦИЈА ВОЗИЛО,189,Transportation,Macedonian,F0530,F0530,Food & Beverages
+2026-03-01,REGISTRACIJA VOZILO,591,Transportation,Macedonian,F0530,F0530,Food & Beverages
+2026-06-30,РЕГИСТРАЦИЈА ВОЗИЛО 1 КОМ,2952,Transportation,Macedonian,F0530,F0530,Food & Beverages
+2026-10-15,автоперална,1394,Transportation,Macedonian,F0531,F0531,Food & Beverages
+2026-09-03,АВТОПЕРАЛНА,3323,Transportation,Macedonian,F0531,F0531,Food & Beverages
+2026-10-26,AVTOPERALNA,1970,Transportation,Macedonian,F0531,F0531,Food & Beverages
+2026-10-20,АВТОПЕРАЛНА 1 КОМ,2157,Transportation,Macedonian,F0531,F0531,Food & Beverages
+2026-01-07,течност за стакла,602,Transportation,Macedonian,F0533,F0533,Household & Cleaning
+2026-09-25,ТЕЧНОСТ ЗА СТАКЛА,1373,Transportation,Macedonian,F0533,F0533,Household & Cleaning
+2026-02-24,TECHNOST ZA STAKLA,2541,Transportation,Macedonian,F0533,F0533,Household & Cleaning
+2026-01-13,ТЕЧНОСТ ЗА СТАКЛА 1 КОМ,1334,Transportation,Macedonian,F0533,F0533,Household & Cleaning
+2026-04-14,автобуски билет,3209,Transportation,Macedonian,F0543,F0543,Entertainment & Travel
+2026-11-14,АВТОБУСКИ БИЛЕТ,2399,Transportation,Macedonian,F0543,F0543,Entertainment & Travel
+2026-08-15,AVTOBUSKI BILET,2395,Transportation,Macedonian,F0543,F0543,Entertainment & Travel
+2026-04-26,АВТОБУСКИ БИЛЕТ 1 КОМ,962,Transportation,Macedonian,F0543,F0543,Entertainment & Travel
+2026-11-21,возен билет,2984,Transportation,Macedonian,F0544,F0544,Entertainment & Travel
+2026-11-28,ВОЗЕН БИЛЕТ,240,Transportation,Macedonian,F0544,F0544,Entertainment & Travel
+2026-07-08,VOZEN BILET,2420,Transportation,Macedonian,F0544,F0544,Entertainment & Travel
+2026-10-29,ВОЗЕН БИЛЕТ 1 КОМ,1997,Transportation,Macedonian,F0544,F0544,Entertainment & Travel
+2026-10-12,железничка претплата,811,Transportation,Macedonian,F0549,F0549,Bills & Utilities
+2026-05-16,ЖЕЛЕЗНИЧКА ПРЕТПЛАТА,107,Transportation,Macedonian,F0549,F0549,Bills & Utilities
+2026-03-08,ZHELEZNICHKA PRETPLATA,1836,Transportation,Macedonian,F0549,F0549,Bills & Utilities
+2026-03-24,ЖЕЛЕЗНИЧКА ПРЕТПЛАТА 1 КОМ,1314,Transportation,Macedonian,F0549,F0549,Entertainment & Travel
+2026-06-04,ИЗНАЈМУВАЊЕ ВЕЛОСИПЕД,2920,Transportation,Macedonian,F0553,F0553,Entertainment & Travel
+2026-10-21,ИЗНАЈМУВАЊЕ ВЕЛОСИПЕД 1 КОМ,2154,Transportation,Macedonian,F0553,F0553,Entertainment & Travel
+2026-08-24,ТЦЛ ТЕЛЕВИЗОР 1 КОМ,489,Electronics & Technology,Macedonian,F0573,F0573,Food & Beverages
+2026-06-11,SANDISK MEMORISKA KARTICHKA,2594,Electronics & Technology,Macedonian,F0578,F0578,Other Expenses
+2026-10-01,SAMSUNG SSD,2531,Electronics & Technology,Macedonian,F0579,F0579,Food & Beverages
+2026-10-27,ВД ХАРД ДИСК 1 КОМ,2605,Electronics & Technology,Macedonian,F0580,F0580,Food & Beverages
+2026-01-24,интел процесор,757,Electronics & Technology,Macedonian,F0581,F0581,Food & Beverages
+2026-06-02,сони слушалки,1073,Electronics & Technology,Macedonian,F0587,F0587,Food & Beverages
+2026-06-06,канон печатач,6401,Electronics & Technology,Macedonian,F0591,F0591,Clothing & Accessories
+2026-09-20,EPSON PECHATACH,597,Electronics & Technology,Macedonian,F0592,F0592,Food & Beverages
+2026-01-16,SKENER,3933,Electronics & Technology,Macedonian,F0612,F0612,Food & Beverages
+2026-04-19,КАЛКУЛАТОР 1 КОМ,1576,Electronics & Technology,Macedonian,F0613,F0613,Food & Beverages
+2026-08-30,ЗАМЕНА ЕКРАН ТЕЛЕФОН,4936,Electronics & Technology,Macedonian,F0615,F0615,Housing & Rent
+2026-03-18,ZAMENA EKRAN TELEFON,3118,Electronics & Technology,Macedonian,F0615,F0615,Housing & Rent
+2026-09-14,PAMETNA KAMERA,2229,Electronics & Technology,Macedonian,F0617,F0617,Food & Beverages
+2026-03-23,ЧИТАЧ КАРТИЧКИ 1 КОМ,5409,Electronics & Technology,Macedonian,F0620,F0620,Education
+2026-01-21,FITNES NARAKVICA,7924,Electronics & Technology,Macedonian,F0622,F0622,Entertainment & Travel
+2026-04-23,ФИТНЕС НАРАКВИЦА 1 КОМ,11846,Electronics & Technology,Macedonian,F0622,F0622,Entertainment & Travel
+2026-04-30,ДАЛЕЧИНСКИ УПРАВУВАЧ,377,Electronics & Technology,Macedonian,F0624,F0624,Food & Beverages
+2026-01-22,DALECHINSKI UPRAVUVACH,1639,Electronics & Technology,Macedonian,F0624,F0624,Food & Beverages
+2026-11-04,манго,37,Food & Beverages,Macedonian,NEW0001,NEW0001,Clothing & Accessories
+2026-05-08,mango,139,Food & Beverages,Macedonian,NEW0001,NEW0001,Clothing & Accessories
+2026-03-24,манго 1 ком,77,Food & Beverages,Macedonian,NEW0001,NEW0001,Clothing & Accessories
+2026-08-08,кори за пита,127,Food & Beverages,Macedonian,NEW0032,NEW0032,Household & Cleaning
+2026-08-12,kori za pita,181,Food & Beverages,Macedonian,NEW0032,NEW0032,Household & Cleaning
+2026-04-08,кори за пита 1 ком,37,Food & Beverages,Macedonian,NEW0032,NEW0032,Household & Cleaning
+2026-11-07,кори за пита пакување,229,Food & Beverages,Macedonian,NEW0032,NEW0032,Household & Cleaning
+2026-06-09,kori za pita pakuvanje,60,Food & Beverages,Macedonian,NEW0032,NEW0032,Household & Cleaning
+2026-07-03,прашок за печиво,365,Food & Beverages,Macedonian,NEW0035,NEW0035,Household & Cleaning
+2026-06-20,prashok za pechivo,185,Food & Beverages,Macedonian,NEW0035,NEW0035,Household & Cleaning
+2026-11-28,прашок за печиво 1 ком,88,Food & Beverages,Macedonian,NEW0035,NEW0035,Household & Cleaning
+2026-05-17,прашок за печиво пакување,183,Food & Beverages,Macedonian,NEW0035,NEW0035,Household & Cleaning
+2026-11-14,prashok za pechivo pakuvanje,192,Food & Beverages,Macedonian,NEW0035,NEW0035,Household & Cleaning
+2026-11-26,аква вива вода,193,Food & Beverages,Macedonian,NEW0118,NEW0118,Bills & Utilities
+2026-03-22,akva viva voda,384,Food & Beverages,Macedonian,NEW0118,NEW0118,Bills & Utilities
+2026-11-17,аква вива вода 1 ком,72,Food & Beverages,Macedonian,NEW0118,NEW0118,Bills & Utilities
+2026-08-07,роам. пакет,2606,Bills & Utilities,Macedonian,NEW0139,NEW0139,Other Expenses
+2026-04-04,roam. paket,655,Bills & Utilities,Macedonian,NEW0139,NEW0139,Other Expenses
+2026-11-28,инте. рутер наем,1409,Bills & Utilities,Macedonian,NEW0140,NEW0140,Food & Beverages
+2026-02-18,inte. ruter naem,2320,Bills & Utilities,Macedonian,NEW0140,NEW0140,Food & Beverages
+2026-08-01,надомест за водомер,1578,Bills & Utilities,Macedonian,NEW0142,NEW0142,Household & Cleaning
+2026-09-19,nadomest za vodomer,1611,Bills & Utilities,Macedonian,NEW0142,NEW0142,Household & Cleaning
+2026-08-26,надо. за водо.,2359,Bills & Utilities,Macedonian,NEW0142,NEW0142,Housing & Rent
+2026-03-20,надомест за водомер 1 ком,453,Bills & Utilities,Macedonian,NEW0142,NEW0142,Household & Cleaning
+2026-02-10,nado. za vodo.,1730,Bills & Utilities,Macedonian,NEW0142,NEW0142,Housing & Rent
+2026-08-17,надомест за електромер,1782,Bills & Utilities,Macedonian,NEW0143,NEW0143,Household & Cleaning
+2026-07-27,nadomest za elektromer,2454,Bills & Utilities,Macedonian,NEW0143,NEW0143,Household & Cleaning
+2026-02-05,надо. за елек.,1398,Bills & Utilities,Macedonian,NEW0143,NEW0143,Household & Cleaning
+2026-11-03,надомест за електромер 1 ком,1943,Bills & Utilities,Macedonian,NEW0143,NEW0143,Household & Cleaning
+2026-08-22,nado. za elek.,2219,Bills & Utilities,Macedonian,NEW0143,NEW0143,Household & Cleaning
+2026-01-06,smetka za javna chistota,1900,Bills & Utilities,Macedonian,NEW0149,NEW0149,Household & Cleaning
+2026-07-16,сметка за јавна чист.,2002,Bills & Utilities,Macedonian,NEW0149,NEW0149,Household & Cleaning
+2026-04-11,сметка за јавна чистота 1 ком,2584,Bills & Utilities,Macedonian,NEW0149,NEW0149,Household & Cleaning
+2026-03-11,smetka za javna chist.,3042,Bills & Utilities,Macedonian,NEW0149,NEW0149,Household & Cleaning
+2026-04-07,лајкамобајл дополнување,2489,Bills & Utilities,Macedonian,NEW0153,NEW0153,Food & Beverages
+2026-06-02,lajkamobajl dopolnuvanje,307,Bills & Utilities,Macedonian,NEW0153,NEW0153,Food & Beverages
+2026-05-16,лајк. допо.,2547,Bills & Utilities,Macedonian,NEW0153,NEW0153,Food & Beverages
+2026-11-22,лајкамобајл дополнување 1 ком,2027,Bills & Utilities,Macedonian,NEW0153,NEW0153,Food & Beverages
+2026-05-18,lajk. dopo.,133,Bills & Utilities,Macedonian,NEW0153,NEW0153,Food & Beverages
+2026-07-12,радиодифузна услуга,3355,Bills & Utilities,Macedonian,NEW0156,NEW0156,Other Expenses
+2026-06-18,radiodifuzna usluga,1597,Bills & Utilities,Macedonian,NEW0156,NEW0156,Other Expenses
+2026-03-07,ради. услуга,2567,Bills & Utilities,Macedonian,NEW0156,NEW0156,Other Expenses
+2026-09-13,радиодифузна услуга 1 ком,2148,Bills & Utilities,Macedonian,NEW0156,NEW0156,Other Expenses
+2026-01-02,radi. usluga,259,Bills & Utilities,Macedonian,NEW0156,NEW0156,Other Expenses
+2026-06-14,ролка,670,Clothing & Accessories,Macedonian,NEW0162,NEW0162,Food & Beverages
+2026-07-23,rolka,885,Clothing & Accessories,Macedonian,NEW0162,NEW0162,Food & Beverages
+2026-07-17,ролка 1 ком,1981,Clothing & Accessories,Macedonian,NEW0162,NEW0162,Food & Beverages
+2026-04-08,бермуди,257,Clothing & Accessories,Macedonian,NEW0168,NEW0168,Food & Beverages
+2026-11-17,bermudi,974,Clothing & Accessories,Macedonian,NEW0168,NEW0168,Food & Beverages
+2026-11-08,берм.,265,Clothing & Accessories,Macedonian,NEW0168,NEW0168,Food & Beverages
+2026-02-14,бермуди 1 ком,1402,Clothing & Accessories,Macedonian,NEW0168,NEW0168,Food & Beverages
+2026-08-04,berm.,613,Clothing & Accessories,Macedonian,NEW0168,NEW0168,Food & Beverages
+2026-08-21,тексас шорц.,866,Clothing & Accessories,Macedonian,NEW0169,NEW0169,Food & Beverages
+2026-11-02,teksas shorc.,416,Clothing & Accessories,Macedonian,NEW0169,NEW0169,Food & Beverages
+2026-03-01,ранец моден,1430,Clothing & Accessories,Macedonian,NEW0173,NEW0173,Education
+2026-05-19,ranec moden,841,Clothing & Accessories,Macedonian,NEW0173,NEW0173,Education
+2026-03-20,ранец моден 1 ком,1710,Clothing & Accessories,Macedonian,NEW0173,NEW0173,Education
+2026-06-08,платнена торба,77,Clothing & Accessories,Macedonian,NEW0175,NEW0175,Food & Beverages
+2026-05-13,platnena torba,1014,Clothing & Accessories,Macedonian,NEW0175,NEW0175,Food & Beverages
+2026-08-25,плат. торба,1143,Clothing & Accessories,Macedonian,NEW0175,NEW0175,Food & Beverages
+2026-06-10,платнена торба 1 ком,2435,Clothing & Accessories,Macedonian,NEW0175,NEW0175,Food & Beverages
+2026-10-01,plat. torba,1121,Clothing & Accessories,Macedonian,NEW0175,NEW0175,Food & Beverages
+2026-07-23,хулахопки,2299,Clothing & Accessories,Macedonian,NEW0179,NEW0179,Food & Beverages
+2026-08-25,hulahopki,2251,Clothing & Accessories,Macedonian,NEW0179,NEW0179,Food & Beverages
+2026-11-27,хула.,944,Clothing & Accessories,Macedonian,NEW0179,NEW0179,Food & Beverages
+2026-04-22,хулахопки 1 ком,2490,Clothing & Accessories,Macedonian,NEW0179,NEW0179,Food & Beverages
+2026-02-17,hula.,1879,Clothing & Accessories,Macedonian,NEW0179,NEW0179,Food & Beverages
+2026-09-23,бањарка,1531,Clothing & Accessories,Macedonian,NEW0180,NEW0180,Food & Beverages
+2026-02-19,banjarka,509,Clothing & Accessories,Macedonian,NEW0180,NEW0180,Food & Beverages
+2026-01-27,бања.,2293,Clothing & Accessories,Macedonian,NEW0180,NEW0180,Food & Beverages
+2026-09-07,бањарка 1 ком,2395,Clothing & Accessories,Macedonian,NEW0180,NEW0180,Food & Beverages
+2026-09-05,banja.,723,Clothing & Accessories,Macedonian,NEW0180,NEW0180,Food & Beverages
+2026-06-28,мокасини,2181,Clothing & Accessories,Macedonian,NEW0181,NEW0181,Food & Beverages
+2026-08-04,mokasini,891,Clothing & Accessories,Macedonian,NEW0181,NEW0181,Food & Beverages
+2026-10-16,мока.,422,Clothing & Accessories,Macedonian,NEW0181,NEW0181,Food & Beverages
+2026-09-15,мокасини 1 ком,277,Clothing & Accessories,Macedonian,NEW0181,NEW0181,Food & Beverages
+2026-08-05,moka.,2152,Clothing & Accessories,Macedonian,NEW0181,NEW0181,Food & Beverages
+2026-06-21,дефа. фарм.,1611,Clothing & Accessories,Macedonian,NEW0192,NEW0192,Food & Beverages
+2026-07-05,defa. farm.,1278,Clothing & Accessories,Macedonian,NEW0192,NEW0192,Food & Beverages
+2026-11-12,сребрена алка,1313,Clothing & Accessories,Macedonian,NEW0198,NEW0198,Food & Beverages
+2026-05-12,srebrena alka,2150,Clothing & Accessories,Macedonian,NEW0198,NEW0198,Food & Beverages
+2026-08-15,среб. алка,453,Clothing & Accessories,Macedonian,NEW0198,NEW0198,Food & Beverages
+2026-08-25,сребрена алка 1 ком,1361,Clothing & Accessories,Macedonian,NEW0198,NEW0198,Food & Beverages
+2026-04-12,sreb. alka,1331,Clothing & Accessories,Macedonian,NEW0198,NEW0198,Food & Beverages
+2026-06-08,рабо. тетр. маке.,1605,Education,Macedonian,NEW0200,NEW0200,Food & Beverages
+2026-08-18,rabo. tetr. make.,1432,Education,Macedonian,NEW0200,NEW0200,Food & Beverages
+2026-08-06,рабо. тетр. англ.,1492,Education,Macedonian,NEW0201,NEW0201,Food & Beverages
+2026-08-06,rabo. tetr. angl.,2270,Education,Macedonian,NEW0201,NEW0201,Food & Beverages
+2026-07-21,прир. прог.,1406,Education,Macedonian,NEW0207,NEW0207,Food & Beverages
+2026-09-02,prir. prog.,991,Education,Macedonian,NEW0207,NEW0207,Food & Beverages
+2026-10-07,паус хартија,1925,Education,Macedonian,NEW0217,NEW0217,Household & Cleaning
+2026-02-05,paus hartija,1297,Education,Macedonian,NEW0217,NEW0217,Household & Cleaning
+2026-10-13,паус хартија 1 ком,1399,Education,Macedonian,NEW0217,NEW0217,Household & Cleaning
+2026-08-11,триа. лини.,777,Education,Macedonian,NEW0218,NEW0218,Food & Beverages
+2026-11-16,tria. lini.,2408,Education,Macedonian,NEW0218,NEW0218,Food & Beverages
+2026-04-11,агломер,1590,Education,Macedonian,NEW0219,NEW0219,Food & Beverages
+2026-05-27,aglomer,1659,Education,Macedonian,NEW0219,NEW0219,Food & Beverages
+2026-06-04,агло.,2359,Education,Macedonian,NEW0219,NEW0219,Food & Beverages
+2026-04-19,агломер 1 ком,2284,Education,Macedonian,NEW0219,NEW0219,Food & Beverages
+2026-03-22,aglo.,2303,Education,Macedonian,NEW0219,NEW0219,Food & Beverages
+2026-05-08,острилка,2141,Education,Macedonian,NEW0224,NEW0224,Food & Beverages
+2026-09-18,ostrilka,2427,Education,Macedonian,NEW0224,NEW0224,Food & Beverages
+2026-10-08,остр.,1875,Education,Macedonian,NEW0224,NEW0224,Food & Beverages
+2026-06-13,острилка 1 ком,1946,Education,Macedonian,NEW0224,NEW0224,Food & Beverages
+2026-11-19,ostr.,2099,Education,Macedonian,NEW0224,NEW0224,Food & Beverages
+2026-03-12,коректор лента,150,Education,Macedonian,NEW0225,NEW0225,Personal Care
+2026-08-04,korektor lenta,1260,Education,Macedonian,NEW0225,NEW0225,Personal Care
+2026-07-03,коре. лента,525,Education,Macedonian,NEW0225,NEW0225,Food & Beverages
+2026-03-12,коректор лента 1 ком,1327,Education,Macedonian,NEW0225,NEW0225,Personal Care
+2026-06-15,kore. lenta,897,Education,Macedonian,NEW0225,NEW0225,Food & Beverages
+2026-09-16,маркери за текст,1476,Education,Macedonian,NEW0226,NEW0226,Household & Cleaning
+2026-08-04,markeri za tekst,1844,Education,Macedonian,NEW0226,NEW0226,Household & Cleaning
+2026-08-11,марк. за текст,325,Education,Macedonian,NEW0226,NEW0226,Household & Cleaning
+2026-05-02,маркери за текст 1 ком,521,Education,Macedonian,NEW0226,NEW0226,Household & Cleaning
+2026-01-28,mark. za tekst,1455,Education,Macedonian,NEW0226,NEW0226,Household & Cleaning
+2026-10-19,индекс студентски,397,Education,Macedonian,NEW0231,NEW0231,Food & Beverages
+2026-11-05,indeks studentski,1332,Education,Macedonian,NEW0231,NEW0231,Food & Beverages
+2026-02-08,индекс студ.,1300,Education,Macedonian,NEW0231,NEW0231,Food & Beverages
+2026-02-06,индекс студентски 1 ком,1579,Education,Macedonian,NEW0231,NEW0231,Food & Beverages
+2026-03-17,indeks stud.,1641,Education,Macedonian,NEW0231,NEW0231,Food & Beverages
+2026-03-06,заверка семестар,1338,Education,Macedonian,NEW0233,NEW0233,Other Expenses
+2026-08-20,zaverka semestar,269,Education,Macedonian,NEW0233,NEW0233,Other Expenses
+2026-06-01,заве. семе.,2034,Education,Macedonian,NEW0233,NEW0233,Food & Beverages
+2026-03-07,заверка семестар 1 ком,1622,Education,Macedonian,NEW0233,NEW0233,Other Expenses
+2026-09-17,zave. seme.,2077,Education,Macedonian,NEW0233,NEW0233,Food & Beverages
+2026-07-17,школ. музи. учил.,1189,Education,Macedonian,NEW0241,NEW0241,Food & Beverages
+2026-06-19,shkol. muzi. uchil.,60,Education,Macedonian,NEW0241,NEW0241,Food & Beverages
+2026-02-24,членарина библиотека,1927,Education,Macedonian,NEW0242,NEW0242,Other Expenses
+2026-11-22,chlenarina biblioteka,1517,Education,Macedonian,NEW0242,NEW0242,Other Expenses
+2026-02-26,член. библ.,2239,Education,Macedonian,NEW0242,NEW0242,Food & Beverages
+2026-07-07,членарина библиотека 1 ком,1809,Education,Macedonian,NEW0242,NEW0242,Other Expenses
+2026-04-16,chlen. bibl.,1149,Education,Macedonian,NEW0242,NEW0242,Food & Beverages
+2026-07-14,изнајмување кугларска патека,1697,Entertainment & Travel,Macedonian,NEW0255,NEW0255,Transportation
+2026-02-21,iznajmuvanje kuglarska pateka,2247,Entertainment & Travel,Macedonian,NEW0255,NEW0255,Transportation
+2026-09-20,изна. кугл. патека,675,Entertainment & Travel,Macedonian,NEW0255,NEW0255,Food & Beverages
+2026-05-03,изнајмување кугларска патека 1 ком,1319,Entertainment & Travel,Macedonian,NEW0255,NEW0255,Transportation
+2026-02-17,izna. kugl. pateka,882,Entertainment & Travel,Macedonian,NEW0255,NEW0255,Food & Beverages
+2026-05-23,билј. термин,1841,Entertainment & Travel,Macedonian,NEW0256,NEW0256,Food & Beverages
+2026-02-14,bilj. termin,525,Entertainment & Travel,Macedonian,NEW0256,NEW0256,Food & Beverages
+2026-01-06,тениски терен,2083,Entertainment & Travel,Macedonian,NEW0258,NEW0258,Food & Beverages
+2026-06-17,teniski teren,2168,Entertainment & Travel,Macedonian,NEW0258,NEW0258,Food & Beverages
+2026-05-06,тени. терен,1573,Entertainment & Travel,Macedonian,NEW0258,NEW0258,Food & Beverages
+2026-03-24,тениски терен 1 ком,1150,Entertainment & Travel,Macedonian,NEW0258,NEW0258,Food & Beverages
+2026-02-25,teni. teren,170,Entertainment & Travel,Macedonian,NEW0258,NEW0258,Food & Beverages
+2026-11-03,лизгалиште влез,2082,Entertainment & Travel,Macedonian,NEW0260,NEW0260,Housing & Rent
+2026-08-17,lizgalishte vlez,1525,Entertainment & Travel,Macedonian,NEW0260,NEW0260,Housing & Rent
+2026-01-16,лизг. влез,2371,Entertainment & Travel,Macedonian,NEW0260,NEW0260,Housing & Rent
+2026-05-25,lizg. vlez,471,Entertainment & Travel,Macedonian,NEW0260,NEW0260,Housing & Rent
+2026-10-22,фитнес членарина,522,Entertainment & Travel,Macedonian,NEW0261,NEW0261,Other Expenses
+2026-04-24,fitnes chlenarina,2134,Entertainment & Travel,Macedonian,NEW0261,NEW0261,Other Expenses
+2026-01-02,фитнес член.,100,Entertainment & Travel,Macedonian,NEW0261,NEW0261,Food & Beverages
+2026-04-02,фитнес членарина 1 ком,1982,Entertainment & Travel,Macedonian,NEW0261,NEW0261,Other Expenses
+2026-06-13,fitnes chlen.,664,Entertainment & Travel,Macedonian,NEW0261,NEW0261,Food & Beverages
+2026-10-26,сложувалка,1294,Entertainment & Travel,Macedonian,NEW0265,NEW0265,Food & Beverages
+2026-10-08,slozhuvalka,1950,Entertainment & Travel,Macedonian,NEW0265,NEW0265,Food & Beverages
+2026-06-19,слож.,2070,Entertainment & Travel,Macedonian,NEW0265,NEW0265,Food & Beverages
+2026-04-24,сложувалка 1 ком,2288,Entertainment & Travel,Macedonian,NEW0265,NEW0265,Food & Beverages
+2026-04-05,slozh.,76,Entertainment & Travel,Macedonian,NEW0265,NEW0265,Food & Beverages
+2026-07-01,карти за играње,1004,Entertainment & Travel,Macedonian,NEW0266,NEW0266,Household & Cleaning
+2026-09-12,karti za igranje,89,Entertainment & Travel,Macedonian,NEW0266,NEW0266,Household & Cleaning
+2026-06-01,карти за играње 1 ком,1591,Entertainment & Travel,Macedonian,NEW0266,NEW0266,Household & Cleaning
+2026-01-14,модел автомобил играчка,585,Entertainment & Travel,Macedonian,NEW0269,NEW0269,Transportation
+2026-04-10,model avtomobil igrachka,1119,Entertainment & Travel,Macedonian,NEW0269,NEW0269,Transportation
+2026-06-26,модел авто. игра.,1659,Entertainment & Travel,Macedonian,NEW0269,NEW0269,Transportation
+2026-06-11,модел автомобил играчка 1 ком,1904,Entertainment & Travel,Macedonian,NEW0269,NEW0269,Transportation
+2026-05-08,model avto. igra.,355,Entertainment & Travel,Macedonian,NEW0269,NEW0269,Transportation
+2026-06-14,роман,544,Entertainment & Travel,Macedonian,NEW0271,NEW0271,Food & Beverages
+2026-09-12,roman,900,Entertainment & Travel,Macedonian,NEW0271,NEW0271,Food & Beverages
+2026-08-10,роман 1 ком,1947,Entertainment & Travel,Macedonian,NEW0271,NEW0271,Food & Beverages
+2026-05-28,стрип,541,Entertainment & Travel,Macedonian,NEW0272,NEW0272,Food & Beverages
+2026-02-06,strip,1296,Entertainment & Travel,Macedonian,NEW0272,NEW0272,Food & Beverages
+2026-10-02,стрип 1 ком,930,Entertainment & Travel,Macedonian,NEW0272,NEW0272,Food & Beverages
+2026-09-24,гејм пас претплата,2303,Entertainment & Travel,Macedonian,NEW0274,NEW0274,Bills & Utilities
+2026-04-04,gejm pas pretplata,1942,Entertainment & Travel,Macedonian,NEW0274,NEW0274,Bills & Utilities
+2026-02-26,гејм пас прет.,622,Entertainment & Travel,Macedonian,NEW0274,NEW0274,Bills & Utilities
+2026-02-01,гејм пас претплата 1 ком,302,Entertainment & Travel,Macedonian,NEW0274,NEW0274,Bills & Utilities
+2026-04-05,gejm pas pret.,861,Entertainment & Travel,Macedonian,NEW0274,NEW0274,Bills & Utilities
+2026-07-12,плејстејшн плус,394,Entertainment & Travel,Macedonian,NEW0275,NEW0275,Food & Beverages
+2026-10-19,plejstejshn plus,1110,Entertainment & Travel,Macedonian,NEW0275,NEW0275,Food & Beverages
+2026-02-01,плеј. плус,314,Entertainment & Travel,Macedonian,NEW0275,NEW0275,Food & Beverages
+2026-04-21,плејстејшн плус 1 ком,1866,Entertainment & Travel,Macedonian,NEW0275,NEW0275,Food & Beverages
+2026-03-03,plej. plus,1408,Entertainment & Travel,Macedonian,NEW0275,NEW0275,Food & Beverages
+2026-01-03,камп место,1195,Entertainment & Travel,Macedonian,NEW0278,NEW0278,Food & Beverages
+2026-07-05,kamp mesto,1767,Entertainment & Travel,Macedonian,NEW0278,NEW0278,Food & Beverages
+2026-04-21,камп место 1 ком,2203,Entertainment & Travel,Macedonian,NEW0278,NEW0278,Food & Beverages
+2026-06-26,туристичка такса,1519,Entertainment & Travel,Macedonian,NEW0282,NEW0282,Other Expenses
+2026-10-01,turistichka taksa,1490,Entertainment & Travel,Macedonian,NEW0282,NEW0282,Other Expenses
+2026-10-19,тури. такса,632,Entertainment & Travel,Macedonian,NEW0282,NEW0282,Other Expenses
+2026-10-07,туристичка такса 1 ком,2066,Entertainment & Travel,Macedonian,NEW0282,NEW0282,Other Expenses
+2026-09-10,turi. taksa,769,Entertainment & Travel,Macedonian,NEW0282,NEW0282,Other Expenses
+2026-08-02,бањски пакет,419,Entertainment & Travel,Macedonian,NEW0283,NEW0283,Bills & Utilities
+2026-01-08,banjski paket,946,Entertainment & Travel,Macedonian,NEW0283,NEW0283,Bills & Utilities
+2026-01-17,бањски пакет 1 ком,2007,Entertainment & Travel,Macedonian,NEW0283,NEW0283,Bills & Utilities
+2026-04-22,флас. за рана,2462,Health & Pharmacy,Macedonian,NEW0286,NEW0286,Household & Cleaning
+2026-05-05,flas. za rana,777,Health & Pharmacy,Macedonian,NEW0286,NEW0286,Household & Cleaning
+2026-01-14,ортоза колено,725,Health & Pharmacy,Macedonian,NEW0292,NEW0292,Food & Beverages
+2026-10-14,ortoza koleno,693,Health & Pharmacy,Macedonian,NEW0292,NEW0292,Food & Beverages
+2026-01-04,ортоза колено 1 ком,1406,Health & Pharmacy,Macedonian,NEW0292,NEW0292,Food & Beverages
+2026-04-07,компресивни чорапи,1726,Health & Pharmacy,Macedonian,NEW0293,NEW0293,Clothing & Accessories
+2026-09-24,kompresivni chorapi,2262,Health & Pharmacy,Macedonian,NEW0293,NEW0293,Clothing & Accessories
+2026-05-22,комп. чорапи,1203,Health & Pharmacy,Macedonian,NEW0293,NEW0293,Clothing & Accessories
+2026-05-08,компресивни чорапи 1 ком,442,Health & Pharmacy,Macedonian,NEW0293,NEW0293,Clothing & Accessories
+2026-01-13,komp. chorapi,2391,Health & Pharmacy,Macedonian,NEW0293,NEW0293,Clothing & Accessories
+2026-04-06,раствор за леќи,1245,Health & Pharmacy,Macedonian,NEW0295,NEW0295,Household & Cleaning
+2026-02-16,rastvor za lekji,523,Health & Pharmacy,Macedonian,NEW0295,NEW0295,Household & Cleaning
+2026-05-26,раст. за леќи,1678,Health & Pharmacy,Macedonian,NEW0295,NEW0295,Household & Cleaning
+2026-08-16,раствор за леќи 1 ком,1135,Health & Pharmacy,Macedonian,NEW0295,NEW0295,Household & Cleaning
+2026-02-21,rast. za lekji,2278,Health & Pharmacy,Macedonian,NEW0295,NEW0295,Household & Cleaning
+2026-07-06,диоптриски очила,1569,Health & Pharmacy,Macedonian,NEW0296,NEW0296,Food & Beverages
+2026-07-12,dioptriski ochila,814,Health & Pharmacy,Macedonian,NEW0296,NEW0296,Food & Beverages
+2026-08-02,диоп. очила,1128,Health & Pharmacy,Macedonian,NEW0296,NEW0296,Food & Beverages
+2026-08-15,диоптриски очила 1 ком,1128,Health & Pharmacy,Macedonian,NEW0296,NEW0296,Food & Beverages
+2026-04-27,diop. ochila,1150,Health & Pharmacy,Macedonian,NEW0296,NEW0296,Food & Beverages
+2026-05-12,рентген снимање,132,Health & Pharmacy,Macedonian,NEW0304,NEW0304,Food & Beverages
+2026-06-27,rentgen snimanje,1291,Health & Pharmacy,Macedonian,NEW0304,NEW0304,Food & Beverages
+2026-05-09,рент. сним.,2063,Health & Pharmacy,Macedonian,NEW0304,NEW0304,Food & Beverages
+2026-11-04,рентген снимање 1 ком,983,Health & Pharmacy,Macedonian,NEW0304,NEW0304,Food & Beverages
+2026-03-10,rent. snim.,1864,Health & Pharmacy,Macedonian,NEW0304,NEW0304,Food & Beverages
+2026-06-09,магнетна резонанца,1757,Health & Pharmacy,Macedonian,NEW0305,NEW0305,Food & Beverages
+2026-10-21,magnetna rezonanca,415,Health & Pharmacy,Macedonian,NEW0305,NEW0305,Food & Beverages
+2026-04-15,магн. резо.,915,Health & Pharmacy,Macedonian,NEW0305,NEW0305,Food & Beverages
+2026-07-24,магнетна резонанца 1 ком,2034,Health & Pharmacy,Macedonian,NEW0305,NEW0305,Food & Beverages
+2026-09-28,magn. rezo.,1581,Health & Pharmacy,Macedonian,NEW0305,NEW0305,Food & Beverages
+2026-01-17,ехо срце,701,Health & Pharmacy,Macedonian,NEW0306,NEW0306,Food & Beverages
+2026-02-10,eho srce,2125,Health & Pharmacy,Macedonian,NEW0306,NEW0306,Food & Beverages
+2026-07-05,ехо срце 1 ком,2197,Health & Pharmacy,Macedonian,NEW0306,NEW0306,Food & Beverages
+2026-05-09,лабораториски пакет,1764,Health & Pharmacy,Macedonian,NEW0315,NEW0315,Bills & Utilities
+2026-07-13,laboratoriski paket,194,Health & Pharmacy,Macedonian,NEW0315,NEW0315,Bills & Utilities
+2026-10-23,лабо. пакет,2393,Health & Pharmacy,Macedonian,NEW0315,NEW0315,Bills & Utilities
+2026-04-11,лабораториски пакет 1 ком,960,Health & Pharmacy,Macedonian,NEW0315,NEW0315,Bills & Utilities
+2026-11-18,labo. paket,1998,Health & Pharmacy,Macedonian,NEW0315,NEW0315,Bills & Utilities
+2026-11-12,стоматолошка пломба,2127,Health & Pharmacy,Macedonian,NEW0316,NEW0316,Food & Beverages
+2026-05-28,stomatoloshka plomba,746,Health & Pharmacy,Macedonian,NEW0316,NEW0316,Food & Beverages
+2026-11-18,стом. пломба,791,Health & Pharmacy,Macedonian,NEW0316,NEW0316,Food & Beverages
+2026-05-04,стоматолошка пломба 1 ком,1978,Health & Pharmacy,Macedonian,NEW0316,NEW0316,Food & Beverages
+2026-03-24,stom. plomba,1109,Health & Pharmacy,Macedonian,NEW0316,NEW0316,Food & Beverages
+2026-04-06,сиф крем,1702,Household & Cleaning,Macedonian,NEW0323,NEW0323,Personal Care
+2026-01-08,sif krem,968,Household & Cleaning,Macedonian,NEW0323,NEW0323,Personal Care
+2026-03-07,сиф крем 1 ком,139,Household & Cleaning,Macedonian,NEW0323,NEW0323,Personal Care
+2026-10-17,сиф крем пакување,742,Household & Cleaning,Macedonian,NEW0323,NEW0323,Food & Beverages
+2026-02-12,sif krem pakuvanje,203,Household & Cleaning,Macedonian,NEW0323,NEW0323,Food & Beverages
+2026-05-04,санитол дезинфекција,485,Household & Cleaning,Macedonian,NEW0326,NEW0326,Food & Beverages
+2026-08-07,sanitol dezinfekcija,868,Household & Cleaning,Macedonian,NEW0326,NEW0326,Food & Beverages
+2026-05-27,сани. дези.,2192,Household & Cleaning,Macedonian,NEW0326,NEW0326,Food & Beverages
+2026-04-12,санитол дезинфекција 1 ком,1728,Household & Cleaning,Macedonian,NEW0326,NEW0326,Food & Beverages
+2026-05-06,sani. dezi.,211,Household & Cleaning,Macedonian,NEW0326,NEW0326,Food & Beverages
+2026-09-16,санитол дезинфекција пакување,900,Household & Cleaning,Macedonian,NEW0326,NEW0326,Food & Beverages
+2026-08-11,sanitol dezinfekcija pakuvanje,1010,Household & Cleaning,Macedonian,NEW0326,NEW0326,Food & Beverages
+2026-02-25,кујнска хартија,1492,Household & Cleaning,Macedonian,NEW0341,NEW0341,Education
+2026-09-16,kujnska hartija,2437,Household & Cleaning,Macedonian,NEW0341,NEW0341,Education
+2026-11-24,кујнска хартија 1 ком,2236,Household & Cleaning,Macedonian,NEW0341,NEW0341,Education
+2026-01-17,кујнска хартија пакување,486,Household & Cleaning,Macedonian,NEW0341,NEW0341,Food & Beverages
+2026-01-13,kujnska hartija pakuvanje,645,Household & Cleaning,Macedonian,NEW0341,NEW0341,Food & Beverages
+2026-01-22,пластичен сад за храна,281,Household & Cleaning,Macedonian,NEW0342,NEW0342,Other Expenses
+2026-04-09,plastichen sad za hrana,709,Household & Cleaning,Macedonian,NEW0342,NEW0342,Other Expenses
+2026-05-22,плас. сад за храна,1076,Household & Cleaning,Macedonian,NEW0342,NEW0342,Other Expenses
+2026-03-27,пластичен сад за храна 1 ком,304,Household & Cleaning,Macedonian,NEW0342,NEW0342,Other Expenses
+2026-05-07,plas. sad za hrana,2266,Household & Cleaning,Macedonian,NEW0342,NEW0342,Other Expenses
+2026-01-12,пластичен сад за храна пакување,1903,Household & Cleaning,Macedonian,NEW0342,NEW0342,Other Expenses
+2026-02-20,plastichen sad za hrana pakuvanje,2351,Household & Cleaning,Macedonian,NEW0342,NEW0342,Other Expenses
+2026-04-24,стаклена тегла,2348,Household & Cleaning,Macedonian,NEW0343,NEW0343,Food & Beverages
+2026-07-08,staklena tegla,2142,Household & Cleaning,Macedonian,NEW0343,NEW0343,Food & Beverages
+2026-05-23,стак. тегла,242,Household & Cleaning,Macedonian,NEW0343,NEW0343,Food & Beverages
+2026-07-13,стаклена тегла 1 ком,1756,Household & Cleaning,Macedonian,NEW0343,NEW0343,Food & Beverages
+2026-11-11,stak. tegla,2311,Household & Cleaning,Macedonian,NEW0343,NEW0343,Food & Beverages
+2026-01-01,стаклена тегла пакување,1079,Household & Cleaning,Macedonian,NEW0343,NEW0343,Food & Beverages
+2026-04-20,staklena tegla pakuvanje,1864,Household & Cleaning,Macedonian,NEW0343,NEW0343,Food & Beverages
+2026-05-05,ренде,709,Household & Cleaning,Macedonian,NEW0345,NEW0345,Food & Beverages
+2026-10-28,rende,1094,Household & Cleaning,Macedonian,NEW0345,NEW0345,Food & Beverages
+2026-01-11,ренде 1 ком,1960,Household & Cleaning,Macedonian,NEW0345,NEW0345,Food & Beverages
+2026-03-02,ренде пакување,679,Household & Cleaning,Macedonian,NEW0345,NEW0345,Food & Beverages
+2026-06-20,rende pakuvanje,258,Household & Cleaning,Macedonian,NEW0345,NEW0345,Food & Beverages
+2026-02-22,чаршаф,1467,Household & Cleaning,Macedonian,NEW0348,NEW0348,Food & Beverages
+2026-08-08,charshaf,1048,Household & Cleaning,Macedonian,NEW0348,NEW0348,Food & Beverages
+2026-01-22,чаршаф 1 ком,1364,Household & Cleaning,Macedonian,NEW0348,NEW0348,Food & Beverages
+2026-07-26,чаршаф пакување,514,Household & Cleaning,Macedonian,NEW0348,NEW0348,Food & Beverages
+2026-07-09,charshaf pakuvanje,2262,Household & Cleaning,Macedonian,NEW0348,NEW0348,Food & Beverages
+2026-04-22,јорган,923,Household & Cleaning,Macedonian,NEW0350,NEW0350,Food & Beverages
+2026-11-14,jorgan,475,Household & Cleaning,Macedonian,NEW0350,NEW0350,Food & Beverages
+2026-04-18,јорган 1 ком,1832,Household & Cleaning,Macedonian,NEW0350,NEW0350,Food & Beverages
+2026-11-27,јорган пакување,345,Household & Cleaning,Macedonian,NEW0350,NEW0350,Food & Beverages
+2026-11-05,jorgan pakuvanje,147,Household & Cleaning,Macedonian,NEW0350,NEW0350,Food & Beverages
+2026-07-15,тепих,1706,Household & Cleaning,Macedonian,NEW0352,NEW0352,Food & Beverages
+2026-07-11,tepih,119,Household & Cleaning,Macedonian,NEW0352,NEW0352,Food & Beverages
+2026-07-22,тепих 1 ком,534,Household & Cleaning,Macedonian,NEW0352,NEW0352,Food & Beverages
+2026-09-01,тепих пакување,309,Household & Cleaning,Macedonian,NEW0352,NEW0352,Food & Beverages
+2026-10-02,tepih pakuvanje,347,Household & Cleaning,Macedonian,NEW0352,NEW0352,Food & Beverages
+2026-06-17,комода,484,Household & Cleaning,Macedonian,NEW0353,NEW0353,Food & Beverages
+2026-05-26,komoda,1284,Household & Cleaning,Macedonian,NEW0353,NEW0353,Food & Beverages
+2026-10-03,комода 1 ком,1203,Household & Cleaning,Macedonian,NEW0353,NEW0353,Food & Beverages
+2026-08-13,комода пакување,1668,Household & Cleaning,Macedonian,NEW0353,NEW0353,Food & Beverages
+2026-11-01,komoda pakuvanje,1991,Household & Cleaning,Macedonian,NEW0353,NEW0353,Food & Beverages
+2026-11-26,закачалка,2373,Household & Cleaning,Macedonian,NEW0356,NEW0356,Food & Beverages
+2026-01-28,zakachalka,2298,Household & Cleaning,Macedonian,NEW0356,NEW0356,Food & Beverages
+2026-08-21,зака.,2301,Household & Cleaning,Macedonian,NEW0356,NEW0356,Food & Beverages
+2026-02-10,закачалка 1 ком,325,Household & Cleaning,Macedonian,NEW0356,NEW0356,Food & Beverages
+2026-05-04,zaka.,858,Household & Cleaning,Macedonian,NEW0356,NEW0356,Food & Beverages
+2026-10-16,закачалка пакување,1405,Household & Cleaning,Macedonian,NEW0356,NEW0356,Food & Beverages
+2026-06-05,zakachalka pakuvanje,1010,Household & Cleaning,Macedonian,NEW0356,NEW0356,Food & Beverages
+2026-07-06,месечна кирија гарсоњера,1158,Housing & Rent,Macedonian,NEW0358,NEW0358,Food & Beverages
+2026-06-05,месечна кирија гарсоњера 1 ком,23268,Housing & Rent,Macedonian,NEW0358,NEW0358,Electronics & Technology
+2026-03-15,агенциска провизија за изнајмување,6217,Housing & Rent,Macedonian,NEW0363,NEW0363,Household & Cleaning
+2026-03-19,agenciska provizija za iznajmuvanje,19540,Housing & Rent,Macedonian,NEW0363,NEW0363,Electronics & Technology
+2026-11-28,аген. пров. за изна.,5790,Housing & Rent,Macedonian,NEW0363,NEW0363,Household & Cleaning
+2026-08-12,агенциска провизија за изнајмување 1 ком,2324,Housing & Rent,Macedonian,NEW0363,NEW0363,Household & Cleaning
+2026-04-25,agen. prov. za izna.,16979,Housing & Rent,Macedonian,NEW0363,NEW0363,Electronics & Technology
+2026-10-21,чист. влез зграда,3550,Housing & Rent,Macedonian,NEW0366,NEW0366,Entertainment & Travel
+2026-10-06,попр. брава,5414,Housing & Rent,Macedonian,NEW0370,NEW0370,Other Expenses
+2026-10-05,popr. brava,2832,Housing & Rent,Macedonian,NEW0370,NEW0370,Other Expenses
+2026-10-21,водо. услуга,1610,Housing & Rent,Macedonian,NEW0371,NEW0371,Bills & Utilities
+2026-02-07,vodo. usluga,15719,Housing & Rent,Macedonian,NEW0371,NEW0371,Bills & Utilities
+2026-09-09,elek. usluga,6495,Housing & Rent,Macedonian,NEW0372,NEW0372,Bills & Utilities
+2026-11-11,поставување ламинат,15859,Housing & Rent,Macedonian,NEW0373,NEW0373,Electronics & Technology
+2026-10-19,postavuvanje laminat,3255,Housing & Rent,Macedonian,NEW0373,NEW0373,Food & Beverages
+2026-04-13,пост. лами.,13630,Housing & Rent,Macedonian,NEW0373,NEW0373,Electronics & Technology
+2026-03-04,поставување ламинат 1 ком,1542,Housing & Rent,Macedonian,NEW0373,NEW0373,Food & Beverages
+2026-04-17,post. lami.,17526,Housing & Rent,Macedonian,NEW0373,NEW0373,Electronics & Technology
+2026-10-04,термоизолација ѕид,14942,Housing & Rent,Macedonian,NEW0377,NEW0377,Electronics & Technology
+2026-03-09,termoizolacija dzid,16634,Housing & Rent,Macedonian,NEW0377,NEW0377,Electronics & Technology
+2026-04-28,терм. ѕид,3746,Housing & Rent,Macedonian,NEW0377,NEW0377,Health & Pharmacy
+2026-05-20,термоизолација ѕид 1 ком,18816,Housing & Rent,Macedonian,NEW0377,NEW0377,Electronics & Technology
+2026-07-09,term. dzid,7193,Housing & Rent,Macedonian,NEW0377,NEW0377,Health & Pharmacy
+2026-09-20,уверение државјанство,263,Other Expenses,Macedonian,NEW0382,NEW0382,Food & Beverages
+2026-03-13,uverenie drzhavjanstvo,71,Other Expenses,Macedonian,NEW0382,NEW0382,Food & Beverages
+2026-02-27,увер. држа.,645,Other Expenses,Macedonian,NEW0382,NEW0382,Food & Beverages
+2026-08-20,уверение државјанство 1 ком,1833,Other Expenses,Macedonian,NEW0382,NEW0382,Food & Beverages
+2026-02-03,uver. drzha.,1127,Other Expenses,Macedonian,NEW0382,NEW0382,Food & Beverages
+2026-04-12,заверка потпис,377,Other Expenses,Macedonian,NEW0383,NEW0383,Education
+2026-10-02,zaverka potpis,1624,Other Expenses,Macedonian,NEW0383,NEW0383,Education
+2026-07-20,заве. потпис,2184,Other Expenses,Macedonian,NEW0383,NEW0383,Education
+2026-05-23,заверка потпис 1 ком,2497,Other Expenses,Macedonian,NEW0383,NEW0383,Education
+2026-01-25,zave. potpis,767,Other Expenses,Macedonian,NEW0383,NEW0383,Education
+2026-11-02,судски превод,1523,Other Expenses,Macedonian,NEW0385,NEW0385,Food & Beverages
+2026-04-21,sudski prevod,51,Other Expenses,Macedonian,NEW0385,NEW0385,Food & Beverages
+2026-03-03,судски превод 1 ком,1180,Other Expenses,Macedonian,NEW0385,NEW0385,Food & Beverages
+2026-09-09,пошт. преп. пратка,2253,Other Expenses,Macedonian,NEW0388,NEW0388,Food & Beverages
+2026-07-19,posht. prep. pratka,2030,Other Expenses,Macedonian,NEW0388,NEW0388,Food & Beverages
+2026-04-25,одржување банкарска сметка,1441,Other Expenses,Macedonian,NEW0389,NEW0389,Bills & Utilities
+2026-08-22,odrzhuvanje bankarska smetka,1937,Other Expenses,Macedonian,NEW0389,NEW0389,Bills & Utilities
+2026-10-28,одрж. банк. сметка,162,Other Expenses,Macedonian,NEW0389,NEW0389,Food & Beverages
+2026-08-04,одржување банкарска сметка 1 ком,1106,Other Expenses,Macedonian,NEW0389,NEW0389,Bills & Utilities
+2026-02-13,odrzh. bank. smetka,952,Other Expenses,Macedonian,NEW0389,NEW0389,Food & Beverages
+2026-09-18,осиг. имот,89,Other Expenses,Macedonian,NEW0390,NEW0390,Food & Beverages
+2026-02-13,osig. imot,1450,Other Expenses,Macedonian,NEW0390,NEW0390,Food & Beverages
+2026-04-19,дона. здру.,1152,Other Expenses,Macedonian,NEW0391,NEW0391,Food & Beverages
+2026-08-24,dona. zdru.,867,Other Expenses,Macedonian,NEW0391,NEW0391,Food & Beverages
+2026-04-24,хуманитарен прилог,1041,Other Expenses,Macedonian,NEW0392,NEW0392,Food & Beverages
+2026-05-07,humanitaren prilog,988,Other Expenses,Macedonian,NEW0392,NEW0392,Food & Beverages
+2026-04-27,хума. прилог,1072,Other Expenses,Macedonian,NEW0392,NEW0392,Food & Beverages
+2026-10-12,хуманитарен прилог 1 ком,688,Other Expenses,Macedonian,NEW0392,NEW0392,Food & Beverages
+2026-02-04,huma. prilog,371,Other Expenses,Macedonian,NEW0392,NEW0392,Food & Beverages
+2026-11-22,подарочна картичка,2067,Other Expenses,Macedonian,NEW0393,NEW0393,Transportation
+2026-10-01,podarochna kartichka,2267,Other Expenses,Macedonian,NEW0393,NEW0393,Transportation
+2026-01-28,пода. карт.,2025,Other Expenses,Macedonian,NEW0393,NEW0393,Food & Beverages
+2026-06-20,подарочна картичка 1 ком,1341,Other Expenses,Macedonian,NEW0393,NEW0393,Transportation
+2026-08-19,poda. kart.,1175,Other Expenses,Macedonian,NEW0393,NEW0393,Food & Beverages
+2026-07-19,сад за миленик,462,Other Expenses,Macedonian,NEW0396,NEW0396,Household & Cleaning
+2026-06-12,sad za milenik,1113,Other Expenses,Macedonian,NEW0396,NEW0396,Household & Cleaning
+2026-03-18,сад за миле.,1126,Other Expenses,Macedonian,NEW0396,NEW0396,Household & Cleaning
+2026-04-09,сад за миленик 1 ком,1980,Other Expenses,Macedonian,NEW0396,NEW0396,Household & Cleaning
+2026-10-11,sad za mile.,1548,Other Expenses,Macedonian,NEW0396,NEW0396,Household & Cleaning
+2026-10-19,семе за градина,2255,Other Expenses,Macedonian,NEW0402,NEW0402,Household & Cleaning
+2026-03-25,seme za gradina,1215,Other Expenses,Macedonian,NEW0402,NEW0402,Household & Cleaning
+2026-08-25,семе за градина 1 ком,1880,Other Expenses,Macedonian,NEW0402,NEW0402,Household & Cleaning
+2026-07-28,саксија,342,Other Expenses,Macedonian,NEW0404,NEW0404,Food & Beverages
+2026-02-06,saksija,1457,Other Expenses,Macedonian,NEW0404,NEW0404,Food & Beverages
+2026-04-11,сакс.,1347,Other Expenses,Macedonian,NEW0404,NEW0404,Food & Beverages
+2026-11-10,саксија 1 ком,1145,Other Expenses,Macedonian,NEW0404,NEW0404,Food & Beverages
+2026-10-21,saks.,1669,Other Expenses,Macedonian,NEW0404,NEW0404,Food & Beverages
+2026-05-15,градинарски ракавици,1537,Other Expenses,Macedonian,NEW0405,NEW0405,Clothing & Accessories
+2026-10-17,gradinarski rakavici,1894,Other Expenses,Macedonian,NEW0405,NEW0405,Clothing & Accessories
+2026-07-06,град. рака.,803,Other Expenses,Macedonian,NEW0405,NEW0405,Food & Beverages
+2026-01-05,градинарски ракавици 1 ком,1011,Other Expenses,Macedonian,NEW0405,NEW0405,Clothing & Accessories
+2026-11-09,grad. raka.,377,Other Expenses,Macedonian,NEW0405,NEW0405,Food & Beverages
+2026-04-06,поправка часовник,1676,Other Expenses,Macedonian,NEW0406,NEW0406,Housing & Rent
+2026-08-18,попр. часо.,270,Other Expenses,Macedonian,NEW0406,NEW0406,Housing & Rent
+2026-01-25,поправка часовник 1 ком,1676,Other Expenses,Macedonian,NEW0406,NEW0406,Housing & Rent
+2026-09-25,popr. chaso.,390,Other Expenses,Macedonian,NEW0406,NEW0406,Housing & Rent
+2026-07-17,нивеа мице. вода,2236,Personal Care,Macedonian,NEW0409,NEW0409,Food & Beverages
+2026-09-08,nivea mice. voda,416,Personal Care,Macedonian,NEW0409,NEW0409,Food & Beverages
+2026-03-04,катрис коректор,1205,Personal Care,Macedonian,NEW0414,NEW0414,Education
+2026-05-05,katris korektor,1845,Personal Care,Macedonian,NEW0414,NEW0414,Education
+2026-01-08,катрис коре.,419,Personal Care,Macedonian,NEW0414,NEW0414,Education
+2026-03-01,катрис коректор 1 ком,2071,Personal Care,Macedonian,NEW0414,NEW0414,Education
+2026-04-11,katris kore.,1771,Personal Care,Macedonian,NEW0414,NEW0414,Education
+2026-05-26,катрис коректор пакување,2091,Personal Care,Macedonian,NEW0414,NEW0414,Food & Beverages
+2026-06-15,katris korektor pakuvanje,179,Personal Care,Macedonian,NEW0414,NEW0414,Food & Beverages
+2026-06-03,макс фактор руменило,648,Personal Care,Macedonian,NEW0415,NEW0415,Bills & Utilities
+2026-01-09,maks faktor rumenilo,1657,Personal Care,Macedonian,NEW0415,NEW0415,Bills & Utilities
+2026-02-18,макс фактор руме.,1975,Personal Care,Macedonian,NEW0415,NEW0415,Bills & Utilities
+2026-03-07,макс фактор руменило 1 ком,1074,Personal Care,Macedonian,NEW0415,NEW0415,Bills & Utilities
+2026-07-27,maks faktor rume.,101,Personal Care,Macedonian,NEW0415,NEW0415,Bills & Utilities
+2026-02-25,макс фактор руменило пакување,1069,Personal Care,Macedonian,NEW0415,NEW0415,Food & Beverages
+2026-07-25,maks faktor rumenilo pakuvanje,1864,Personal Care,Macedonian,NEW0415,NEW0415,Food & Beverages
+2026-08-23,рексона ролон,2492,Personal Care,Macedonian,NEW0418,NEW0418,Food & Beverages
+2026-03-12,reksona rolon,416,Personal Care,Macedonian,NEW0418,NEW0418,Food & Beverages
+2026-04-06,рекс. ролон,2097,Personal Care,Macedonian,NEW0418,NEW0418,Food & Beverages
+2026-02-22,рексона ролон 1 ком,1436,Personal Care,Macedonian,NEW0418,NEW0418,Food & Beverages
+2026-11-02,reks. rolon,294,Personal Care,Macedonian,NEW0418,NEW0418,Food & Beverages
+2026-06-21,рексона ролон пакување,680,Personal Care,Macedonian,NEW0418,NEW0418,Food & Beverages
+2026-09-26,reksona rolon pakuvanje,489,Personal Care,Macedonian,NEW0418,NEW0418,Food & Beverages
+2026-03-16,олд спајс стик,1003,Personal Care,Macedonian,NEW0419,NEW0419,Food & Beverages
+2026-06-18,old spajs stik,1472,Personal Care,Macedonian,NEW0419,NEW0419,Food & Beverages
+2026-08-24,олд спајс стик 1 ком,840,Personal Care,Macedonian,NEW0419,NEW0419,Food & Beverages
+2026-01-23,олд спајс стик пакување,1597,Personal Care,Macedonian,NEW0419,NEW0419,Food & Beverages
+2026-06-24,old spajs stik pakuvanje,601,Personal Care,Macedonian,NEW0419,NEW0419,Food & Beverages
+2026-09-23,акс дезо.,2057,Personal Care,Macedonian,NEW0420,NEW0420,Food & Beverages
+2026-09-12,aks dezo.,1375,Personal Care,Macedonian,NEW0420,NEW0420,Food & Beverages
+2026-01-17,вилкинсон брич пакување,603,Personal Care,Macedonian,NEW0429,NEW0429,Food & Beverages
+2026-05-01,vilkinson brich pakuvanje,1280,Personal Care,Macedonian,NEW0429,NEW0429,Food & Beverages
+2026-11-25,забен конец,1616,Personal Care,Macedonian,NEW0433,NEW0433,Food & Beverages
+2026-01-10,zaben konec,2197,Personal Care,Macedonian,NEW0433,NEW0433,Food & Beverages
+2026-01-11,забен конец 1 ком,2261,Personal Care,Macedonian,NEW0433,NEW0433,Food & Beverages
+2026-10-05,забен конец пакување,1388,Personal Care,Macedonian,NEW0433,NEW0433,Food & Beverages
+2026-09-23,zaben konec pakuvanje,954,Personal Care,Macedonian,NEW0433,NEW0433,Food & Beverages
+2026-04-20,тампони,654,Personal Care,Macedonian,NEW0438,NEW0438,Food & Beverages
+2026-05-01,tamponi,1456,Personal Care,Macedonian,NEW0438,NEW0438,Food & Beverages
+2026-02-10,тамп.,1893,Personal Care,Macedonian,NEW0438,NEW0438,Food & Beverages
+2026-08-01,тампони 1 ком,1409,Personal Care,Macedonian,NEW0438,NEW0438,Food & Beverages
+2026-04-24,tamp.,2253,Personal Care,Macedonian,NEW0438,NEW0438,Food & Beverages
+2026-04-07,тампони пакување,2288,Personal Care,Macedonian,NEW0438,NEW0438,Food & Beverages
+2026-09-25,tamponi pakuvanje,1109,Personal Care,Macedonian,NEW0438,NEW0438,Food & Beverages
+2026-02-13,стапчиња за уши,1161,Personal Care,Macedonian,NEW0440,NEW0440,Household & Cleaning
+2026-11-28,stapchinja za ushi,1525,Personal Care,Macedonian,NEW0440,NEW0440,Household & Cleaning
+2026-02-01,стап. за уши,1248,Personal Care,Macedonian,NEW0440,NEW0440,Household & Cleaning
+2026-11-13,стапчиња за уши 1 ком,996,Personal Care,Macedonian,NEW0440,NEW0440,Household & Cleaning
+2026-07-17,stap. za ushi,457,Personal Care,Macedonian,NEW0440,NEW0440,Household & Cleaning
+2026-06-16,стапчиња за уши пакување,2495,Personal Care,Macedonian,NEW0440,NEW0440,Household & Cleaning
+2026-09-03,stapchinja za ushi pakuvanje,813,Personal Care,Macedonian,NEW0440,NEW0440,Household & Cleaning
+2026-04-17,пинцета,1179,Personal Care,Macedonian,NEW0442,NEW0442,Food & Beverages
+2026-01-21,pinceta,1105,Personal Care,Macedonian,NEW0442,NEW0442,Food & Beverages
+2026-07-27,пинц.,170,Personal Care,Macedonian,NEW0442,NEW0442,Food & Beverages
+2026-09-09,пинцета 1 ком,973,Personal Care,Macedonian,NEW0442,NEW0442,Food & Beverages
+2026-03-11,pinc.,1659,Personal Care,Macedonian,NEW0442,NEW0442,Food & Beverages
+2026-11-05,пинцета пакување,409,Personal Care,Macedonian,NEW0442,NEW0442,Food & Beverages
+2026-07-17,pinceta pakuvanje,981,Personal Care,Macedonian,NEW0442,NEW0442,Food & Beverages
+2026-07-08,сунѓер за шминка,2396,Personal Care,Macedonian,NEW0443,NEW0443,Household & Cleaning
+2026-03-14,sungjer za shminka,1329,Personal Care,Macedonian,NEW0443,NEW0443,Household & Cleaning
+2026-10-11,сунѓер за шминка 1 ком,1889,Personal Care,Macedonian,NEW0443,NEW0443,Household & Cleaning
+2026-09-05,сунѓер за шминка пакување,896,Personal Care,Macedonian,NEW0443,NEW0443,Household & Cleaning
+2026-11-05,sungjer za shminka pakuvanje,2429,Personal Care,Macedonian,NEW0443,NEW0443,Household & Cleaning
+2026-03-14,тоал. вода,644,Personal Care,Macedonian,NEW0444,NEW0444,Food & Beverages
+2026-06-03,toal. voda,2332,Personal Care,Macedonian,NEW0444,NEW0444,Food & Beverages
+2026-10-08,фенирање,995,Personal Care,Macedonian,NEW0446,NEW0446,Food & Beverages
+2026-11-01,feniranje,1521,Personal Care,Macedonian,NEW0446,NEW0446,Food & Beverages
+2026-02-23,фени.,2002,Personal Care,Macedonian,NEW0446,NEW0446,Food & Beverages
+2026-03-17,фенирање 1 ком,1970,Personal Care,Macedonian,NEW0446,NEW0446,Food & Beverages
+2026-11-12,feni.,803,Personal Care,Macedonian,NEW0446,NEW0446,Food & Beverages
+2026-07-16,фенирање пакување,1990,Personal Care,Macedonian,NEW0446,NEW0446,Food & Beverages
+2026-03-06,feniranje pakuvanje,841,Personal Care,Macedonian,NEW0446,NEW0446,Food & Beverages
+2026-01-08,дополнување скопска карта,2164,Transportation,Macedonian,NEW0450,NEW0450,Entertainment & Travel
+2026-09-13,dopolnuvanje skopska karta,3051,Transportation,Macedonian,NEW0450,NEW0450,Entertainment & Travel
+2026-01-18,допо. скоп. карта,1626,Transportation,Macedonian,NEW0450,NEW0450,Entertainment & Travel
+2026-09-25,дополнување скопска карта 1 ком,2623,Transportation,Macedonian,NEW0450,NEW0450,Entertainment & Travel
+2026-01-07,dopo. skop. karta,1232,Transportation,Macedonian,NEW0450,NEW0450,Entertainment & Travel
+2026-08-13,билет железница,1287,Transportation,Macedonian,NEW0451,NEW0451,Entertainment & Travel
+2026-05-15,bilet zheleznica,721,Transportation,Macedonian,NEW0451,NEW0451,Entertainment & Travel
+2026-07-10,билет желе.,2551,Transportation,Macedonian,NEW0451,NEW0451,Entertainment & Travel
+2026-01-23,билет железница 1 ком,2157,Transportation,Macedonian,NEW0451,NEW0451,Entertainment & Travel
+2026-03-15,bilet zhele.,3439,Transportation,Macedonian,NEW0451,NEW0451,Entertainment & Travel
+2026-11-15,билет авион,410,Transportation,Macedonian,NEW0452,NEW0452,Entertainment & Travel
+2026-09-04,bilet avion,776,Transportation,Macedonian,NEW0452,NEW0452,Entertainment & Travel
+2026-10-23,билет авион 1 ком,2278,Transportation,Macedonian,NEW0452,NEW0452,Entertainment & Travel
+2026-03-13,аеродромски трансфер,1733,Transportation,Macedonian,NEW0453,NEW0453,Food & Beverages
+2026-06-15,aerodromski transfer,142,Transportation,Macedonian,NEW0453,NEW0453,Food & Beverages
+2026-03-15,аеро. тран.,2457,Transportation,Macedonian,NEW0453,NEW0453,Food & Beverages
+2026-04-15,аеродромски трансфер 1 ком,409,Transportation,Macedonian,NEW0453,NEW0453,Food & Beverages
+2026-05-11,aero. tran.,2873,Transportation,Macedonian,NEW0453,NEW0453,Food & Beverages
+2026-01-14,парк. зона б,1301,Transportation,Macedonian,NEW0456,NEW0456,Entertainment & Travel
+2026-08-10,park. zona b,2605,Transportation,Macedonian,NEW0456,NEW0456,Entertainment & Travel
+2026-05-01,парк. гаража час,1918,Transportation,Macedonian,NEW0457,NEW0457,Entertainment & Travel
+2026-09-26,park. garazha chas,63,Transportation,Macedonian,NEW0457,NEW0457,Food & Beverages
+2026-06-09,техн. прег. возило,2192,Transportation,Macedonian,NEW0464,NEW0464,Health & Pharmacy
+2026-03-20,tehn. preg. vozilo,2344,Transportation,Macedonian,NEW0464,NEW0464,Health & Pharmacy
+2026-08-17,осигурување автоодговорност,3026,Transportation,Macedonian,NEW0465,NEW0465,Other Expenses
+2026-11-16,osiguruvanje avtoodgovornost,2057,Transportation,Macedonian,NEW0465,NEW0465,Other Expenses
+2026-05-07,осигурување автоодговорност 1 ком,46,Transportation,Macedonian,NEW0465,NEW0465,Other Expenses
+2026-11-26,зелена карта возило,523,Transportation,Macedonian,NEW0466,NEW0466,Entertainment & Travel
+2026-04-26,zelena karta vozilo,2560,Transportation,Macedonian,NEW0466,NEW0466,Entertainment & Travel
+2026-07-14,зелена карта возило 1 ком,226,Transportation,Macedonian,NEW0466,NEW0466,Entertainment & Travel
+2026-06-12,сервис мотор,2335,Transportation,Macedonian,NEW0467,NEW0467,Housing & Rent
+2026-11-07,servis motor,86,Transportation,Macedonian,NEW0467,NEW0467,Housing & Rent
+2026-11-07,сервис мотор 1 ком,2866,Transportation,Macedonian,NEW0467,NEW0467,Housing & Rent
+2026-06-15,свеќички мотор,3437,Transportation,Macedonian,NEW0474,NEW0474,Food & Beverages
+2026-05-07,svekjichki motor,2190,Transportation,Macedonian,NEW0474,NEW0474,Food & Beverages
+2026-05-06,свеќ. мотор,499,Transportation,Macedonian,NEW0474,NEW0474,Food & Beverages
+2026-06-26,свеќички мотор 1 ком,193,Transportation,Macedonian,NEW0474,NEW0474,Food & Beverages
+2026-04-03,svekj. motor,1857,Transportation,Macedonian,NEW0474,NEW0474,Food & Beverages
+2026-06-07,вулканизер услуга,828,Transportation,Macedonian,NEW0479,NEW0479,Other Expenses
+2026-05-09,vulkanizer usluga,2220,Transportation,Macedonian,NEW0479,NEW0479,Other Expenses
+2026-06-25,вулк. услуга,1846,Transportation,Macedonian,NEW0479,NEW0479,Other Expenses
+2026-11-04,вулканизер услуга 1 ком,1156,Transportation,Macedonian,NEW0479,NEW0479,Other Expenses
+2026-03-06,vulk. usluga,1160,Transportation,Macedonian,NEW0479,NEW0479,Other Expenses
+2026-10-19,велосипедски синџир,2618,Transportation,Macedonian,NEW0483,NEW0483,Food & Beverages
+2026-08-20,velosipedski sindzhir,1496,Transportation,Macedonian,NEW0483,NEW0483,Food & Beverages
+2026-05-11,вело. синџир,3388,Transportation,Macedonian,NEW0483,NEW0483,Food & Beverages
+2026-04-23,велосипедски синџир 1 ком,3146,Transportation,Macedonian,NEW0483,NEW0483,Food & Beverages
+2026-11-26,velo. sindzhir,2225,Transportation,Macedonian,NEW0483,NEW0483,Food & Beverages
+2026-08-16,sams. gala. s24,2283,Electronics & Technology,Macedonian,NEW0485,NEW0485,Food & Beverages
+2026-09-02,lenovo ideapad,355,Electronics & Technology,Macedonian,NEW0497,NEW0497,Food & Beverages
+2026-10-12,асус виво.,2492,Electronics & Technology,Macedonian,NEW0502,NEW0502,Food & Beverages
+2026-05-20,макбук ер 1 ком,3758,Electronics & Technology,Macedonian,NEW0505,NEW0505,Food & Beverages
+2026-05-06,logitek glushec,2615,Electronics & Technology,Macedonian,NEW0507,NEW0507,Food & Beverages
+2026-10-09,логитек глушец 1 ком,4325,Electronics & Technology,Macedonian,NEW0507,NEW0507,Food & Beverages
+2026-01-22,бенк прое.,855,Electronics & Technology,Macedonian,NEW0516,NEW0516,Food & Beverages
+2026-02-17,benk proe.,7109,Electronics & Technology,Macedonian,NEW0516,NEW0516,Clothing & Accessories
+2026-05-07,брадер тонер 1 ком,2530,Electronics & Technology,Macedonian,NEW0517,NEW0517,Food & Beverages
+2026-01-11,епл воч,3105,Electronics & Technology,Macedonian,NEW0530,NEW0530,Food & Beverages
+2026-04-03,шаоми смарт бенд 1 ком,2716,Electronics & Technology,Macedonian,NEW0531,NEW0531,Food & Beverages
+2026-02-27,kanon foto.,7268,Electronics & Technology,Macedonian,NEW0533,NEW0533,Other Expenses
+2026-10-08,nikon objektiv,4435,Electronics & Technology,Macedonian,NEW0534,NEW0534,Food & Beverages
+2026-04-25,plejstejshn konzola,3287,Electronics & Technology,Macedonian,NEW0535,NEW0535,Entertainment & Travel
+2026-04-19,иксб. конз.,2967,Electronics & Technology,Macedonian,NEW0536,NEW0536,Food & Beverages
+2026-01-16,нинтендо свич,5590,Electronics & Technology,Macedonian,NEW0537,NEW0537,Food & Beverages
+2026-10-23,џојстик 1 ком,2765,Electronics & Technology,Macedonian,NEW0538,NEW0538,Food & Beverages
+2026-01-18,бош машина за перење 1 ком,15742,Electronics & Technology,Macedonian,NEW0539,NEW0539,Household & Cleaning
+2026-11-02,филипс пегла,3840,Electronics & Technology,Macedonian,NEW0542,NEW0542,Food & Beverages
+2026-01-14,блендер,3198,Electronics & Technology,Macedonian,NEW0550,NEW0550,Food & Beverages
+2026-07-16,блендер 1 ком,6722,Electronics & Technology,Macedonian,NEW0550,NEW0550,Food & Beverages
+2026-11-03,клима уред,1343,Electronics & Technology,Macedonian,NEW0552,NEW0552,Food & Beverages
+2026-11-30,САНАЦИЈА НА ВЛАГА,2500,Housing & Rent,Macedonian,FINALADD_0013,FINALADD_0013,Bills & Utilities
+2026-11-30,ФУГИРАЊЕ ПЛОЧКИ,2500,Housing & Rent,Macedonian,FINALADD_0015,FINALADD_0015,Transportation
+2026-11-30,ИЗОЛАЦИЈА НА ТАВАН,2500,Housing & Rent,Macedonian,FINALADD_0016,FINALADD_0016,Bills & Utilities
+2026-11-30,ЛАНЦЕТИ,250,Health & Pharmacy,Macedonian,FINALADD_0029,FINALADD_0029,Food & Beverages
+2026-11-30,СТЕТОСКОП,250,Health & Pharmacy,Macedonian,FINALADD_0030,FINALADD_0030,Food & Beverages
+2026-11-30,РЕГЛАЖА НА ТРКАЛА,450,Transportation,Macedonian,FINALADD_0032,FINALADD_0032,Housing & Rent
+2026-11-30,СЕРВИС НА СОПИРАЧКИ,450,Transportation,Macedonian,FINALADD_0034,FINALADD_0034,Housing & Rent
+2026-11-30,ТЕЧНОСТ ЗА ЛАДИЛНИК,450,Transportation,Macedonian,FINALADD_0036,FINALADD_0036,Household & Cleaning
+2026-11-30,ЗАМЕНА НА СПОЈКА,450,Transportation,Macedonian,FINALADD_0040,FINALADD_0040,Housing & Rent
+2026-11-30,ХОТЕЛСКИ ПОЈАДОК,500,Entertainment & Travel,Macedonian,FINALADD_0045,FINALADD_0045,Food & Beverages
+2026-11-30,КАРТА ЗА АКВАПАРК,500,Entertainment & Travel,Macedonian,FINALADD_0046,FINALADD_0046,Transportation
+2026-11-30,КАРТА ЗА ЖИЧАРНИЦА,500,Entertainment & Travel,Macedonian,FINALADD_0048,FINALADD_0048,Transportation
+2026-11-30,ИЗНАЈМУВАЊЕ КАЈАК,500,Entertainment & Travel,Macedonian,FINALADD_0049,FINALADD_0049,Transportation
+2026-11-30,БИЛЕТ ЗА ПЛАНЕТАРИУМ,500,Entertainment & Travel,Macedonian,FINALADD_0050,FINALADD_0050,Transportation
+2026-11-30,ЛАБОРАТОРИСКИ ПРАКТИКУМ,350,Education,Macedonian,FINALADD_0053,FINALADD_0053,Health & Pharmacy
+2026-11-30,ТРИАГОЛНИК ЗА ГЕОМЕТРИЈА,350,Education,Macedonian,FINALADD_0057,FINALADD_0057,Household & Cleaning
+2026-11-30,КАРТИЧКИ ЗА УЧЕЊЕ,350,Education,Macedonian,FINALADD_0058,FINALADD_0058,Household & Cleaning
+2026-11-30,КОЖНИ РАКАВИЦИ,900,Clothing & Accessories,Macedonian,FINALADD_0065,FINALADD_0065,Health & Pharmacy
+2026-11-30,СПОРТСКИ ЕЛЕК,900,Clothing & Accessories,Macedonian,FINALADD_0066,FINALADD_0066,Entertainment & Travel
+2026-11-30,МАСЛО ЗА КУТИКУЛИ,220,Personal Care,Macedonian,FINALADD_0075,FINALADD_0075,Transportation

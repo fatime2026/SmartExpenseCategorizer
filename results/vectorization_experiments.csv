@@ -1,0 +1,9 @@
+Vectorizer,Model,Mean Accuracy (%),Std Accuracy (pp),Balanced Accuracy (%),Macro F1 (%)
+TF-IDF Character N-grams,Balanced Logistic Regression,76.32,1.21,75.3,75.35
+TF-IDF,Balanced Logistic Regression,75.21,2.11,71.47,74.37
+TF-IDF Word N-grams,Balanced Logistic Regression,74.87,1.7,70.98,73.78
+CountVectorizer,Balanced Logistic Regression,74.01,1.75,69.68,73.16
+TF-IDF,Naive Bayes,73.92,2.62,68.98,72.51
+CountVectorizer,Naive Bayes,73.85,1.92,69.19,72.45
+TF-IDF Word N-grams,Naive Bayes,72.09,1.91,66.42,70.7
+TF-IDF Character N-grams,Naive Bayes,69.5,1.88,64.98,69.15

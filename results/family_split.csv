@@ -1,0 +1,1259 @@
+Family_ID,Category,Split
+F0000,Food & Beverages,Development
+F0001,Food & Beverages,Development
+F0002,Food & Beverages,Development
+F0003,Food & Beverages,Development
+F0004,Food & Beverages,Development
+F0005,Food & Beverages,Development
+F0006,Food & Beverages,Testing
+F0007,Food & Beverages,Development
+F0008,Food & Beverages,Testing
+F0009,Food & Beverages,Development
+F0010,Food & Beverages,Development
+F0011,Food & Beverages,Development
+F0012,Food & Beverages,Development
+F0013,Food & Beverages,Development
+F0014,Food & Beverages,Development
+F0015,Food & Beverages,Development
+F0016,Food & Beverages,Testing
+F0017,Food & Beverages,Development
+F0018,Food & Beverages,Testing
+F0019,Food & Beverages,Development
+F0020,Food & Beverages,Development
+F0021,Food & Beverages,Development
+F0022,Food & Beverages,Development
+F0023,Food & Beverages,Development
+F0024,Food & Beverages,Development
+F0025,Food & Beverages,Development
+F0026,Food & Beverages,Testing
+F0027,Food & Beverages,Testing
+F0028,Food & Beverages,Development
+F0029,Food & Beverages,Testing
+F0030,Food & Beverages,Development
+F0031,Food & Beverages,Development
+F0032,Food & Beverages,Development
+F0033,Food & Beverages,Development
+F0034,Food & Beverages,Development
+F0035,Food & Beverages,Testing
+F0036,Food & Beverages,Testing
+F0037,Food & Beverages,Development
+F0038,Food & Beverages,Development
+F0039,Food & Beverages,Development
+F0040,Food & Beverages,Development
+F0041,Food & Beverages,Testing
+F0042,Food & Beverages,Development
+F0043,Food & Beverages,Development
+F0044,Food & Beverages,Development
+F0045,Food & Beverages,Development
+F0046,Food & Beverages,Development
+F0047,Food & Beverages,Development
+F0048,Food & Beverages,Development
+F0049,Food & Beverages,Development
+F0050,Food & Beverages,Development
+F0051,Food & Beverages,Development
+F0052,Food & Beverages,Development
+F0053,Food & Beverages,Development
+F0054,Food & Beverages,Development
+F0055,Food & Beverages,Development
+F0056,Food & Beverages,Testing
+F0057,Food & Beverages,Development
+F0058,Food & Beverages,Development
+F0059,Food & Beverages,Development
+F0060,Food & Beverages,Development
+F0061,Food & Beverages,Development
+F0062,Food & Beverages,Development
+F0063,Food & Beverages,Development
+F0064,Food & Beverages,Development
+F0065,Food & Beverages,Development
+F0066,Food & Beverages,Development
+F0067,Food & Beverages,Development
+F0068,Food & Beverages,Development
+F0069,Food & Beverages,Development
+F0070,Food & Beverages,Development
+F0071,Food & Beverages,Development
+F0072,Food & Beverages,Development
+F0073,Food & Beverages,Testing
+F0074,Food & Beverages,Testing
+F0075,Food & Beverages,Testing
+F0076,Food & Beverages,Development
+F0077,Food & Beverages,Development
+F0078,Food & Beverages,Development
+F0079,Food & Beverages,Development
+F0080,Food & Beverages,Development
+F0081,Food & Beverages,Development
+F0082,Food & Beverages,Testing
+F0083,Food & Beverages,Testing
+F0084,Food & Beverages,Development
+F0085,Food & Beverages,Testing
+F0086,Bills & Utilities,Development
+F0087,Bills & Utilities,Development
+F0088,Bills & Utilities,Testing
+F0089,Bills & Utilities,Development
+F0090,Bills & Utilities,Development
+F0091,Bills & Utilities,Development
+F0092,Bills & Utilities,Development
+F0093,Bills & Utilities,Development
+F0094,Bills & Utilities,Development
+F0095,Bills & Utilities,Development
+F0096,Bills & Utilities,Development
+F0097,Bills & Utilities,Testing
+F0098,Bills & Utilities,Development
+F0099,Bills & Utilities,Development
+F0100,Bills & Utilities,Testing
+F0101,Bills & Utilities,Development
+F0102,Bills & Utilities,Development
+F0103,Bills & Utilities,Development
+F0104,Bills & Utilities,Development
+F0105,Bills & Utilities,Development
+F0106,Bills & Utilities,Testing
+F0107,Bills & Utilities,Development
+F0108,Bills & Utilities,Development
+F0109,Bills & Utilities,Testing
+F0110,Bills & Utilities,Testing
+F0111,Bills & Utilities,Development
+F0112,Bills & Utilities,Development
+F0113,Bills & Utilities,Development
+F0114,Bills & Utilities,Development
+F0115,Bills & Utilities,Testing
+F0116,Bills & Utilities,Development
+F0117,Bills & Utilities,Development
+F0118,Bills & Utilities,Testing
+F0119,Bills & Utilities,Development
+F0120,Bills & Utilities,Development
+F0121,Bills & Utilities,Development
+F0122,Bills & Utilities,Development
+F0123,Bills & Utilities,Testing
+F0124,Clothing & Accessories,Testing
+F0125,Clothing & Accessories,Development
+F0126,Clothing & Accessories,Development
+F0127,Clothing & Accessories,Development
+F0128,Clothing & Accessories,Development
+F0129,Clothing & Accessories,Development
+F0130,Clothing & Accessories,Development
+F0131,Clothing & Accessories,Development
+F0132,Clothing & Accessories,Development
+F0133,Clothing & Accessories,Development
+F0134,Clothing & Accessories,Testing
+F0135,Clothing & Accessories,Development
+F0136,Clothing & Accessories,Development
+F0137,Clothing & Accessories,Development
+F0138,Clothing & Accessories,Development
+F0139,Clothing & Accessories,Development
+F0140,Clothing & Accessories,Development
+F0141,Clothing & Accessories,Development
+F0142,Clothing & Accessories,Development
+F0143,Clothing & Accessories,Development
+F0144,Clothing & Accessories,Development
+F0145,Clothing & Accessories,Development
+F0146,Clothing & Accessories,Development
+F0147,Clothing & Accessories,Development
+F0148,Clothing & Accessories,Development
+F0149,Clothing & Accessories,Testing
+F0150,Clothing & Accessories,Development
+F0151,Clothing & Accessories,Development
+F0152,Clothing & Accessories,Development
+F0153,Clothing & Accessories,Development
+F0154,Clothing & Accessories,Development
+F0155,Clothing & Accessories,Development
+F0156,Clothing & Accessories,Testing
+F0157,Clothing & Accessories,Testing
+F0158,Clothing & Accessories,Testing
+F0159,Clothing & Accessories,Development
+F0160,Clothing & Accessories,Development
+F0161,Clothing & Accessories,Development
+F0162,Clothing & Accessories,Development
+F0163,Clothing & Accessories,Development
+F0164,Clothing & Accessories,Development
+F0165,Clothing & Accessories,Development
+F0166,Clothing & Accessories,Development
+F0167,Clothing & Accessories,Testing
+F0168,Clothing & Accessories,Development
+F0169,Clothing & Accessories,Development
+F0170,Clothing & Accessories,Development
+F0171,Clothing & Accessories,Development
+F0172,Clothing & Accessories,Development
+F0173,Clothing & Accessories,Development
+F0174,Clothing & Accessories,Development
+F0175,Clothing & Accessories,Development
+F0176,Clothing & Accessories,Development
+F0177,Clothing & Accessories,Development
+F0178,Clothing & Accessories,Development
+F0179,Clothing & Accessories,Development
+F0180,Education,Development
+F0181,Education,Development
+F0182,Education,Development
+F0183,Education,Development
+F0184,Education,Development
+F0185,Education,Development
+F0186,Education,Development
+F0187,Education,Development
+F0188,Education,Development
+F0189,Education,Development
+F0190,Education,Development
+F0191,Education,Development
+F0192,Education,Development
+F0193,Education,Development
+F0194,Education,Development
+F0195,Education,Development
+F0196,Education,Testing
+F0197,Education,Development
+F0198,Education,Testing
+F0199,Education,Development
+F0200,Education,Development
+F0201,Education,Development
+F0202,Education,Development
+F0203,Education,Testing
+F0204,Education,Development
+F0205,Education,Development
+F0206,Education,Testing
+F0207,Education,Development
+F0208,Education,Development
+F0209,Education,Development
+F0210,Education,Development
+F0211,Education,Development
+F0212,Education,Development
+F0213,Education,Development
+F0214,Education,Development
+F0215,Education,Development
+F0216,Education,Testing
+F0217,Education,Development
+F0218,Education,Testing
+F0219,Education,Development
+F0220,Education,Development
+F0221,Education,Development
+F0222,Education,Development
+F0223,Education,Development
+F0224,Education,Development
+F0225,Education,Development
+F0226,Education,Development
+F0227,Entertainment & Travel,Testing
+F0228,Entertainment & Travel,Development
+F0229,Entertainment & Travel,Development
+F0230,Entertainment & Travel,Development
+F0231,Entertainment & Travel,Development
+F0232,Entertainment & Travel,Development
+F0233,Entertainment & Travel,Development
+F0234,Entertainment & Travel,Development
+F0235,Entertainment & Travel,Testing
+F0236,Entertainment & Travel,Development
+F0237,Entertainment & Travel,Development
+F0238,Entertainment & Travel,Testing
+F0239,Entertainment & Travel,Development
+F0240,Entertainment & Travel,Development
+F0241,Entertainment & Travel,Development
+F0242,Entertainment & Travel,Development
+F0243,Entertainment & Travel,Development
+F0244,Entertainment & Travel,Development
+F0245,Entertainment & Travel,Development
+F0246,Entertainment & Travel,Development
+F0247,Entertainment & Travel,Development
+F0248,Entertainment & Travel,Development
+F0249,Entertainment & Travel,Testing
+F0250,Entertainment & Travel,Development
+F0251,Entertainment & Travel,Development
+F0252,Entertainment & Travel,Development
+F0253,Entertainment & Travel,Development
+F0254,Entertainment & Travel,Development
+F0255,Entertainment & Travel,Testing
+F0256,Entertainment & Travel,Development
+F0257,Entertainment & Travel,Development
+F0258,Entertainment & Travel,Development
+F0259,Entertainment & Travel,Development
+F0260,Entertainment & Travel,Development
+F0261,Entertainment & Travel,Development
+F0262,Entertainment & Travel,Testing
+F0263,Entertainment & Travel,Development
+F0264,Entertainment & Travel,Development
+F0265,Entertainment & Travel,Testing
+F0266,Entertainment & Travel,Development
+F0267,Entertainment & Travel,Development
+F0268,Entertainment & Travel,Development
+F0269,Entertainment & Travel,Development
+F0270,Entertainment & Travel,Development
+F0271,Entertainment & Travel,Development
+F0272,Entertainment & Travel,Development
+F0273,Entertainment & Travel,Development
+F0274,Entertainment & Travel,Development
+F0275,Health & Pharmacy,Development
+F0276,Health & Pharmacy,Testing
+F0277,Health & Pharmacy,Development
+F0278,Health & Pharmacy,Development
+F0279,Health & Pharmacy,Development
+F0280,Health & Pharmacy,Development
+F0281,Health & Pharmacy,Development
+F0282,Health & Pharmacy,Development
+F0283,Health & Pharmacy,Development
+F0284,Health & Pharmacy,Development
+F0285,Health & Pharmacy,Development
+F0286,Health & Pharmacy,Development
+F0287,Health & Pharmacy,Testing
+F0288,Health & Pharmacy,Development
+F0289,Health & Pharmacy,Development
+F0290,Health & Pharmacy,Development
+F0291,Health & Pharmacy,Development
+F0292,Health & Pharmacy,Development
+F0293,Health & Pharmacy,Development
+F0294,Health & Pharmacy,Development
+F0295,Health & Pharmacy,Development
+F0296,Health & Pharmacy,Testing
+F0297,Health & Pharmacy,Development
+F0298,Health & Pharmacy,Development
+F0299,Health & Pharmacy,Development
+F0300,Health & Pharmacy,Development
+F0301,Health & Pharmacy,Testing
+F0302,Health & Pharmacy,Development
+F0303,Health & Pharmacy,Development
+F0304,Health & Pharmacy,Development
+F0305,Health & Pharmacy,Testing
+F0306,Health & Pharmacy,Development
+F0307,Health & Pharmacy,Development
+F0308,Health & Pharmacy,Development
+F0309,Health & Pharmacy,Testing
+F0310,Health & Pharmacy,Development
+F0311,Health & Pharmacy,Development
+F0312,Health & Pharmacy,Testing
+F0313,Health & Pharmacy,Development
+F0314,Health & Pharmacy,Testing
+F0315,Health & Pharmacy,Development
+F0316,Health & Pharmacy,Development
+F0317,Health & Pharmacy,Development
+F0318,Health & Pharmacy,Development
+F0319,Health & Pharmacy,Development
+F0320,Health & Pharmacy,Testing
+F0321,Household & Cleaning,Testing
+F0322,Household & Cleaning,Development
+F0323,Household & Cleaning,Development
+F0324,Household & Cleaning,Development
+F0325,Household & Cleaning,Development
+F0326,Household & Cleaning,Development
+F0327,Household & Cleaning,Development
+F0328,Household & Cleaning,Testing
+F0329,Household & Cleaning,Development
+F0330,Household & Cleaning,Development
+F0331,Household & Cleaning,Development
+F0332,Household & Cleaning,Development
+F0333,Household & Cleaning,Development
+F0334,Household & Cleaning,Development
+F0335,Household & Cleaning,Testing
+F0336,Household & Cleaning,Development
+F0337,Household & Cleaning,Development
+F0338,Household & Cleaning,Development
+F0339,Household & Cleaning,Development
+F0340,Household & Cleaning,Development
+F0341,Household & Cleaning,Development
+F0342,Household & Cleaning,Development
+F0343,Household & Cleaning,Development
+F0344,Household & Cleaning,Development
+F0345,Household & Cleaning,Development
+F0346,Household & Cleaning,Development
+F0347,Household & Cleaning,Development
+F0348,Household & Cleaning,Development
+F0349,Household & Cleaning,Development
+F0350,Household & Cleaning,Development
+F0351,Household & Cleaning,Development
+F0352,Household & Cleaning,Development
+F0353,Household & Cleaning,Development
+F0354,Household & Cleaning,Testing
+F0355,Household & Cleaning,Development
+F0356,Household & Cleaning,Testing
+F0357,Household & Cleaning,Development
+F0358,Household & Cleaning,Development
+F0359,Household & Cleaning,Development
+F0360,Household & Cleaning,Development
+F0361,Household & Cleaning,Development
+F0362,Household & Cleaning,Development
+F0363,Household & Cleaning,Development
+F0364,Household & Cleaning,Development
+F0365,Household & Cleaning,Testing
+F0366,Household & Cleaning,Development
+F0367,Household & Cleaning,Development
+F0368,Household & Cleaning,Development
+F0369,Household & Cleaning,Development
+F0370,Household & Cleaning,Testing
+F0371,Household & Cleaning,Development
+F0372,Household & Cleaning,Testing
+F0373,Household & Cleaning,Development
+F0374,Household & Cleaning,Development
+F0375,Housing & Rent,Development
+F0376,Housing & Rent,Development
+F0377,Housing & Rent,Testing
+F0378,Housing & Rent,Development
+F0379,Housing & Rent,Development
+F0380,Housing & Rent,Development
+F0381,Housing & Rent,Development
+F0382,Housing & Rent,Development
+F0383,Housing & Rent,Testing
+F0384,Housing & Rent,Development
+F0385,Housing & Rent,Development
+F0386,Housing & Rent,Development
+F0387,Housing & Rent,Development
+F0388,Housing & Rent,Development
+F0389,Housing & Rent,Development
+F0390,Housing & Rent,Development
+F0391,Housing & Rent,Development
+F0392,Housing & Rent,Development
+F0393,Housing & Rent,Development
+F0394,Housing & Rent,Testing
+F0395,Housing & Rent,Testing
+F0396,Housing & Rent,Testing
+F0397,Housing & Rent,Development
+F0398,Housing & Rent,Testing
+F0399,Housing & Rent,Development
+F0400,Housing & Rent,Development
+F0401,Housing & Rent,Development
+F0402,Housing & Rent,Testing
+F0403,Housing & Rent,Development
+F0404,Housing & Rent,Development
+F0405,Housing & Rent,Testing
+F0406,Housing & Rent,Development
+F0407,Housing & Rent,Testing
+F0408,Housing & Rent,Development
+F0409,Housing & Rent,Development
+F0410,Housing & Rent,Development
+F0411,Housing & Rent,Testing
+F0412,Housing & Rent,Development
+F0413,Housing & Rent,Development
+F0414,Housing & Rent,Development
+F0415,Housing & Rent,Development
+F0416,Housing & Rent,Development
+F0417,Housing & Rent,Development
+F0418,Other Expenses,Development
+F0419,Other Expenses,Development
+F0420,Other Expenses,Development
+F0421,Other Expenses,Development
+F0422,Other Expenses,Development
+F0423,Other Expenses,Development
+F0424,Other Expenses,Development
+F0425,Other Expenses,Testing
+F0426,Other Expenses,Development
+F0427,Other Expenses,Development
+F0428,Other Expenses,Testing
+F0429,Other Expenses,Development
+F0430,Other Expenses,Development
+F0431,Other Expenses,Development
+F0432,Other Expenses,Testing
+F0433,Other Expenses,Development
+F0434,Other Expenses,Development
+F0435,Other Expenses,Development
+F0436,Other Expenses,Development
+F0437,Other Expenses,Development
+F0438,Other Expenses,Testing
+F0439,Other Expenses,Testing
+F0440,Other Expenses,Development
+F0441,Other Expenses,Development
+F0442,Other Expenses,Development
+F0443,Other Expenses,Development
+F0444,Other Expenses,Development
+F0445,Other Expenses,Development
+F0446,Other Expenses,Development
+F0447,Other Expenses,Development
+F0448,Other Expenses,Development
+F0449,Other Expenses,Development
+F0450,Other Expenses,Development
+F0451,Other Expenses,Testing
+F0452,Other Expenses,Development
+F0453,Other Expenses,Development
+F0454,Other Expenses,Development
+F0455,Other Expenses,Testing
+F0456,Other Expenses,Development
+F0457,Other Expenses,Testing
+F0458,Other Expenses,Testing
+F0459,Other Expenses,Development
+F0460,Personal Care,Development
+F0461,Personal Care,Development
+F0462,Personal Care,Development
+F0463,Personal Care,Development
+F0464,Personal Care,Testing
+F0465,Personal Care,Testing
+F0466,Personal Care,Development
+F0467,Personal Care,Testing
+F0468,Personal Care,Development
+F0469,Personal Care,Development
+F0470,Personal Care,Testing
+F0471,Personal Care,Development
+F0472,Personal Care,Development
+F0473,Personal Care,Development
+F0474,Personal Care,Testing
+F0475,Personal Care,Development
+F0476,Personal Care,Development
+F0477,Personal Care,Development
+F0478,Personal Care,Development
+F0479,Personal Care,Development
+F0480,Personal Care,Development
+F0481,Personal Care,Development
+F0482,Personal Care,Development
+F0483,Personal Care,Development
+F0484,Personal Care,Development
+F0485,Personal Care,Development
+F0486,Personal Care,Development
+F0487,Personal Care,Development
+F0488,Personal Care,Development
+F0489,Personal Care,Development
+F0490,Personal Care,Testing
+F0491,Personal Care,Development
+F0492,Personal Care,Development
+F0493,Personal Care,Development
+F0494,Personal Care,Development
+F0495,Personal Care,Testing
+F0496,Personal Care,Development
+F0497,Personal Care,Development
+F0498,Personal Care,Development
+F0499,Personal Care,Development
+F0500,Personal Care,Development
+F0501,Personal Care,Development
+F0502,Personal Care,Testing
+F0503,Personal Care,Development
+F0504,Personal Care,Development
+F0505,Personal Care,Development
+F0506,Personal Care,Testing
+F0507,Personal Care,Development
+F0508,Personal Care,Development
+F0509,Personal Care,Development
+F0510,Personal Care,Development
+F0511,Personal Care,Development
+F0512,Personal Care,Development
+F0513,Transportation,Development
+F0514,Transportation,Testing
+F0515,Transportation,Development
+F0516,Transportation,Development
+F0517,Transportation,Development
+F0518,Transportation,Development
+F0519,Transportation,Development
+F0520,Transportation,Development
+F0521,Transportation,Development
+F0522,Transportation,Development
+F0523,Transportation,Development
+F0524,Transportation,Development
+F0525,Transportation,Development
+F0526,Transportation,Development
+F0527,Transportation,Development
+F0528,Transportation,Development
+F0529,Transportation,Development
+F0530,Transportation,Development
+F0531,Transportation,Development
+F0532,Transportation,Testing
+F0533,Transportation,Development
+F0534,Transportation,Testing
+F0535,Transportation,Development
+F0536,Transportation,Testing
+F0537,Transportation,Development
+F0538,Transportation,Testing
+F0539,Transportation,Development
+F0540,Transportation,Development
+F0541,Transportation,Testing
+F0542,Transportation,Testing
+F0543,Transportation,Development
+F0544,Transportation,Development
+F0545,Transportation,Testing
+F0546,Transportation,Testing
+F0547,Transportation,Development
+F0548,Transportation,Development
+F0549,Transportation,Development
+F0550,Transportation,Development
+F0551,Transportation,Development
+F0552,Transportation,Testing
+F0553,Transportation,Development
+F0554,Transportation,Development
+F0555,Transportation,Testing
+F0556,Electronics & Technology,Development
+F0557,Electronics & Technology,Development
+F0558,Electronics & Technology,Development
+F0559,Electronics & Technology,Testing
+F0560,Electronics & Technology,Development
+F0561,Electronics & Technology,Testing
+F0562,Electronics & Technology,Development
+F0563,Electronics & Technology,Development
+F0564,Electronics & Technology,Development
+F0565,Electronics & Technology,Development
+F0566,Electronics & Technology,Development
+F0567,Electronics & Technology,Development
+F0568,Electronics & Technology,Development
+F0569,Electronics & Technology,Development
+F0570,Electronics & Technology,Development
+F0571,Electronics & Technology,Development
+F0572,Electronics & Technology,Testing
+F0573,Electronics & Technology,Development
+F0574,Electronics & Technology,Testing
+F0575,Electronics & Technology,Development
+F0576,Electronics & Technology,Development
+F0577,Electronics & Technology,Testing
+F0578,Electronics & Technology,Development
+F0579,Electronics & Technology,Development
+F0580,Electronics & Technology,Development
+F0581,Electronics & Technology,Development
+F0582,Electronics & Technology,Development
+F0583,Electronics & Technology,Development
+F0584,Electronics & Technology,Development
+F0585,Electronics & Technology,Testing
+F0586,Electronics & Technology,Development
+F0587,Electronics & Technology,Development
+F0588,Electronics & Technology,Testing
+F0589,Electronics & Technology,Development
+F0590,Electronics & Technology,Testing
+F0591,Electronics & Technology,Development
+F0592,Electronics & Technology,Development
+F0593,Electronics & Technology,Development
+F0594,Electronics & Technology,Development
+F0595,Electronics & Technology,Development
+F0596,Electronics & Technology,Development
+F0597,Electronics & Technology,Development
+F0598,Electronics & Technology,Development
+F0599,Electronics & Technology,Testing
+F0600,Electronics & Technology,Development
+F0601,Electronics & Technology,Development
+F0602,Electronics & Technology,Development
+F0603,Electronics & Technology,Development
+F0604,Electronics & Technology,Development
+F0605,Electronics & Technology,Development
+F0606,Electronics & Technology,Testing
+F0607,Electronics & Technology,Development
+F0608,Electronics & Technology,Development
+F0609,Electronics & Technology,Development
+F0610,Electronics & Technology,Development
+F0611,Electronics & Technology,Development
+F0612,Electronics & Technology,Development
+F0613,Electronics & Technology,Development
+F0614,Electronics & Technology,Testing
+F0615,Electronics & Technology,Development
+F0616,Electronics & Technology,Testing
+F0617,Electronics & Technology,Development
+F0618,Electronics & Technology,Development
+F0619,Electronics & Technology,Testing
+F0620,Electronics & Technology,Development
+F0621,Electronics & Technology,Development
+F0622,Electronics & Technology,Development
+F0623,Electronics & Technology,Testing
+F0624,Electronics & Technology,Development
+F0625,Electronics & Technology,Development
+NEW0001,Food & Beverages,Development
+NEW0002,Food & Beverages,Development
+NEW0003,Food & Beverages,Development
+NEW0004,Food & Beverages,Development
+NEW0005,Food & Beverages,Development
+NEW0006,Food & Beverages,Development
+NEW0007,Food & Beverages,Development
+NEW0008,Food & Beverages,Development
+NEW0009,Food & Beverages,Development
+NEW0010,Food & Beverages,Testing
+NEW0011,Food & Beverages,Development
+NEW0012,Food & Beverages,Development
+NEW0013,Food & Beverages,Testing
+NEW0014,Food & Beverages,Testing
+NEW0015,Food & Beverages,Development
+NEW0016,Food & Beverages,Development
+NEW0017,Food & Beverages,Development
+NEW0018,Food & Beverages,Development
+NEW0019,Food & Beverages,Development
+NEW0020,Food & Beverages,Development
+NEW0021,Food & Beverages,Development
+NEW0022,Food & Beverages,Development
+NEW0023,Food & Beverages,Testing
+NEW0024,Food & Beverages,Development
+NEW0025,Food & Beverages,Testing
+NEW0026,Food & Beverages,Development
+NEW0027,Food & Beverages,Development
+NEW0028,Food & Beverages,Testing
+NEW0029,Food & Beverages,Development
+NEW0030,Food & Beverages,Development
+NEW0031,Food & Beverages,Testing
+NEW0032,Food & Beverages,Development
+NEW0033,Food & Beverages,Development
+NEW0034,Food & Beverages,Testing
+NEW0035,Food & Beverages,Development
+NEW0036,Food & Beverages,Testing
+NEW0037,Food & Beverages,Development
+NEW0038,Food & Beverages,Development
+NEW0039,Food & Beverages,Development
+NEW0040,Food & Beverages,Development
+NEW0041,Food & Beverages,Development
+NEW0042,Food & Beverages,Testing
+NEW0043,Food & Beverages,Development
+NEW0044,Food & Beverages,Development
+NEW0045,Food & Beverages,Development
+NEW0046,Food & Beverages,Testing
+NEW0047,Food & Beverages,Testing
+NEW0048,Food & Beverages,Development
+NEW0049,Food & Beverages,Testing
+NEW0050,Food & Beverages,Development
+NEW0051,Food & Beverages,Testing
+NEW0052,Food & Beverages,Development
+NEW0053,Food & Beverages,Development
+NEW0054,Food & Beverages,Development
+NEW0055,Food & Beverages,Development
+NEW0056,Food & Beverages,Testing
+NEW0057,Food & Beverages,Development
+NEW0058,Food & Beverages,Testing
+NEW0059,Food & Beverages,Development
+NEW0060,Food & Beverages,Testing
+NEW0061,Food & Beverages,Development
+NEW0062,Food & Beverages,Development
+NEW0063,Food & Beverages,Development
+NEW0064,Food & Beverages,Development
+NEW0065,Food & Beverages,Development
+NEW0066,Food & Beverages,Development
+NEW0067,Food & Beverages,Development
+NEW0068,Food & Beverages,Development
+NEW0069,Food & Beverages,Testing
+NEW0070,Food & Beverages,Development
+NEW0071,Food & Beverages,Testing
+NEW0072,Food & Beverages,Development
+NEW0073,Food & Beverages,Development
+NEW0074,Food & Beverages,Development
+NEW0075,Food & Beverages,Development
+NEW0076,Food & Beverages,Development
+NEW0077,Food & Beverages,Development
+NEW0078,Food & Beverages,Testing
+NEW0079,Food & Beverages,Development
+NEW0080,Food & Beverages,Development
+NEW0081,Food & Beverages,Development
+NEW0082,Food & Beverages,Development
+NEW0083,Food & Beverages,Development
+NEW0084,Food & Beverages,Testing
+NEW0085,Food & Beverages,Development
+NEW0086,Food & Beverages,Development
+NEW0087,Food & Beverages,Development
+NEW0088,Food & Beverages,Development
+NEW0089,Food & Beverages,Development
+NEW0090,Food & Beverages,Testing
+NEW0091,Food & Beverages,Testing
+NEW0092,Food & Beverages,Development
+NEW0093,Food & Beverages,Development
+NEW0094,Food & Beverages,Development
+NEW0095,Food & Beverages,Development
+NEW0096,Food & Beverages,Development
+NEW0097,Food & Beverages,Testing
+NEW0098,Food & Beverages,Development
+NEW0099,Food & Beverages,Development
+NEW0100,Food & Beverages,Development
+NEW0101,Food & Beverages,Development
+NEW0102,Food & Beverages,Development
+NEW0103,Food & Beverages,Development
+NEW0104,Food & Beverages,Development
+NEW0105,Food & Beverages,Development
+NEW0106,Food & Beverages,Development
+NEW0107,Food & Beverages,Development
+NEW0108,Food & Beverages,Development
+NEW0109,Food & Beverages,Development
+NEW0110,Food & Beverages,Development
+NEW0111,Food & Beverages,Development
+NEW0112,Food & Beverages,Development
+NEW0113,Food & Beverages,Development
+NEW0114,Food & Beverages,Development
+NEW0115,Food & Beverages,Development
+NEW0116,Food & Beverages,Development
+NEW0117,Food & Beverages,Development
+NEW0118,Food & Beverages,Development
+NEW0119,Food & Beverages,Testing
+NEW0120,Food & Beverages,Testing
+NEW0121,Food & Beverages,Development
+NEW0122,Food & Beverages,Development
+NEW0123,Food & Beverages,Development
+NEW0124,Food & Beverages,Development
+NEW0125,Food & Beverages,Development
+NEW0126,Food & Beverages,Development
+NEW0127,Food & Beverages,Testing
+NEW0128,Food & Beverages,Development
+NEW0129,Food & Beverages,Development
+NEW0130,Food & Beverages,Testing
+NEW0131,Food & Beverages,Development
+NEW0132,Food & Beverages,Development
+NEW0133,Food & Beverages,Development
+NEW0134,Food & Beverages,Development
+NEW0135,Food & Beverages,Development
+NEW0136,Bills & Utilities,Testing
+NEW0137,Bills & Utilities,Development
+NEW0138,Bills & Utilities,Development
+NEW0139,Bills & Utilities,Development
+NEW0140,Bills & Utilities,Development
+NEW0141,Bills & Utilities,Testing
+NEW0142,Bills & Utilities,Development
+NEW0143,Bills & Utilities,Development
+NEW0144,Bills & Utilities,Development
+NEW0145,Bills & Utilities,Development
+NEW0146,Bills & Utilities,Development
+NEW0147,Bills & Utilities,Development
+NEW0148,Bills & Utilities,Development
+NEW0149,Bills & Utilities,Development
+NEW0150,Bills & Utilities,Testing
+NEW0151,Bills & Utilities,Development
+NEW0152,Bills & Utilities,Development
+NEW0153,Bills & Utilities,Development
+NEW0154,Bills & Utilities,Development
+NEW0155,Bills & Utilities,Development
+NEW0156,Bills & Utilities,Development
+NEW0157,Clothing & Accessories,Development
+NEW0158,Clothing & Accessories,Development
+NEW0159,Clothing & Accessories,Development
+NEW0160,Clothing & Accessories,Testing
+NEW0161,Clothing & Accessories,Development
+NEW0162,Clothing & Accessories,Development
+NEW0163,Clothing & Accessories,Testing
+NEW0164,Clothing & Accessories,Development
+NEW0165,Clothing & Accessories,Testing
+NEW0166,Clothing & Accessories,Development
+NEW0167,Clothing & Accessories,Development
+NEW0168,Clothing & Accessories,Development
+NEW0169,Clothing & Accessories,Development
+NEW0170,Clothing & Accessories,Testing
+NEW0171,Clothing & Accessories,Development
+NEW0172,Clothing & Accessories,Testing
+NEW0173,Clothing & Accessories,Development
+NEW0174,Clothing & Accessories,Testing
+NEW0175,Clothing & Accessories,Development
+NEW0176,Clothing & Accessories,Development
+NEW0177,Clothing & Accessories,Development
+NEW0178,Clothing & Accessories,Testing
+NEW0179,Clothing & Accessories,Development
+NEW0180,Clothing & Accessories,Development
+NEW0181,Clothing & Accessories,Development
+NEW0182,Clothing & Accessories,Testing
+NEW0183,Clothing & Accessories,Development
+NEW0184,Clothing & Accessories,Development
+NEW0185,Clothing & Accessories,Development
+NEW0186,Clothing & Accessories,Development
+NEW0187,Clothing & Accessories,Testing
+NEW0188,Clothing & Accessories,Development
+NEW0189,Clothing & Accessories,Development
+NEW0190,Clothing & Accessories,Testing
+NEW0191,Clothing & Accessories,Development
+NEW0192,Clothing & Accessories,Development
+NEW0193,Clothing & Accessories,Development
+NEW0194,Clothing & Accessories,Development
+NEW0195,Clothing & Accessories,Testing
+NEW0196,Clothing & Accessories,Development
+NEW0197,Clothing & Accessories,Development
+NEW0198,Clothing & Accessories,Development
+NEW0199,Clothing & Accessories,Testing
+NEW0200,Education,Development
+NEW0201,Education,Development
+NEW0202,Education,Development
+NEW0203,Education,Testing
+NEW0204,Education,Development
+NEW0205,Education,Development
+NEW0206,Education,Development
+NEW0207,Education,Development
+NEW0208,Education,Testing
+NEW0209,Education,Development
+NEW0210,Education,Development
+NEW0211,Education,Testing
+NEW0212,Education,Development
+NEW0213,Education,Development
+NEW0214,Education,Testing
+NEW0215,Education,Development
+NEW0216,Education,Development
+NEW0217,Education,Development
+NEW0218,Education,Development
+NEW0219,Education,Development
+NEW0220,Education,Testing
+NEW0221,Education,Development
+NEW0222,Education,Development
+NEW0223,Education,Development
+NEW0224,Education,Development
+NEW0225,Education,Development
+NEW0226,Education,Development
+NEW0227,Education,Testing
+NEW0228,Education,Testing
+NEW0229,Education,Testing
+NEW0230,Education,Testing
+NEW0231,Education,Development
+NEW0232,Education,Testing
+NEW0233,Education,Development
+NEW0234,Education,Development
+NEW0235,Education,Development
+NEW0236,Education,Development
+NEW0237,Education,Development
+NEW0238,Education,Development
+NEW0239,Education,Testing
+NEW0240,Education,Testing
+NEW0241,Education,Development
+NEW0242,Education,Development
+NEW0243,Entertainment & Travel,Development
+NEW0244,Entertainment & Travel,Development
+NEW0245,Entertainment & Travel,Development
+NEW0246,Entertainment & Travel,Development
+NEW0247,Entertainment & Travel,Development
+NEW0248,Entertainment & Travel,Development
+NEW0249,Entertainment & Travel,Testing
+NEW0250,Entertainment & Travel,Development
+NEW0251,Entertainment & Travel,Development
+NEW0252,Entertainment & Travel,Testing
+NEW0253,Entertainment & Travel,Development
+NEW0254,Entertainment & Travel,Development
+NEW0255,Entertainment & Travel,Development
+NEW0256,Entertainment & Travel,Development
+NEW0257,Entertainment & Travel,Testing
+NEW0258,Entertainment & Travel,Development
+NEW0259,Entertainment & Travel,Development
+NEW0260,Entertainment & Travel,Development
+NEW0261,Entertainment & Travel,Development
+NEW0262,Entertainment & Travel,Testing
+NEW0263,Entertainment & Travel,Testing
+NEW0264,Entertainment & Travel,Development
+NEW0265,Entertainment & Travel,Development
+NEW0266,Entertainment & Travel,Development
+NEW0267,Entertainment & Travel,Development
+NEW0268,Entertainment & Travel,Development
+NEW0269,Entertainment & Travel,Development
+NEW0270,Entertainment & Travel,Testing
+NEW0271,Entertainment & Travel,Development
+NEW0272,Entertainment & Travel,Development
+NEW0273,Entertainment & Travel,Testing
+NEW0274,Entertainment & Travel,Development
+NEW0275,Entertainment & Travel,Development
+NEW0276,Entertainment & Travel,Development
+NEW0277,Entertainment & Travel,Development
+NEW0278,Entertainment & Travel,Development
+NEW0279,Entertainment & Travel,Testing
+NEW0280,Entertainment & Travel,Development
+NEW0281,Entertainment & Travel,Testing
+NEW0282,Entertainment & Travel,Development
+NEW0283,Entertainment & Travel,Development
+NEW0284,Entertainment & Travel,Testing
+NEW0285,Entertainment & Travel,Development
+NEW0286,Health & Pharmacy,Development
+NEW0287,Health & Pharmacy,Development
+NEW0288,Health & Pharmacy,Development
+NEW0289,Health & Pharmacy,Development
+NEW0290,Health & Pharmacy,Development
+NEW0291,Health & Pharmacy,Testing
+NEW0292,Health & Pharmacy,Development
+NEW0293,Health & Pharmacy,Development
+NEW0294,Health & Pharmacy,Testing
+NEW0295,Health & Pharmacy,Development
+NEW0296,Health & Pharmacy,Development
+NEW0297,Health & Pharmacy,Testing
+NEW0298,Health & Pharmacy,Development
+NEW0299,Health & Pharmacy,Testing
+NEW0300,Health & Pharmacy,Development
+NEW0301,Health & Pharmacy,Development
+NEW0302,Health & Pharmacy,Testing
+NEW0303,Health & Pharmacy,Development
+NEW0304,Health & Pharmacy,Development
+NEW0305,Health & Pharmacy,Development
+NEW0306,Health & Pharmacy,Development
+NEW0307,Health & Pharmacy,Testing
+NEW0308,Health & Pharmacy,Development
+NEW0309,Health & Pharmacy,Development
+NEW0310,Health & Pharmacy,Development
+NEW0311,Health & Pharmacy,Testing
+NEW0312,Health & Pharmacy,Development
+NEW0313,Health & Pharmacy,Development
+NEW0314,Health & Pharmacy,Development
+NEW0315,Health & Pharmacy,Development
+NEW0316,Health & Pharmacy,Development
+NEW0317,Household & Cleaning,Development
+NEW0318,Household & Cleaning,Testing
+NEW0319,Household & Cleaning,Development
+NEW0320,Household & Cleaning,Development
+NEW0321,Household & Cleaning,Development
+NEW0322,Household & Cleaning,Development
+NEW0323,Household & Cleaning,Development
+NEW0324,Household & Cleaning,Development
+NEW0325,Household & Cleaning,Testing
+NEW0326,Household & Cleaning,Development
+NEW0327,Household & Cleaning,Development
+NEW0328,Household & Cleaning,Development
+NEW0329,Household & Cleaning,Testing
+NEW0330,Household & Cleaning,Development
+NEW0331,Household & Cleaning,Development
+NEW0332,Household & Cleaning,Development
+NEW0333,Household & Cleaning,Development
+NEW0334,Household & Cleaning,Development
+NEW0335,Household & Cleaning,Testing
+NEW0336,Household & Cleaning,Testing
+NEW0337,Household & Cleaning,Testing
+NEW0338,Household & Cleaning,Testing
+NEW0339,Household & Cleaning,Development
+NEW0340,Household & Cleaning,Development
+NEW0341,Household & Cleaning,Development
+NEW0342,Household & Cleaning,Development
+NEW0343,Household & Cleaning,Development
+NEW0344,Household & Cleaning,Testing
+NEW0345,Household & Cleaning,Development
+NEW0346,Household & Cleaning,Development
+NEW0347,Household & Cleaning,Testing
+NEW0348,Household & Cleaning,Development
+NEW0349,Household & Cleaning,Development
+NEW0350,Household & Cleaning,Development
+NEW0351,Household & Cleaning,Testing
+NEW0352,Household & Cleaning,Development
+NEW0353,Household & Cleaning,Development
+NEW0354,Household & Cleaning,Testing
+NEW0355,Household & Cleaning,Development
+NEW0356,Household & Cleaning,Development
+NEW0357,Household & Cleaning,Development
+NEW0358,Housing & Rent,Development
+NEW0359,Housing & Rent,Development
+NEW0360,Housing & Rent,Development
+NEW0361,Housing & Rent,Development
+NEW0362,Housing & Rent,Development
+NEW0363,Housing & Rent,Development
+NEW0364,Housing & Rent,Development
+NEW0365,Housing & Rent,Development
+NEW0366,Housing & Rent,Development
+NEW0367,Housing & Rent,Testing
+NEW0368,Housing & Rent,Development
+NEW0369,Housing & Rent,Development
+NEW0370,Housing & Rent,Development
+NEW0371,Housing & Rent,Development
+NEW0372,Housing & Rent,Development
+NEW0373,Housing & Rent,Development
+NEW0374,Housing & Rent,Testing
+NEW0375,Housing & Rent,Development
+NEW0376,Housing & Rent,Testing
+NEW0377,Housing & Rent,Development
+NEW0378,Housing & Rent,Development
+NEW0379,Housing & Rent,Testing
+NEW0380,Other Expenses,Development
+NEW0381,Other Expenses,Development
+NEW0382,Other Expenses,Development
+NEW0383,Other Expenses,Development
+NEW0384,Other Expenses,Development
+NEW0385,Other Expenses,Development
+NEW0386,Other Expenses,Development
+NEW0387,Other Expenses,Testing
+NEW0388,Other Expenses,Development
+NEW0389,Other Expenses,Development
+NEW0390,Other Expenses,Development
+NEW0391,Other Expenses,Development
+NEW0392,Other Expenses,Development
+NEW0393,Other Expenses,Development
+NEW0394,Other Expenses,Testing
+NEW0395,Other Expenses,Development
+NEW0396,Other Expenses,Development
+NEW0397,Other Expenses,Testing
+NEW0398,Other Expenses,Development
+NEW0399,Other Expenses,Testing
+NEW0400,Other Expenses,Development
+NEW0401,Other Expenses,Development
+NEW0402,Other Expenses,Development
+NEW0403,Other Expenses,Development
+NEW0404,Other Expenses,Development
+NEW0405,Other Expenses,Development
+NEW0406,Other Expenses,Development
+NEW0407,Other Expenses,Development
+NEW0408,Other Expenses,Development
+NEW0409,Personal Care,Development
+NEW0410,Personal Care,Testing
+NEW0411,Personal Care,Testing
+NEW0412,Personal Care,Development
+NEW0413,Personal Care,Development
+NEW0414,Personal Care,Development
+NEW0415,Personal Care,Development
+NEW0416,Personal Care,Development
+NEW0417,Personal Care,Development
+NEW0418,Personal Care,Development
+NEW0419,Personal Care,Development
+NEW0420,Personal Care,Development
+NEW0421,Personal Care,Testing
+NEW0422,Personal Care,Development
+NEW0423,Personal Care,Testing
+NEW0424,Personal Care,Development
+NEW0425,Personal Care,Development
+NEW0426,Personal Care,Development
+NEW0427,Personal Care,Development
+NEW0428,Personal Care,Development
+NEW0429,Personal Care,Development
+NEW0430,Personal Care,Development
+NEW0431,Personal Care,Testing
+NEW0432,Personal Care,Testing
+NEW0433,Personal Care,Development
+NEW0434,Personal Care,Development
+NEW0435,Personal Care,Development
+NEW0436,Personal Care,Testing
+NEW0437,Personal Care,Development
+NEW0438,Personal Care,Development
+NEW0439,Personal Care,Testing
+NEW0440,Personal Care,Development
+NEW0441,Personal Care,Development
+NEW0442,Personal Care,Development
+NEW0443,Personal Care,Development
+NEW0444,Personal Care,Development
+NEW0445,Personal Care,Testing
+NEW0446,Personal Care,Development
+NEW0447,Transportation,Development
+NEW0448,Transportation,Development
+NEW0449,Transportation,Development
+NEW0450,Transportation,Development
+NEW0451,Transportation,Development
+NEW0452,Transportation,Development
+NEW0453,Transportation,Development
+NEW0454,Transportation,Development
+NEW0455,Transportation,Testing
+NEW0456,Transportation,Development
+NEW0457,Transportation,Development
+NEW0458,Transportation,Development
+NEW0459,Transportation,Development
+NEW0460,Transportation,Development
+NEW0461,Transportation,Development
+NEW0462,Transportation,Development
+NEW0463,Transportation,Development
+NEW0464,Transportation,Development
+NEW0465,Transportation,Development
+NEW0466,Transportation,Development
+NEW0467,Transportation,Development
+NEW0468,Transportation,Testing
+NEW0469,Transportation,Testing
+NEW0470,Transportation,Development
+NEW0471,Transportation,Development
+NEW0472,Transportation,Development
+NEW0473,Transportation,Development
+NEW0474,Transportation,Development
+NEW0475,Transportation,Testing
+NEW0476,Transportation,Development
+NEW0477,Transportation,Development
+NEW0478,Transportation,Testing
+NEW0479,Transportation,Development
+NEW0480,Transportation,Development
+NEW0481,Transportation,Development
+NEW0482,Transportation,Testing
+NEW0483,Transportation,Development
+NEW0484,Electronics & Technology,Development
+NEW0485,Electronics & Technology,Development
+NEW0486,Electronics & Technology,Development
+NEW0487,Electronics & Technology,Development
+NEW0488,Electronics & Technology,Development
+NEW0489,Electronics & Technology,Development
+NEW0490,Electronics & Technology,Development
+NEW0491,Electronics & Technology,Development
+NEW0492,Electronics & Technology,Development
+NEW0493,Electronics & Technology,Development
+NEW0494,Electronics & Technology,Development
+NEW0495,Electronics & Technology,Development
+NEW0496,Electronics & Technology,Development
+NEW0497,Electronics & Technology,Development
+NEW0498,Electronics & Technology,Development
+NEW0499,Electronics & Technology,Testing
+NEW0500,Electronics & Technology,Development
+NEW0501,Electronics & Technology,Development
+NEW0502,Electronics & Technology,Development
+NEW0503,Electronics & Technology,Development
+NEW0504,Electronics & Technology,Testing
+NEW0505,Electronics & Technology,Development
+NEW0506,Electronics & Technology,Testing
+NEW0507,Electronics & Technology,Development
+NEW0508,Electronics & Technology,Development
+NEW0509,Electronics & Technology,Development
+NEW0510,Electronics & Technology,Testing
+NEW0511,Electronics & Technology,Testing
+NEW0512,Electronics & Technology,Development
+NEW0513,Electronics & Technology,Development
+NEW0514,Electronics & Technology,Development
+NEW0515,Electronics & Technology,Testing
+NEW0516,Electronics & Technology,Development
+NEW0517,Electronics & Technology,Development
+NEW0518,Electronics & Technology,Development
+NEW0519,Electronics & Technology,Development
+NEW0520,Electronics & Technology,Testing
+NEW0521,Electronics & Technology,Testing
+NEW0522,Electronics & Technology,Development
+NEW0523,Electronics & Technology,Testing
+NEW0524,Electronics & Technology,Development
+NEW0525,Electronics & Technology,Development
+NEW0526,Electronics & Technology,Development
+NEW0527,Electronics & Technology,Development
+NEW0528,Electronics & Technology,Development
+NEW0529,Electronics & Technology,Development
+NEW0530,Electronics & Technology,Development
+NEW0531,Electronics & Technology,Development
+NEW0532,Electronics & Technology,Testing
+NEW0533,Electronics & Technology,Development
+NEW0534,Electronics & Technology,Development
+NEW0535,Electronics & Technology,Development
+NEW0536,Electronics & Technology,Development
+NEW0537,Electronics & Technology,Development
+NEW0538,Electronics & Technology,Development
+NEW0539,Electronics & Technology,Development
+NEW0540,Electronics & Technology,Testing
+NEW0541,Electronics & Technology,Development
+NEW0542,Electronics & Technology,Development
+NEW0543,Electronics & Technology,Testing
+NEW0544,Electronics & Technology,Development
+NEW0545,Electronics & Technology,Development
+NEW0546,Electronics & Technology,Testing
+NEW0547,Electronics & Technology,Development
+NEW0548,Electronics & Technology,Testing
+NEW0549,Electronics & Technology,Development
+NEW0550,Electronics & Technology,Development
+NEW0551,Electronics & Technology,Testing
+NEW0552,Electronics & Technology,Development
+NEW0553,Electronics & Technology,Development
+NEW0554,Electronics & Technology,Development
+NEW0555,Electronics & Technology,Development
+NEW0556,Electronics & Technology,Development
+FINALADD_0000,Bills & Utilities,Testing
+FINALADD_0001,Bills & Utilities,Development
+FINALADD_0002,Bills & Utilities,Development
+FINALADD_0003,Bills & Utilities,Development
+FINALADD_0004,Bills & Utilities,Development
+FINALADD_0005,Bills & Utilities,Development
+FINALADD_0006,Bills & Utilities,Development
+FINALADD_0007,Bills & Utilities,Development
+FINALADD_0008,Housing & Rent,Development
+FINALADD_0009,Housing & Rent,Development
+FINALADD_0010,Housing & Rent,Development
+FINALADD_0011,Housing & Rent,Development
+FINALADD_0012,Housing & Rent,Testing
+FINALADD_0013,Housing & Rent,Development
+FINALADD_0014,Housing & Rent,Development
+FINALADD_0015,Housing & Rent,Development
+FINALADD_0016,Housing & Rent,Development
+FINALADD_0017,Housing & Rent,Development
+FINALADD_0018,Housing & Rent,Development
+FINALADD_0019,Other Expenses,Testing
+FINALADD_0020,Other Expenses,Development
+FINALADD_0021,Other Expenses,Development
+FINALADD_0022,Other Expenses,Testing
+FINALADD_0023,Other Expenses,Testing
+FINALADD_0024,Other Expenses,Development
+FINALADD_0025,Other Expenses,Development
+FINALADD_0026,Other Expenses,Development
+FINALADD_0027,Other Expenses,Development
+FINALADD_0028,Health & Pharmacy,Development
+FINALADD_0029,Health & Pharmacy,Development
+FINALADD_0030,Health & Pharmacy,Development
+FINALADD_0031,Health & Pharmacy,Development
+FINALADD_0032,Transportation,Development
+FINALADD_0033,Transportation,Testing
+FINALADD_0034,Transportation,Development
+FINALADD_0035,Transportation,Development
+FINALADD_0036,Transportation,Development
+FINALADD_0037,Transportation,Development
+FINALADD_0038,Transportation,Development
+FINALADD_0039,Transportation,Development
+FINALADD_0040,Transportation,Development
+FINALADD_0041,Entertainment & Travel,Testing
+FINALADD_0042,Entertainment & Travel,Testing
+FINALADD_0043,Entertainment & Travel,Development
+FINALADD_0044,Entertainment & Travel,Testing
+FINALADD_0045,Entertainment & Travel,Development
+FINALADD_0046,Entertainment & Travel,Development
+FINALADD_0047,Entertainment & Travel,Development
+FINALADD_0048,Entertainment & Travel,Development
+FINALADD_0049,Entertainment & Travel,Development
+FINALADD_0050,Entertainment & Travel,Development
+FINALADD_0051,Education,Testing
+FINALADD_0052,Education,Development
+FINALADD_0053,Education,Development
+FINALADD_0054,Education,Development
+FINALADD_0055,Education,Development
+FINALADD_0056,Education,Development
+FINALADD_0057,Education,Development
+FINALADD_0058,Education,Development
+FINALADD_0059,Education,Development
+FINALADD_0060,Education,Development
+FINALADD_0061,Education,Testing
+FINALADD_0062,Clothing & Accessories,Testing
+FINALADD_0063,Clothing & Accessories,Development
+FINALADD_0064,Clothing & Accessories,Development
+FINALADD_0065,Clothing & Accessories,Development
+FINALADD_0066,Clothing & Accessories,Development
+FINALADD_0067,Clothing & Accessories,Testing
+FINALADD_0068,Household & Cleaning,Development
+FINALADD_0069,Household & Cleaning,Development
+FINALADD_0070,Household & Cleaning,Development
+FINALADD_0071,Household & Cleaning,Testing
+FINALADD_0072,Household & Cleaning,Development
+FINALADD_0073,Household & Cleaning,Development
+FINALADD_0074,Household & Cleaning,Testing
+FINALADD_0075,Personal Care,Development

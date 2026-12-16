@@ -1,0 +1,5 @@
+Model,Mean Accuracy (%),Std Accuracy (pp),Balanced Accuracy (%),Macro F1 (%)
+Naive Bayes,73.85,1.92,69.19,72.45
+Balanced Naive Bayes,67.51,2.66,67.96,69.62
+Logistic Regression,70.54,1.46,64.75,69.57
+Balanced Logistic Regression,74.01,1.75,69.68,73.16
