@@ -1,0 +1,13 @@
+Category,count,min,max,mean,median,std
+Bills & Utilities,265,133,4459,2067.56,2040.0,1141.02
+Clothing & Accessories,407,64,4984,2108.71,1981.0,1337.85
+Education,410,39,4996,1879.41,1653.5,1282.58
+Electronics & Technology,591,347,44984,23973.67,24690.0,12953.78
+Entertainment & Travel,393,52,8987,2917.4,1958.0,2531.61
+Food & Beverages,1142,25,648,265.33,251.0,149.68
+Health & Pharmacy,337,51,2499,1300.07,1353.0,724.47
+Household & Cleaning,480,65,2494,1256.2,1302.5,726.27
+Housing & Rent,287,551,24504,11385.12,11303.0,6558.15
+Other Expenses,316,51,3451,1532.46,1504.5,921.35
+Personal Care,453,50,2497,1059.68,995.0,643.13
+Transportation,350,46,3500,1766.83,1792.5,989.34
