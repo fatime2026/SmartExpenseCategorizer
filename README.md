@@ -174,29 +174,7 @@ python -m streamlit run app.py --server.address 0.0.0.0
 
 Open the network URL printed by Streamlit on a phone connected to the same network. This is local browser access, not a native mobile app or a public deployment.
 
-## Project structure
 
-```text
-SmartExpenseCategorizer/
-├── app.py                     # Streamlit application
-├── auth.py                    # Login, registration and profile
-├── dashboard.py               # Spending visualizations
-├── database.py                # SQLite persistence
-├── spending_alerts.py         # Rule-based spending warnings
-├── style.css                  # Responsive styling
-├── text_normalization.py      # Product description normalization
-├── evaluate_improved.py       # Final model training and evaluation
-├── evaluate_ocr.py            # OCR optimization experiments
-├── compare_ocr.py             # OCR comparison metrics
-├── receipt_parser.py          # Hybrid receipt extraction
-├── receipt_classifier.py      # ML inference
-├── receipt_pipeline.py        # End-to-end workflow
-├── evaluate_parser.py         # Parser evaluation
-├── evaluate_pipeline.py       # OCR + AI evaluation
-├── models/                    # Serialized classification models
-├── dataset/                   # Dataset and supporting data
-└── results/                   # Evaluation summaries
-```
 
 ## Privacy, limitations and future work
 
