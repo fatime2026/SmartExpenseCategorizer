@@ -1,0 +1,2 @@
+﻿Parser,Total_Receipts,Expected_Products,Detected_Products,Correct_Products,Product_Precision_Percent,Product_Recall_Percent,Product_F1_Percent,Average_Matched_Similarity_Percent,Correct_Prices,Price_Accuracy_Percent,Matched_Price_Accuracy_Percent,Correct_Dates,Date_Accuracy_Percent,Correct_Totals,Total_Accuracy_Percent
+Hybrid Parser V2,14,46,43,36,83.72,78.26,80.9,91.1,15,32.61,41.67,11,78.57,2,14.29
