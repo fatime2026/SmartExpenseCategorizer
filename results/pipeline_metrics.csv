@@ -1,0 +1,3 @@
+﻿Model,Expected_Products,Detected_Products,Matched_Products,Matched_Classified_Products,Total_Predictions,Correct_Classifications,Classification_Accuracy_Percent,Balanced_Accuracy_Percent,Macro_F1_Percent,End_to_End_Precision_Percent,End_to_End_Recall_Percent,End_to_End_F1_Percent
+Naive Bayes,46,43,36,36,42,28,77.78,56.77,37.93,66.67,60.87,63.64
+Logistic Regression,46,43,36,36,42,29,80.56,38.06,31.11,69.05,63.04,65.91

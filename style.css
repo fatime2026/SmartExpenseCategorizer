@@ -1,0 +1,551 @@
+/* ==================== GLOBAL DESIGN ==================== */
+
+:root {
+    --primary: #064E3B;
+    --accent: #059669;
+    --background: #F4F7F6;
+    --white: #FFFFFF;
+    --text: #172B25;
+    --muted: #64748B;
+    --border: #E2E8E5;
+}
+
+.stApp {
+    background-color: var(--background);
+}
+
+html, body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ==================== MAIN CONTAINER ==================== */
+
+.block-container {
+    max-width: 1440px;
+    padding-top: 4.5rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 2.5rem !important;
+    padding-right: 2.5rem !important;
+}
+
+/* ==================== TYPOGRAPHY ==================== */
+
+h1 {
+    font-size: 2rem !important;
+    font-weight: 750 !important;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    font-size: 1.2rem !important;
+    font-weight: 650 !important;
+}
+
+/* ==================== HEADER ==================== */
+
+[data-testid="stHeader"] {
+    background: var(--background);
+}
+
+.smart-brand {
+    padding: 5px 0 12px !important;
+}
+
+.smart-name {
+    letter-spacing: -0.8px !important;
+}
+
+.smart-logo {
+    box-shadow: 0 4px 12px rgba(6, 78, 59, 0.15);
+}
+
+.smart-avatar {
+    border: 2px solid #FFFFFF;
+}
+
+/* ==================== SIDEBAR ==================== */
+
+[data-testid="stSidebar"] {
+    background: #FFFFFF;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] .stButton > button {
+    justify-content: flex-start;
+    min-height: 48px;
+    padding: 12px 16px;
+}
+
+[data-testid="stSidebar"] button[kind="secondary"] {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--muted);
+}
+
+[data-testid="stSidebar"] button[kind="secondary"]:hover {
+    background: #ECFDF5;
+    color: var(--primary);
+    border-color: transparent;
+}
+
+[data-testid="stSidebar"] button[kind="primary"] {
+    background: #D1FAE5 !important;
+    color: var(--primary) !important;
+    box-shadow: none !important;
+}
+
+/* ==================== METRIC CARDS ==================== */
+
+[data-testid="stMetric"] {
+    background: var(--white);
+    padding: 20px !important;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(6, 78, 59, 0.05);
+    min-height: 115px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(1rem, 2vw, 1.7rem) !important;
+    font-weight: 700 !important;
+    color: var(--primary);
+}
+
+[data-testid="stMetricValue"] > div {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
+
+/* ==================== BUTTONS ==================== */
+
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    border-radius: 12px !important;
+    min-height: 44px;
+    font-weight: 600 !important;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    border-color: var(--accent);
+}
+
+button[kind="primary"] {
+    background: var(--accent) !important;
+    color: white !important;
+    border: none !important;
+}
+
+button[kind="primary"]:hover {
+    background: #047857 !important;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ==================== INPUTS ==================== */
+
+.stTextInput input,
+.stNumberInput input {
+    border-radius: 10px !important;
+}
+
+[data-baseweb="input"],
+[data-baseweb="select"] > div {
+    border-radius: 10px !important;
+}
+
+/* ==================== ALERTS ==================== */
+
+[data-testid="stAlert"] {
+    border-radius: 14px;
+}
+
+/* ==================== CHARTS ==================== */
+
+[data-testid="stPlotlyChart"] {
+    background: white;
+    border-radius: 18px;
+    padding: 12px;
+    border: 1px solid var(--border);
+}
+
+/* ==================== TABLES ==================== */
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ==================== EXPANDERS ==================== */
+
+[data-testid="stExpander"] {
+    background: white;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+}
+
+/* ==================== DIVIDERS ==================== */
+
+hr {
+    margin-top: 1.2rem !important;
+    margin-bottom: 1.2rem !important;
+    border-color: var(--border) !important;
+}
+
+/* ==================== MOBILE RESPONSIVE ==================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Main content */
+
+    .block-container {
+        padding-top: 4.5rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+        padding-bottom: 110px !important;
+    }
+
+    /* Typography */
+
+    h1 {
+        font-size: 1.65rem !important;
+    }
+
+    h2 {
+        font-size: 1.35rem !important;
+    }
+
+    h3 {
+        font-size: 1.1rem !important;
+    }
+
+    /* Reduce vertical spacing */
+
+    [data-testid="stMainBlockContainer"]
+    [data-testid="stVerticalBlock"] {
+        gap: 0.75rem;
+    }
+
+    /* Branding */
+
+    .smart-brand {
+        margin-bottom: 5px !important;
+        padding: 0 0 8px !important;
+        align-items: center !important;
+    }
+
+    .smart-name {
+        font-size: 21px !important;
+        line-height: 1.3 !important;
+    }
+
+    .smart-tagline {
+        font-size: 11px !important;
+    }
+
+    .smart-logo {
+        width: 42px !important;
+        height: 42px !important;
+        border-radius: 13px !important;
+    }
+
+    .smart-avatar {
+        width: 36px !important;
+        height: 36px !important;
+        font-size: 13px !important;
+    }
+
+    /* Dashboard */
+
+    .dashboard-greeting {
+        margin-bottom: 10px !important;
+    }
+
+    .balance-card {
+        margin-bottom: 5px !important;
+    }
+
+    /* Responsive columns */
+
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
+
+    [data-testid="stHorizontalBlock"]
+    > [data-testid="stColumn"] {
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* Metrics */
+
+    [data-testid="stMetric"] {
+        padding: 16px !important;
+        min-height: 90px;
+        border-radius: 14px;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.4rem !important;
+    }
+
+    /* Buttons */
+
+    .stButton > button,
+    .stFormSubmitButton > button {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    /* Charts */
+
+    [data-testid="stPlotlyChart"] {
+        padding: 4px;
+    }
+
+    /* Prevent input zoom on iPhone */
+
+    .stTextInput input,
+    .stNumberInput input {
+        font-size: 16px !important;
+    }
+
+    /* ==================== BOTTOM NAVIGATION ==================== */
+
+    .st-key-mobile_nav {
+        display: block !important;
+        position: fixed !important;
+        bottom: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        z-index: 999 !important;
+
+        background: #FFFFFF !important;
+
+        border-top: 1px solid #E2E8E5 !important;
+
+        border-radius: 20px 20px 0 0 !important;
+
+        padding: 8px 6px calc(
+            8px + env(safe-area-inset-bottom, 0px)
+        ) !important;
+
+        box-shadow:
+            0 -5px 25px rgba(6, 78, 59, 0.08) !important;
+    }
+
+    .st-key-mobile_nav
+    [data-testid="stHorizontalBlock"] {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        gap: 2px !important;
+    }
+
+    .st-key-mobile_nav
+    [data-testid="stHorizontalBlock"]
+    > [data-testid="stColumn"] {
+        flex: 1 1 0 !important;
+        width: 0 !important;
+        min-width: 0 !important;
+    }
+
+    .st-key-mobile_nav .stButton {
+        width: 100% !important;
+    }
+
+    .st-key-mobile_nav button {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        min-height: 56px !important;
+        width: 100% !important;
+
+        gap: 4px !important;
+        padding: 5px 2px !important;
+
+        border: none !important;
+        border-radius: 12px !important;
+
+        box-shadow: none !important;
+        background: transparent !important;
+        color: #64748B !important;
+    }
+
+    .st-key-mobile_nav button p {
+        font-size: 10px !important;
+        font-weight: 600 !important;
+        line-height: 1.2 !important;
+        margin: 0 !important;
+    }
+
+    .st-key-mobile_nav button
+    [data-testid="stMarkdownContainer"] {
+        text-align: center !important;
+    }
+
+    .st-key-mobile_nav button
+    [data-testid="stIconMaterial"] {
+        font-size: 23px !important;
+    }
+
+    .st-key-mobile_nav button[kind="primary"] {
+        background: #ECFDF5 !important;
+        color: #059669 !important;
+        border: none !important;
+    }
+
+    .st-key-mobile_nav button[kind="secondary"] {
+        background: transparent !important;
+        color: #64748B !important;
+        border: none !important;
+    }
+
+    .st-key-mobile_nav button:hover {
+        background: #F0FDF4 !important;
+        color: #059669 !important;
+    }
+}
+
+/* ==================== SMALL PHONES ==================== */
+
+@media screen and (max-width: 360px) {
+
+    .block-container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+    }
+
+    .smart-name {
+        font-size: 18px !important;
+    }
+
+    .smart-tagline {
+        font-size: 10px !important;
+    }
+
+    .st-key-mobile_nav button p {
+        font-size: 9px !important;
+    }
+}
+
+/* ==================== MOBILE NAV ICON FIX ==================== */
+
+@media screen and (max-width: 768px) {
+
+    .st-key-mobile_nav button,
+    .st-key-mobile_nav button > div,
+    .st-key-mobile_nav button > span:has(
+        [data-testid="stIconMaterial"]
+    ) {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 4px !important;
+    }
+
+    .st-key-mobile_nav button {
+        min-height: 62px !important;
+    }
+
+    .st-key-mobile_nav button [data-testid="stIconMaterial"] {
+        font-size: 24px !important;
+        margin: 0 !important;
+    }
+
+    .st-key-mobile_nav button p {
+        font-size: 11px !important;
+        margin: 0 !important;
+        text-align: center !important;
+    }
+}
+
+
+/* ==================== FINAL MOBILE NAV FIX ==================== */
+
+@media screen and (max-width: 768px) {
+
+    .st-key-mobile_nav button span[data-has-shortcut] {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 5px !important;
+    }
+
+    .st-key-mobile_nav button span[data-has-shortcut] > span {
+        margin: 0 !important;
+    }
+
+    .st-key-mobile_nav button {
+        min-height: 64px !important;
+        padding: 8px 2px !important;
+    }
+
+    .st-key-mobile_nav button p {
+        font-size: 11px !important;
+        font-weight: 600 !important;
+        text-align: center !important;
+    }
+}
+
+/* ==================== MOBILE SIDEBAR ==================== */
+
+@media screen and (max-width: 768px) {
+
+    [data-testid="stSidebar"],
+    [data-testid="stSidebarCollapsedControl"],
+    [data-testid="stSidebarCollapseButton"],
+    [data-testid="stHeader"],
+    [data-testid="stToolbar"] {
+        display: none !important;
+    }
+
+    .block-container {
+        padding-top: 1.5rem !important;
+        padding-bottom: 110px !important;
+    }
+}
+
+
+/* ==================== BRAND LOGO ==================== */
+
+.smart-logo {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.smart-logo svg {
+    display: none !important;
+}
+
+.smart-logo::before {
+    content: "💰";
+    font-size: 32px;
+    line-height: 1;
+}
